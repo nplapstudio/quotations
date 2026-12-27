@@ -1,6 +1,6 @@
-# Lần chạy 27/12/2026 05:47 UTC
+# Lần chạy 27/12/2026 06:18 UTC
 
-Tổng 652 câu: 395 tiếng Việt, 257 tiếng Anh. Mới 0, bỏ 2.
+Tổng 652 câu: 395 tiếng Việt, 257 tiếng Anh. Mới 0, bỏ 0.
 
 | Nguồn | Tình trạng | Đọc được | Vào app | Bị bỏ vì |
 |---|---|---|---|---|
