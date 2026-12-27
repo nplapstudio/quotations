@@ -1,0 +1,58 @@
+# Câu tiếng Việt chứa một trong các từ này sẽ bị bỏ. Mỗi dòng một từ hoặc cụm từ.
+# Thêm dấu * ở cuối để chặn cả những từ bắt đầu bằng phần đó.
+
+# Thô tục
+cứt
+đái
+đít
+vú
+trôn
+ỉa
+đĩ
+điếm
+dâm
+chửi
+thằng
+ngu
+ngu si
+ngu xuẩn
+ngu dốt
+
+# Chết chóc, bạo lực. App nhắc ngày giỗ, nên không hiện những câu này
+chết
+giết
+tự tử
+tự sát
+xác
+máu
+giặc
+ăn cướp
+nô lệ
+
+# Chính trị, tôn giáo
+chính phủ
+chính quyền
+nhà nước
+đảng
+cách mạng
+cộng sản
+xã hội chủ nghĩa
+chủ nghĩa
+tổng thống
+chúa
+chúa trời
+thượng đế
+thánh
+phật
+linh mục
+giáo hội
+tôn giáo
+tín ngưỡng
+đạo hồi
+do thái
+chính trị
+chiến tranh
+nội chiến
+cuộc chiến
+kẻ thù
+dị giáo

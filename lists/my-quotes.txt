@@ -1,0 +1,6 @@
+# Mỗi dòng một câu, viết: câu | tác giả
+# Tục ngữ, ca dao thì viết: câu | tục ngữ
+# Dòng bắt đầu bằng # được bỏ qua. Muốn xuống dòng trong câu thơ thì gõ " / ".
+#
+# Ví dụ:
+# Học ăn, học nói, học gói, học mở | tục ngữ

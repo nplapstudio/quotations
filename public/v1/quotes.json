@@ -1,0 +1,5242 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-27T05:47:45Z",
+ "sources": [
+  {
+   "id": "wikiquote-en-daily",
+   "name": "Wikiquote: Quote of the day",
+   "url": "https://en.wikiquote.org/wiki/Wikiquote:Quote_of_the_day",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "wikiquote-vi-authors",
+   "name": "Wikiquote tiếng Việt",
+   "url": "https://vi.wikiquote.org/",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": "wikiquote-vi-proverbs",
+   "name": "Wikiquote tiếng Việt: Tục ngữ Việt Nam",
+   "url": "https://vi.wikiquote.org/wiki/Tục_ngữ_Việt_Nam",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "12252ea07e25",
+   "language": "en",
+   "text": "There are truths which are not for all men, nor for all times.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "4986b23a7ed1",
+   "language": "en",
+   "text": "Act well at the moment, and you have performed a good action to all eternity.",
+   "author": "Johann Kaspar Lavater",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "9f0c64bf2d44",
+   "language": "en",
+   "text": "Our Soul may never have rest in things that are beneath itself.",
+   "author": "Julian of Norwich",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2c1e6327afdd",
+   "language": "en",
+   "text": "No man was ever yet a great poet, without being at the same time a profound philosopher.",
+   "author": "Samuel Taylor Coleridge",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "a3f9e66e5cb6",
+   "language": "en",
+   "text": "Life is the farce we are all forced to endure.",
+   "author": "Arthur Rimbaud",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d0d483f8b9e1",
+   "language": "en",
+   "text": "First gain the victory and then make the best use of it you can.",
+   "author": "Horatio Nelson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b0feb4bb865c",
+   "language": "en",
+   "text": "Few things are impossible to diligence and skill.",
+   "author": "Samuel Johnson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "4f114a0e960e",
+   "language": "en",
+   "text": "The greatest happiness for the thinking man is to have fathomed the fathomable, and to quietly revere the unfathomable.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f8c675e78c67",
+   "language": "en",
+   "text": "The value of a sentiment is the amount of sacrifice you are prepared to make for it.",
+   "author": "John Galsworthy",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2931f4cc5c8a",
+   "language": "en",
+   "text": "Cities, like cats, will reveal themselves at night.",
+   "author": "Rupert Brooke",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "96e88aade230",
+   "language": "en",
+   "text": "The best preparation for tomorrow is to do today's work superbly well.",
+   "author": "William Osler",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "a413b3cc1a59",
+   "language": "en",
+   "text": "There's nothing useless to a man of sense.",
+   "author": "Jean de La Fontaine",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "51d912a714f5",
+   "language": "en",
+   "text": "In the struggle between yourself and the world, back the world.",
+   "author": "Franz Kafka",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "3bb1b5b57d9e",
+   "language": "en",
+   "text": "A popular author is one who writes what the people think. Genius invites them to think something else.",
+   "author": "Ambrose Bierce",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fc27c25d31f4",
+   "language": "en",
+   "text": "The manner of giving is worth more than the gift.",
+   "author": "Pierre Corneille",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "817cc753ff9e",
+   "language": "en",
+   "text": "I am old, but I certainly have not that sign of old age, extolling the past at the expense of the present.",
+   "author": "Sydney Smith",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "a948932aee5d",
+   "language": "en",
+   "text": "Everything will pass, and the world will perish, but the Ninth Symphony will remain.",
+   "author": "Mikhail Bakunin",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "27ef0ef6d695",
+   "language": "en",
+   "text": "Fate and temperament are the names of a concept.",
+   "author": "Novalis",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f364b8185db3",
+   "language": "en",
+   "text": "The impediment to action advances action. What stands in the way becomes the way.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fae642d78a49",
+   "language": "en",
+   "text": "Iron rusts from disuse; stagnant water loses its purity and in cold weather becomes frozen; even so does inaction sap the vigor of the mind.",
+   "author": "Leonardo da Vinci",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "6a824c490185",
+   "language": "en",
+   "text": "Every great and original writer, in proportion as he is great and original, must himself create the taste by which he is to be relished.",
+   "author": "William Wordsworth",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "00808563661f",
+   "language": "en",
+   "text": "Man differs more from Man, than Man from Beast.",
+   "author": "John Wilmot, 2nd Earl of Rochester",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8c934eb36517",
+   "language": "en",
+   "text": "Staying as I am, one foot in one country and the other in another, I find my condition very happy, in that it is free.",
+   "author": "René Descartes",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f043b9284c99",
+   "language": "en",
+   "text": "Popularity, I have always thought, may aptly be compared to a coquette — the more you woo her, the more apt is she to elude your embrace.",
+   "author": "John Tyler",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "535f959463fd",
+   "language": "en",
+   "text": "To the natural philosopher there is no natural object unimportant or trifling.",
+   "author": "John Herschel",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "06ec3619e7ce",
+   "language": "en",
+   "text": "Half of our wise men declare that the world is going straight to perdition; the other half that it is fast becoming perfect. Both cannot be right.",
+   "author": "Henry Adams",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "02ccca555287",
+   "language": "en",
+   "text": "We don't know a millionth of one percent about anything.",
+   "author": "Thomas Edison",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "11519c3de070",
+   "language": "en",
+   "text": "Every age must look for its sanction to its poetry and philosophy, for in these the human mind, as it looks backward or forward, attains to an eternal state.",
+   "author": "James Joyce",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f431774c4d83",
+   "language": "en",
+   "text": "Old Madame du Deffand and her friends talked for fifty years without stopping. And of it all, what remains? Perhaps three witty sayings.",
+   "author": "Virginia Woolf",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "bb8e68dd0976",
+   "language": "en",
+   "text": "No insect hangs its nest on threads as frail as those which will sustain the weight of human vanity.",
+   "author": "Edith Wharton",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "622e6fcfceea",
+   "language": "en",
+   "text": "As a rule we disbelieve all the facts and theories for which we have no use.",
+   "author": "William James",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "0dafd27fffe7",
+   "language": "en",
+   "text": "Time destroys the figments of the imagination, while confirming the judgments of nature.",
+   "author": "Cicero",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d5ef04936438",
+   "language": "en",
+   "text": "To have a great capital is not so necessary as to know how to manage a small one, and never to be without a little.",
+   "author": "William Cooper",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "690a2588bd8c",
+   "language": "en",
+   "text": "Let us be careful to distinguish modesty, which is ever amiable, from reserve, which is only prudent.",
+   "author": "William Shenstone",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "903a883aa8e1",
+   "language": "en",
+   "text": "Learning is not attained by chance, it must be sought for with ardor and attended to with diligence.",
+   "author": "Abigail Adams",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "18c01f5f606a",
+   "language": "en",
+   "text": "One never notices what has been done; one can only see what remains to be done.",
+   "author": "Marie Curie",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "4a57cd6a27f2",
+   "language": "en",
+   "text": "Men accept servility in order to acquire wealth; as if they could acquire anything of their own when they cannot even assert that they belong to themselves.",
+   "author": "Étienne de La Boétie",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8f1f54d18aee",
+   "language": "en",
+   "text": "Historians may lie, but History cannot.",
+   "author": "George Saintsbury",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "9e58a52eace9",
+   "language": "en",
+   "text": "How many of our daydreams would darken into nightmares if there seemed any danger of their coming true!",
+   "author": "Logan Pearsall Smith",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2604ab6f4632",
+   "language": "en",
+   "text": "Power acquired by violence is only a usurpation, and lasts only as long as the force of him who commands prevails over that of those who obey.",
+   "author": "Denis Diderot",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "0437342a4e46",
+   "language": "en",
+   "text": "Knowledge may give weight, but accomplishments give luster, and many more people see than weigh.",
+   "author": "Philip Stanhope, 4th Earl of Chesterfield",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "aa8885b87e52",
+   "language": "en",
+   "text": "He who makes a beast of himself gets rid of the pain of being a man.",
+   "author": "Samuel Johnson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "4b1bfb26cbd9",
+   "language": "en",
+   "text": "Nothing is vulgar in itself but that talking and thinking make it so.",
+   "author": "Cesare Pavese",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1f3c4ba3f649",
+   "language": "en",
+   "text": "In the life of each of us … there is a place remote and islanded, and given to endless regret or secret happiness.",
+   "author": "Sarah Orne Jewett",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b5c4d5703cd5",
+   "language": "en",
+   "text": "The moral improvement of the nations and their individual components has not kept pace with the march of intellect and the advance of industry.",
+   "author": "Felix Adler",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "ef885fe34aba",
+   "language": "en",
+   "text": "The tradition of the oppressed teaches us that the \"state of emergency\" in which we live is not the exception but the rule.",
+   "author": "Walter Benjamin",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7abd37615d87",
+   "language": "en",
+   "text": "Everyone believes very easily whatever they fear or desire.",
+   "author": "Jean de La Fontaine",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "5eed9c71d73d",
+   "language": "en",
+   "text": "In dreams begins responsibility.",
+   "author": "William Butler Yeats",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fc32e7f4b878",
+   "language": "en",
+   "text": "A good life is a main argument.",
+   "author": "Ben Jonson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "917595fddaa9",
+   "language": "en",
+   "text": "Lost — Yesterday, somewhere between sunrise and sunset, two golden hours, each set with sixty diamond minutes. No reward is offered, for they are gone forever.",
+   "author": "Horace Mann",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "48f9b55dc1ed",
+   "language": "en",
+   "text": "Less depends upon the choice of words than upon this, that their introduction shall be justified by pregnant theorems.",
+   "author": "Carl Friedrich Gauss",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fd12c50cabe4",
+   "language": "en",
+   "text": "It is better not to express what one means than to express what one does not mean.",
+   "author": "Karl Kraus",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d89b1f7c219b",
+   "language": "en",
+   "text": "Charity is certainly greater than any rule. Moreover, all rules must lead to charity.",
+   "author": "Vincent de Paul",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "6cea917c3ddb",
+   "language": "en",
+   "text": "I like to praise and reward loudly, to blame quietly.",
+   "author": "Catherine II of Russia",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "bdc228d86e9a",
+   "language": "en",
+   "text": "If it were absolutely necessary to choose, I would rather be guilty of an immoral act than of a cruel one.",
+   "author": "Anatole France",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e46fbd8ea295",
+   "language": "en",
+   "text": "The first precept was never to accept a thing as true until I knew it as such without a single doubt.",
+   "author": "René Descartes",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "81b2147e9a28",
+   "language": "en",
+   "text": "Find things beautiful as much as you can, most people find too little beautiful.",
+   "author": "Vincent van Gogh",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "757f09349640",
+   "language": "en",
+   "text": "The virtues, like the body, become strong more by labor than by nourishment.",
+   "author": "Jean Paul",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8f4e40b5b4c0",
+   "language": "en",
+   "text": "I believe in one thing — that only a life lived for others is a life worth living.",
+   "author": "Albert Einstein",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "3f1e009d83a6",
+   "language": "en",
+   "text": "One has only as much morality as one has philosophy and poetry.",
+   "author": "Friedrich Schlegel",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2767c7900f7e",
+   "language": "en",
+   "text": "Never be insolent unless it is a deliberate decision, and only toward a man more powerful than yourself.",
+   "author": "Émile Chartier",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "4185893d6b61",
+   "language": "en",
+   "text": "Truly man is a marvellously vain, diverse, and undulating object. It is hard to found any constant and uniform judgement on him.",
+   "author": "Michel de Montaigne",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "6f7c792934a5",
+   "language": "en",
+   "text": "Sell not virtue to purchase wealth, nor Liberty to purchase power.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "901da797f17e",
+   "language": "en",
+   "text": "Gratitude is not only the greatest of virtues, but the parent of all others.",
+   "author": "Cicero",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "6f0c121d48b9",
+   "language": "en",
+   "text": "Blessed is the influence of one true, loving human soul on another.",
+   "author": "George Eliot",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "9ba6cda9bfeb",
+   "language": "en",
+   "text": "There is a Passion natural to the Mind of man, especially a free Man, which renders him impatient of Restraint.",
+   "author": "George Mason",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1716cd572cc2",
+   "language": "en",
+   "text": "To flee vice is the beginning of virtue, and to have got rid of folly is the beginning of wisdom.",
+   "author": "Horace",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "ea2eb470292a",
+   "language": "en",
+   "text": "Hatred is increased by being reciprocated, and can on the other hand be destroyed by love.",
+   "author": "Baruch Spinoza",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "afd4a61e9019",
+   "language": "en",
+   "text": "Had I been present at the Creation, I would have given some useful hints for the better ordering of the universe.",
+   "author": "Alfonso X of Castile",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "98b1c2b1d7a2",
+   "language": "en",
+   "text": "Opinions have caused more ills than the plague or earthquakes on this little globe of ours.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "824d504fbfbb",
+   "language": "en",
+   "text": "Bad times, hard times, this is what people keep saying; but let us live well, and times shall be good. We are the times: Such as we are, such are the times.",
+   "author": "Augustine of Hippo",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "0120a5fc20b6",
+   "language": "en",
+   "text": "You were born with wings. Why prefer to crawl through life?",
+   "author": "Rumi",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d4860bbac91c",
+   "language": "en",
+   "text": "I hold that mortal foolish who strives against the stress of necessity.",
+   "author": "Euripides",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e4d11a4c28df",
+   "language": "en",
+   "text": "The manner is often as important as the matter, sometimes more so.",
+   "author": "Philip Stanhope, 4th Earl of Chesterfield",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2f736b300c84",
+   "language": "en",
+   "text": "Nations, like men, have their infancy.",
+   "author": "Henry St John, 1st Viscount Bolingbroke",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "909996a6d6f9",
+   "language": "en",
+   "text": "Nothing is given so profusely as advice.",
+   "author": "François de La Rochefoucauld",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "56b04fe07632",
+   "language": "en",
+   "text": "Nothing is more frightful than to see ignorance in action.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b391b3811bc7",
+   "language": "en",
+   "text": "The ultimate notion of right is that which tends to the universal good; and when one's acting in a certain manner has this tendency, he has a right thus to act.",
+   "author": "Francis Hutcheson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "637899751249",
+   "language": "en",
+   "text": "Wait, thou child of hope, for Time shall teach thee all things.",
+   "author": "Martin Farquhar Tupper",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d7a5dacba839",
+   "language": "en",
+   "text": "People must help one another; it is nature's law.",
+   "author": "Jean de La Fontaine",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "a6f072280f06",
+   "language": "en",
+   "text": "If a composer could say what he had to say in words he would not bother trying to say it in music.",
+   "author": "Gustav Mahler",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "ba63a1e8b2c1",
+   "language": "en",
+   "text": "The most successful tempters and thus the most dangerous are the deluded deluders.",
+   "author": "Georg Christoph Lichtenberg",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "caffb3a2ac1d",
+   "language": "en",
+   "text": "Manners are the shadows of virtues; the momentary display of those qualities which our fellow creatures love, and respect.",
+   "author": "Sydney Smith",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "62aa5d8ca5ca",
+   "language": "en",
+   "text": "Faith is believing what you know ain't so.",
+   "author": "Mark Twain",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "27a744ea5913",
+   "language": "en",
+   "text": "It is human nature to think wisely and to act in an absurd fashion.",
+   "author": "Anatole France",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "aad917e80ecf",
+   "language": "en",
+   "text": "Movement will cease before we are weary of being useful.",
+   "author": "Leonardo da Vinci",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "23f8d47a9e63",
+   "language": "en",
+   "text": "I have ever deemed it more honorable and profitable, too, to set a good example than to follow a bad one.",
+   "author": "Thomas Jefferson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e19e461183b4",
+   "language": "en",
+   "text": "I will begin with this confession: whatever I have done in the course of my life, whether it be good or evil, has been done freely; I am a free agent.",
+   "author": "Giacomo Casanova",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "684ff5e0c152",
+   "language": "en",
+   "text": "It is at night that faith in light is admirable.",
+   "author": "Edmond Rostand",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "0f0ce6125e4d",
+   "language": "en",
+   "text": "Everybody continually tries to get away with as much as he can; and society is a marvelous machine which allows decent people to be cruel without realizing it.",
+   "author": "Émile Chartier",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "237f03c532e4",
+   "language": "en",
+   "text": "If there is any thing that keeps the mind open to angel visits, and repels the ministry of ill, it is human love.",
+   "author": "Nathaniel Parker Willis",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e00404d2d9bc",
+   "language": "en",
+   "text": "To make your children capable of honesty is the beginning of education.",
+   "author": "John Ruskin",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "473cdd4e4f01",
+   "language": "en",
+   "text": "Despicable means used to achieve laudable goals render the goals themselves despicable.",
+   "author": "Anton Chekhov",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "975c8ee6775e",
+   "language": "en",
+   "text": "Don't judge a man by the tales of others.",
+   "author": "G. I. Gurdjieff",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "007c83fbae06",
+   "language": "en",
+   "text": "Every body continues in its state of rest, or of uniform motion in a right line, unless it is compelled to change that state by forces impressed upon it.",
+   "author": "Isaac Newton",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "a6ec8a47efe9",
+   "language": "en",
+   "text": "Diseases of the mind are more common and more pernicious than diseases of the body.",
+   "author": "Cicero",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e62207cad53b",
+   "language": "en",
+   "text": "Surely all art is the result of one's having been in danger, of having gone through an experience all the way to the end, where no one can go any further.",
+   "author": "Rainer Maria Rilke",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "81cf8c4b7b16",
+   "language": "en",
+   "text": "Every reform, however necessary, will by weak minds be carried to an excess, that itself will need reforming.",
+   "author": "Samuel Taylor Coleridge",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "03ef19da4963",
+   "language": "en",
+   "text": "Even in his lowest swoop the mountain eagle is still higher than other birds upon the plain, even though they soar.",
+   "author": "Herman Melville",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "38250f168b10",
+   "language": "en",
+   "text": "Honor is like the eye, which cannot suffer the least impurity without damage. It is a precious stone, the price of which is lessened by a single flaw.",
+   "author": "Jacques-Bénigne Bossuet",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "76a04e95d532",
+   "language": "en",
+   "text": "We are today, as human beings, evolved and cultured far beyond the taboos which are inherent in our culture. This is a very important fact to realise.",
+   "author": "D. H. Lawrence",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "3a805e36b190",
+   "language": "en",
+   "text": "At certain moments, words are nothing; it is the tone in which they are uttered.",
+   "author": "Paul Bourget",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "15d88d437fbb",
+   "language": "en",
+   "text": "The fool has one great advantage over a man of sense — he is always satisfied with himself.",
+   "author": "Napoleon",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "759ff157b43d",
+   "language": "en",
+   "text": "There may be, and there ought to be, progress in the moral sphere. The moral truths which we have inherited from the past need to be expanded and restated.",
+   "author": "Felix Adler",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "3bfd9445957f",
+   "language": "en",
+   "text": "Good company and good discourse are the very sinews of virtue.",
+   "author": "Izaak Walton",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "5e1823fed7c1",
+   "language": "en",
+   "text": "Association with human beings lures one into self-observation.",
+   "author": "Franz Kafka",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "55b586564a05",
+   "language": "en",
+   "text": "The most dangerous untruths are truths moderately distorted.",
+   "author": "Georg Christoph Lichtenberg",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "13bd3507f040",
+   "language": "en",
+   "text": "I've learned one thing: you only really get to know a person after a fight. Only then can you judge their true character!",
+   "author": "Anne Frank",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fbc0c0671dcb",
+   "language": "en",
+   "text": "Among the smaller duties of life I hardly know any one more important than that of not praising where praise is not due.",
+   "author": "Sydney Smith",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "52b0dd5a0960",
+   "language": "en",
+   "text": "We never understand how little we need in this world until we know the loss of it.",
+   "author": "J. M. Barrie",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "83a3f6f1de4b",
+   "language": "en",
+   "text": "Good nature is more agreeable in conversation than wit, and gives a certain air to the countenance which is more amiable than beauty.",
+   "author": "Joseph Addison",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1f66d5ab2729",
+   "language": "en",
+   "text": "Man is so made that he can only find relaxation from one kind of labor by taking up another.",
+   "author": "Anatole France",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e2a4772d8d8c",
+   "language": "en",
+   "text": "Honesty is the first chapter in the book of wisdom.",
+   "author": "Thomas Jefferson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f29c6dbbf64a",
+   "language": "en",
+   "text": "Those who aim at faultless regularity will only produce mediocrity, and no one ever approaches perfection except by stealth, and unknown to themselves.",
+   "author": "William Hazlitt",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fe599afc64ad",
+   "language": "en",
+   "text": "What is man? … a strange union of matter and mind! A machine for converting material into spiritual force.",
+   "author": "Benjamin Peirce",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "5df99d041c3c",
+   "language": "en",
+   "text": "Show me a liar, and I'll show thee a thief.",
+   "author": "George Herbert",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "70c19667184a",
+   "language": "en",
+   "text": "It is not enough to have a good mind. The main thing is to use it well.",
+   "author": "René Descartes",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8232866fa024",
+   "language": "en",
+   "text": "A timid person is frightened before a danger, a coward during the time, and a courageous person afterward.",
+   "author": "Jean Paul",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "0fa6a15c2fd9",
+   "language": "en",
+   "text": "The most manifest sign of wisdom is a continual cheerfulness; her state is like that in the regions above the moon, always clear and serene.",
+   "author": "Michel de Montaigne",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "eaf2a9241623",
+   "language": "en",
+   "text": "Music expresses that which cannot be said and on which it is impossible to be silent.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "3e4478266331",
+   "language": "en",
+   "text": "If we could first know where we are, and whither we are tending, we could then better judge what to do, and how to do it.",
+   "author": "Abraham Lincoln",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d55129629a97",
+   "language": "en",
+   "text": "Justice, sir, is the great interest of man on Earth. It is the ligament which holds civilized beings and civilized nations together.",
+   "author": "Daniel Webster",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "565f85aa0378",
+   "language": "en",
+   "text": "An honorable defeat is better than a dishonorable victory.",
+   "author": "Millard Fillmore",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "226ad1f063d4",
+   "language": "en",
+   "text": "We are to admit no more causes of natural things than such as are both true and sufficient to explain their appearances.",
+   "author": "Isaac Newton",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d6cbfde032c4",
+   "language": "en",
+   "text": "Let the welfare of the people be the ultimate law.",
+   "author": "Cicero",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1707daca8906",
+   "language": "en",
+   "text": "Nothing is more humiliating than to see idiots succeed in enterprises we have failed in.",
+   "author": "Gustave Flaubert",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1291b0bfb7be",
+   "language": "en",
+   "text": "You shall judge of a man by his foes as well as by his friends.",
+   "author": "Joseph Conrad",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fafc762b0934",
+   "language": "en",
+   "text": "I'm not afraid of storms, for I'm learning how to sail my ship.",
+   "author": "Louisa May Alcott",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "5d33d14192e8",
+   "language": "en",
+   "text": "The haste of a fool is the slowest thing in the world.",
+   "author": "Thomas Shadwell",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "52ac7c11c4e1",
+   "language": "en",
+   "text": "Often the fear of one evil leads us into a worse.",
+   "author": "Nicolas Boileau-Despréaux",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7451af2a3f33",
+   "language": "en",
+   "text": "The number of those who undergo the fatigue of judging for themselves is very small indeed!",
+   "author": "Richard Brinsley Sheridan",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8b4acfb2f364",
+   "language": "en",
+   "text": "There are two worlds: the world that we can measure with line and rule, and the world we feel with our hearts and imagination.",
+   "author": "Leigh Hunt",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e173c37c8b26",
+   "language": "en",
+   "text": "What often prevents us from abandoning ourselves to one vice is that we have several.",
+   "author": "François de La Rochefoucauld",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "0696812e2b9f",
+   "language": "en",
+   "text": "I have wedded the cause of human improvement, staked on it my fortune, my reputation and my life.",
+   "author": "Frances Wright",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d6fb9a34a7d7",
+   "language": "en",
+   "text": "Behaviour is a mirror in which everyone shows his image.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "787def845606",
+   "language": "en",
+   "text": "The right method in any particular case must be largely determined by the nature of the problem.",
+   "author": "Arnold Toynbee",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "55ee2ae5f268",
+   "language": "en",
+   "text": "If we all worked on the assumption that what is accepted as true is really true, there would be little hope of advance.",
+   "author": "Orville Wright",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8e826508c1c2",
+   "language": "en",
+   "text": "A painting is finished when the artist says it is finished.",
+   "author": "Rembrandt",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "88a4f97bf424",
+   "language": "en",
+   "text": "Our reason is always disappointed by the inconstancy of appearances.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "52bd9e4b3280",
+   "language": "en",
+   "text": "Parents can only give good advice or put them on the right paths, but the final forming of a person's character lies in their own hands.",
+   "author": "Anne Frank",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "083afe7981d2",
+   "language": "en",
+   "text": "The illusion which exalts us is dearer to us than ten thousand truths.",
+   "author": "Aleksandr Pushkin",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7c738da0f408",
+   "language": "en",
+   "text": "In his own way each man must struggle, lest the moral law become a far-off abstraction utterly separated from his active life.",
+   "author": "Jane Addams",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8a2bd665f6b4",
+   "language": "en",
+   "text": "How very little can be done under the spirit of fear.",
+   "author": "Florence Nightingale",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "0d1a172a9cb1",
+   "language": "en",
+   "text": "Love does not rule; but it trains, and that is more.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2f41149f0077",
+   "language": "en",
+   "text": "How sickness enlarges the dimensions of a man's self to himself! he is his own exclusive object. Supreme selfishness is inculcated upon him as his only duty.",
+   "author": "Charles Lamb",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "19b51872dd56",
+   "language": "en",
+   "text": "Beauty is nothing other than the promise of happiness.",
+   "author": "Stendhal",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d98e77247f0f",
+   "language": "en",
+   "text": "To understand a science it is necessary to know its history.",
+   "author": "Auguste Comte",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b025e6dde432",
+   "language": "en",
+   "text": "Truth is the only merit that gives dignity and worth to history.",
+   "author": "John Dalberg-Acton, 1st Baron Acton",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "70ef7058f61f",
+   "language": "en",
+   "text": "What is earnest is not always true; on the contrary, error is often more earnest than truth.",
+   "author": "Benjamin Disraeli",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1c52c7f694a6",
+   "language": "en",
+   "text": "To be self-contented is to be vile and ignorant, and that to aspire is better than to be blindly and impotently happy.",
+   "author": "Edwin Abbott Abbott",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "76bf6768f6cd",
+   "language": "en",
+   "text": "Do not read as children do to enjoy themselves, or, as the ambitious do to educate themselves. No, read to live.",
+   "author": "Gustave Flaubert",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "84063d6b6ddf",
+   "language": "en",
+   "text": "What we become depends on what we read after all of the professors have finished with us. The greatest university of all is a collection of books.",
+   "author": "Thomas Carlyle",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "42a1f9ca3f8a",
+   "language": "en",
+   "text": "There is nothing in this world constant, but inconstancy.",
+   "author": "Jonathan Swift",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "9ab64a92ca74",
+   "language": "en",
+   "text": "I have laboured carefully, not to mock, lament, or execrate human actions, but to understand them.",
+   "author": "Baruch Spinoza",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fe2c881caa12",
+   "language": "en",
+   "text": "Every good poet includes a critic; the reverse will not hold.",
+   "author": "William Shenstone",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "eea8a59d615d",
+   "language": "en",
+   "text": "Good sense travels on the well-worn paths; genius, never. And that is why the crowd, not altogether without reason, is so ready to treat great men as lunatics.",
+   "author": "Cesare Lombroso",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "85ced23810dd",
+   "language": "en",
+   "text": "The melancholy thing in our public life is the insane desire to get higher.",
+   "author": "Rutherford B. Hayes",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1f844924c599",
+   "language": "en",
+   "text": "The measure may be thought bold, but I am of the opinion the boldest are the safest.",
+   "author": "Horatio Nelson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "9b4478b2dfcc",
+   "language": "en",
+   "text": "Only great souls know the grandeur there is in charity.",
+   "author": "Jacques-Bénigne Bossuet",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1398ea1d3fb4",
+   "language": "en",
+   "text": "Men are often capable of greater things than they perform. They are sent into the world with bills of credit, and seldom draw to their full extent.",
+   "author": "Horace Walpole",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "52d0fd191aa7",
+   "language": "en",
+   "text": "Advice is seldom welcome; and those who want it the most always like it the least.",
+   "author": "Philip Stanhope, 4th Earl of Chesterfield",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "c3d129e9ff39",
+   "language": "en",
+   "text": "Only what we have wrought into our character during life can we take away with us.",
+   "author": "Alexander von Humboldt",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "126147d886b7",
+   "language": "en",
+   "text": "Some day you will know for yourself that it is almost as true to say that one recovers from all things as that there is nothing which does not leave its scar.",
+   "author": "Paul Bourget",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7812cc6e24eb",
+   "language": "en",
+   "text": "One ought, every day at least, to hear a little song, read a good poem, see a fine picture, and, if it were possible, to speak a few reasonable words.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b0ed7c925dd1",
+   "language": "en",
+   "text": "Memories and possibilities are ever more hideous than realities.",
+   "author": "H. P. Lovecraft",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e3c9d9a1064c",
+   "language": "en",
+   "text": "An intelligent man neither allows himself to be controlled nor attempts to control others; he wishes reason alone to rule, and that always.",
+   "author": "Jean de La Bruyère",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f38899a8ae76",
+   "language": "en",
+   "text": "It is as fatal as it is cowardly to blink facts because they are not to our taste.",
+   "author": "John Tyndall",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "ab40d9fd27a6",
+   "language": "en",
+   "text": "Familiarity with danger makes a brave man braver, but less daring. Thus with seamen: he who goes the oftenest round Cape Horn goes the most circumspectly.",
+   "author": "Herman Melville",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "4a4354c3908b",
+   "language": "en",
+   "text": "Life is to be fortified by many friendships. To love, and to be loved, is the greatest happiness of existence.",
+   "author": "Sydney Smith",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "4c0e1f08bb5d",
+   "language": "en",
+   "text": "The human soul is on its journey from the law to love, from discipline to liberation, from the moral plane to the spiritual.",
+   "author": "Rabindranath Tagore",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "effbca602d7b",
+   "language": "en",
+   "text": "The presence of irony does not necessarily mean that the earnestness is excluded. Only assistant professors assume that.",
+   "author": "Søren Kierkegaard",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "c02992267532",
+   "language": "en",
+   "text": "Philosophy is properly Home-sickness; the wish to be everywhere at home.",
+   "author": "Novalis",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "64c50363cd4f",
+   "language": "en",
+   "text": "Irony is the gaiety of reflection and the joy of wisdom.",
+   "author": "Anatole France",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "795fdd9bb9e4",
+   "language": "en",
+   "text": "Nothing is more dangerous than an idea, when it's the only one we have.",
+   "author": "Émile Chartier",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "c222b048314f",
+   "language": "en",
+   "text": "Charity begins at home, and justice begins next door.",
+   "author": "Charles Dickens",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8f677db177a8",
+   "language": "en",
+   "text": "A literature that is alive does not live by yesterday's clock, nor by today's but by tomorrow's.",
+   "author": "Yevgeny Zamyatin",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2d6033c38b55",
+   "language": "en",
+   "text": "Let great authors have their due, as time, which is the author of authors, be not deprived of his due, which is, further and further to discover truth.",
+   "author": "Francis Bacon",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b7ecc5a25307",
+   "language": "en",
+   "text": "The disease of an evil conscience is beyond the practice of all the physicians of all the countries in the world.",
+   "author": "William Ewart Gladstone",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "23bf5e35c6d7",
+   "language": "en",
+   "text": "The good author is he who contemplates without marked joy or excessive sorrow the adventures of his soul amongst criticisms.",
+   "author": "Joseph Conrad",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "0f41e17d9140",
+   "language": "en",
+   "text": "The mind has greater power over the emotions and is less subject thereto, in so far as it understands all things as necessary.",
+   "author": "Baruch Spinoza",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "ef53db89b437",
+   "language": "en",
+   "text": "Hope has two beautiful daughters. Their names are anger and courage; anger at the way things are, and courage to see that they do not remain the way they are.",
+   "author": "Augustine of Hippo",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "471e9257115c",
+   "language": "en",
+   "text": "A wise man ought not to desire to inhabit that country where men have more authority than laws.",
+   "author": "Walter Raleigh",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "6e5f490deaca",
+   "language": "en",
+   "text": "There is no man alone, because every man is a Microcosm, and carries the whole world about him.",
+   "author": "Thomas Browne",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b38db0e554bf",
+   "language": "en",
+   "text": "Men more frequently require to be reminded than informed.",
+   "author": "Samuel Johnson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "c1afde6d6a9e",
+   "language": "en",
+   "text": "It is not a great misfortune to be of service to ingrates, but it is an intolerable one to be obliged to a dishonest man.",
+   "author": "François de La Rochefoucauld",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "c306b08f9bdd",
+   "language": "en",
+   "text": "Let us not pretend to doubt in philosophy what we do not doubt in our hearts.",
+   "author": "Charles Sanders Peirce",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "79e8cc78cc0b",
+   "language": "en",
+   "text": "We do not free ourselves from something by avoiding it, but only by living though it.",
+   "author": "Cesare Pavese",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "c972d6850232",
+   "language": "en",
+   "text": "True art, springing fresh from Nature, must have in it, to live, much of the glance of an eye, much of the sound of a voice, much of the life of a life.",
+   "author": "Louis Sullivan",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "52f2221e709f",
+   "language": "en",
+   "text": "There are conditions of blindness so voluntary that they become complicity.",
+   "author": "Paul Bourget",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "4b854545a211",
+   "language": "en",
+   "text": "If you make people think they're thinking, they'll love you; But if you really make them think, they'll hate you.",
+   "author": "Don Marquis",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "dce1e12b75e6",
+   "language": "en",
+   "text": "The plan of \"counting the chickens before they are hatched\" is an error of ancient date, but it does not seem to improve by age.",
+   "author": "P. T. Barnum",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b781fd11c991",
+   "language": "en",
+   "text": "A prince who is not wise himself will never take good advice.",
+   "author": "Niccolò Machiavelli",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7bf1ab0c3dc2",
+   "language": "en",
+   "text": "Philosophy is a battle against the bewitchment of our intelligence by means of our language.",
+   "author": "Ludwig Wittgenstein",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "6672083889c1",
+   "language": "en",
+   "text": "There never was night that had no morn.",
+   "author": "Dinah Craik",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fb1263e487e5",
+   "language": "en",
+   "text": "Doubt comes in at the window, when Inquiry is denied at the door.",
+   "author": "Benjamin Jowett",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "3feb9840eca2",
+   "language": "en",
+   "text": "The most incomprehensible thing about the world is that it is comprehensible.",
+   "author": "Albert Einstein",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "ff52641e2cb0",
+   "language": "en",
+   "text": "The whole secret of life is to be interested in one thing profoundly and a thousand other things well.",
+   "author": "Hugh Walpole",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1967b916b8e1",
+   "language": "en",
+   "text": "A favor well bestowed is almost as great an honor to him who confers it as to him who receives it.",
+   "author": "Richard Steele",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d0ee349d2d9c",
+   "language": "en",
+   "text": "Persuasion, indeed, is a kind of force. It consists in showing a person the consequences of his actions. It is, in a word, force applied through the mind.",
+   "author": "James Fitzjames Stephen",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "4814348c8c2c",
+   "language": "en",
+   "text": "Let us give Nature a chance; she knows her business better than we do.",
+   "author": "Michel de Montaigne",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "28a8984eb793",
+   "language": "en",
+   "text": "Arbitrary power is most easily established on the ruins of liberty abused to licentiousness.",
+   "author": "George Washington",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d74d1ca8b239",
+   "language": "en",
+   "text": "No man likes to have his intelligence or good faith questioned, especially if he has doubts about it himself.",
+   "author": "Henry Adams",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "732100b65ac3",
+   "language": "en",
+   "text": "We that are true lovers run into strange capers; but as all is mortal in nature, so is all nature in love mortal in folly.",
+   "author": "William Shakespeare",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d9335e4bc1c8",
+   "language": "en",
+   "text": "To every action there is always opposed an equal reaction; or the mutual actions of two bodies upon each other are always equal, and directed to contrary parts.",
+   "author": "Isaac Newton",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8d82581ee7b5",
+   "language": "en",
+   "text": "Life is the art of drawing sufficient conclusions from insufficient premises.",
+   "author": "Samuel Butler",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1e1e2e8f93b8",
+   "language": "en",
+   "text": "I never wonder to see men wicked, but I often wonder to see them not ashamed.",
+   "author": "Jonathan Swift",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "9c0950ab16d4",
+   "language": "en",
+   "text": "Where there is much pretension, much has been borrowed: nature never pretends.",
+   "author": "Johann Kaspar Lavater",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f28534199e1e",
+   "language": "en",
+   "text": "A man has generally the good or ill qualities which he attributes to mankind.",
+   "author": "William Shenstone",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "5279dfae0460",
+   "language": "en",
+   "text": "There is no better way of exercising the imagination than the study of law. No poet ever interpreted nature as freely as a lawyer interprets the truth.",
+   "author": "Jean Giraudoux",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "00e7ec54c84a",
+   "language": "en",
+   "text": "We swallow greedily any lie that flatters us, but we sip only little by little at a truth we find bitter.",
+   "author": "Denis Diderot",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "fad09e7b7af9",
+   "language": "en",
+   "text": "Refusal to believe until proof is given is a rational position; denial of all outside of our own limited experience is absurd.",
+   "author": "Annie Besant",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e8d97bd27749",
+   "language": "en",
+   "text": "In the mental disturbance and effort of writing, what sustains you is the certainty that on every page there is something left unsaid.",
+   "author": "Cesare Pavese",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "288a94ada252",
+   "language": "en",
+   "text": "I am forced, as I have often said, to try to make myself laugh, that I may not cry: for one or other I must do.",
+   "author": "Samuel Richardson",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "43b12acdcc24",
+   "language": "en",
+   "text": "All Profound things, and emotions of things are preceded and attended by Silence.",
+   "author": "Herman Melville",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "06a3e7f1570f",
+   "language": "en",
+   "text": "Acquire the art of detachment, the virtue of method, and the quality of thoroughness, but above all the grace of humility.",
+   "author": "William Osler",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "dc4e039a34f9",
+   "language": "en",
+   "text": "One tells as few lies as possible only by telling as few lies as possible, and not by having the least possible opportunity to do so.",
+   "author": "Franz Kafka",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "a8a56e31d9bf",
+   "language": "en",
+   "text": "A mere trifle consoles us, for a mere trifle distresses us.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2afa1b8fb188",
+   "language": "en",
+   "text": "Only the dreamer shall understand realities, though, in truth, his dreaming must not be out of proportion to his waking!",
+   "author": "Margaret Fuller",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2e165b190cb0",
+   "language": "en",
+   "text": "The first method for estimating the intelligence of a ruler is to look at the men he has around him.",
+   "author": "Niccolò Machiavelli",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "c7288f0e0645",
+   "language": "en",
+   "text": "I cannot hold with those who wish to put down the insignificant chatter of the world.",
+   "author": "Anthony Trollope",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7b025dc5272b",
+   "language": "en",
+   "text": "I honestly beleave it iz better tew know nothing than two know what ain't so.",
+   "author": "Josh Billings",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "56468c311261",
+   "language": "en",
+   "text": "There is … no prejudice so strong as that which arises from a fancied exemption from all prejudice.",
+   "author": "William Hazlitt",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "105c101975ae",
+   "language": "en",
+   "text": "Discussion is an exchange of knowledge; argument an exchange of ignorance.",
+   "author": "Robert Quillen",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "6cc68d7d81eb",
+   "language": "en",
+   "text": "Doth the reality of sensible things consist in being perceived? or, is it something distinct from their being perceived, and that bears no relation to the mind?",
+   "author": "George Berkeley",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "a3cf3cd9ffc0",
+   "language": "en",
+   "text": "Self-respect is the cornerstone of all virtue.",
+   "author": "John Herschel",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "a0cfddba95fe",
+   "language": "en",
+   "text": "Build up your weaknesses until they become your strong points.",
+   "author": "Knute Rockne",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7a802e4d8dfd",
+   "language": "en",
+   "text": "More noise occurs from a single man shouting than a hundred thousand who are quiet.",
+   "author": "José de San Martín",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f47abb764baa",
+   "language": "en",
+   "text": "Take nothing on its looks; take everything on evidence. There's no better rule.",
+   "author": "Charles Dickens",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "e20dbb7a02d3",
+   "language": "en",
+   "text": "Nothing doth more hurt in a state than that cunning men pass for wise.",
+   "author": "Francis Bacon",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f3a7c16f6785",
+   "language": "en",
+   "text": "I imagine that a hero is a man who does what he can. The others do not do it.",
+   "author": "Romain Rolland",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "ce8cef4203c3",
+   "language": "en",
+   "text": "Our duty is to feel what is great and love what is beautiful — not to accept all the social conventions and the infamies they impose on us.",
+   "author": "Gustave Flaubert",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f823801af028",
+   "language": "en",
+   "text": "He who has begun has half done. Dare to be wise; begin!",
+   "author": "Horace",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7ba9dac0a33e",
+   "language": "en",
+   "text": "Virtue is not always amiable. Integrity is sometimes ruined by prejudices and by passions.",
+   "author": "John Adams",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "66d4b5d1b18f",
+   "language": "en",
+   "text": "One of the tests of the civilization of people is the treatment of its criminals.",
+   "author": "Rutherford B. Hayes",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "1b53c8eb4edb",
+   "language": "en",
+   "text": "The greatest weakness of all weaknesses is to fear too much to appear weak.",
+   "author": "Jacques-Bénigne Bossuet",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7ceae6f26388",
+   "language": "en",
+   "text": "Whenever you feel like criticizing any one... just remember that all the people in this world haven't had the advantages that you've had.",
+   "author": "F. Scott Fitzgerald",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "ed0d7d84c25e",
+   "language": "en",
+   "text": "Let it be your maxim through life, to know all you can know, yourself; and never to trust implicitly to the informations of others.",
+   "author": "Philip Stanhope, 4th Earl of Chesterfield",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "d7912efd6fbb",
+   "language": "en",
+   "text": "There comes a day when, for someone who has persecuted us, we feel only indifference, a weariness at his stupidity. Then we forgive him.",
+   "author": "Cesare Pavese",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "5360619a9e0a",
+   "language": "en",
+   "text": "Are you still to learn that the end and perfection of our victories is to avoid the vices and infirmities of those whom we subdue?",
+   "author": "Alexander the Great",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "3baf8d09c743",
+   "language": "en",
+   "text": "Hatred, as well as love, renders its votaries credulous.",
+   "author": "Jean-Jacques Rousseau",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "eb39e64ca558",
+   "language": "en",
+   "text": "People almost invariably arrive at their beliefs not on the basis of proof but on the basis of what they find attractive.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "8e1ea1c2926e",
+   "language": "en",
+   "text": "We're all alive, but we don't know why or what for; we're all searching for happiness; we're all leading lives that are different and yet the same.",
+   "author": "Anne Frank",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "7af1ec35225e",
+   "language": "en",
+   "text": "There are two kinds of fools: one says, \"This is old, therefore it is good\"; the other says, \"This is new, therefore it is better.\"",
+   "author": "William Ralph Inge",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "48be09634d76",
+   "language": "en",
+   "text": "The freedom of all is essential to my freedom.",
+   "author": "Mikhail Bakunin",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "6458711f85a0",
+   "language": "en",
+   "text": "He who tells a lie, is not sensible how great a task he undertakes; for he must be forced to invent twenty more to maintain that one.",
+   "author": "Alexander Pope",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "0488ab805664",
+   "language": "en",
+   "text": "Humanity may endure the loss of everything: all its possessions may be torn away without infringing its true dignity; — all but the possibility of improvement.",
+   "author": "Johann Gottlieb Fichte",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "dd64deaf3e6f",
+   "language": "en",
+   "text": "It is a callous age; we have seen so many marvels that we are ashamed to marvel more; the seven wonders of the world have become seven thousand wonders.",
+   "author": "L. Frank Baum",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "cd2ce46d9f0a",
+   "language": "en",
+   "text": "You can judge the quality of their faith from the way they behave. Discipline is an index to doctrine.",
+   "author": "Tertullian",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "3a6fc7ead61c",
+   "language": "en",
+   "text": "If fifty million people say a foolish thing, it is still a foolish thing.",
+   "author": "Anatole France",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "02d05a268baf",
+   "language": "en",
+   "text": "He who thinks little, errs much.",
+   "author": "Leonardo da Vinci",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "2e552f6416e4",
+   "language": "en",
+   "text": "The true barbarian is he who thinks every thing barbarous but his own tastes and prejudices.",
+   "author": "William Hazlitt",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "3deb679aca8b",
+   "language": "en",
+   "text": "The world is in greater peril from those who tolerate or encourage evil than from those who actually commit it.",
+   "author": "Albert Einstein",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b3894e40daa8",
+   "language": "en",
+   "text": "Among all the diseases of the mind there is not one more epidemical or more pernicious than the love of flattery.",
+   "author": "Richard Steele",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "af2dba2407fb",
+   "language": "en",
+   "text": "The greatest barrier to consciousness is the belief that one is already conscious.",
+   "author": "P. D. Ouspensky",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "48173bb80d1e",
+   "language": "en",
+   "text": "The way of the world is to make laws, but follow customs.",
+   "author": "Michel de Montaigne",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "f2c285495c81",
+   "language": "en",
+   "text": "Great perils have this beauty, that they bring to light the fraternity of strangers.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "b2a9dfd1c73b",
+   "language": "en",
+   "text": "One half of the people of this Nation today are utterly powerless to blot from the statute books an unjust law, or to write there a new and just one.",
+   "author": "Susan B. Anthony",
+   "kind": "quote",
+   "sourceId": "wikiquote-en-daily"
+  },
+  {
+   "id": "93d6f563b27c",
+   "language": "vi",
+   "text": "Chín mươi thì kể xuân đà muộn\nXuân ấy qua thì xuân khác còn",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "eca90ba47f8a",
+   "language": "vi",
+   "text": "Có thuở được thời mèo đuổi chuột\nĐến khi thất thế kiến tha bò",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "efdcedda908b",
+   "language": "vi",
+   "text": "Thớt có tanh tao ruồi đậu đến\nAng không mật mỡ kiến bò chi",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "9ee66d270821",
+   "language": "vi",
+   "text": "Hoa càng khoe nở, hoa nên rữa\nNước chứa cho đầy, nước ắt vơi",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "dbe1c6b48951",
+   "language": "vi",
+   "text": "Thế gian biến cải vũng nên đồi\nMặn, nhạt, chua, cay, lẫn ngọt bùi",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "e1836ea21351",
+   "language": "vi",
+   "text": "Làm người hay một chớ hay hai\nChớ cậy rằng hơn, chớ cậy tài",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "3201724221d8",
+   "language": "vi",
+   "text": "Làm người chớ thấy tài mà cậy\nCó nhọn bao nhiêu lại có tù",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d2d1e3b3d23c",
+   "language": "vi",
+   "text": "Ta dại, ta tìm nơi vắng vẻ\nNgười khôn, người đến chốn lao xao",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "1c686b15b0dd",
+   "language": "vi",
+   "text": "Làm người có dại mới nên khôn\nChớ dại ngây si, chớ quá khôn",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "929aff5ec15c",
+   "language": "vi",
+   "text": "Chớ cậy rằng khôn khinh rẻ dại\nGặp thời, dại cũng hoá ra khôn",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "0cedea935d92",
+   "language": "vi",
+   "text": "Thuở khó dẫu chào, chào cũng lảng\nKhi giàu chẳng hỏi, hỏi thời quen",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "60d4580753cd",
+   "language": "vi",
+   "text": "Đạo ở mình ta lấy đạo trung\nChớ cho đục, chớ cho trong",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "43c705875acf",
+   "language": "vi",
+   "text": "Lưỡi thế ngẫm xem, mềm tựa lạt\nMiệng người toan lại, sắc như chông",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "5eb327b571fe",
+   "language": "vi",
+   "text": "Rượu đến cội cây ta sẽ uống\nNhìn xem phú quý tựa chiêm bao",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "865643f1418f",
+   "language": "vi",
+   "text": "Có ai biết được lòng tri kỷ\nVời vợi non cao nguyệt một vừng",
+   "author": "Nguyễn Bỉnh Khiêm",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "175f24f5afc1",
+   "language": "vi",
+   "text": "Đừng lo mình không có chức vị, chỉ lo mình không đủ tài để nhận lấy chức vị.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "2b37f21553cb",
+   "language": "vi",
+   "text": "Dùng thì đừng nghi, nghi thì đừng dùng.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b804c33020c9",
+   "language": "vi",
+   "text": "Muốn biết người phải nghe họ nói.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "9868d0b7596c",
+   "language": "vi",
+   "text": "Càng lên cao, chân trời càng xa, tầm mắt càng rộng.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "a1f704191cf5",
+   "language": "vi",
+   "text": "Ngồi bàn tiệc đừng ra vẻ anh hùng, vì rượu đã làm cho lắm người gục ngã.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "621a8b6d6d0e",
+   "language": "vi",
+   "text": "Học cho rộng, hỏi cho kỹ, nghĩ cho cẩn thận, phân biệt cho rõ, làm cho hết sức.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "f73ef39c7989",
+   "language": "vi",
+   "text": "Người quân tử cầu ở mình, kẻ tiểu nhân cầu ở người.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "20a430b0754c",
+   "language": "vi",
+   "text": "Học đi với hành, không chỉ nói cho qua chuyện",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "4705d10faa9f",
+   "language": "vi",
+   "text": "Trong việc trị quốc, phải thận trọng không hứa ẩu, biết đãi người hiền, phải được lòng dân.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "5cd30325ff28",
+   "language": "vi",
+   "text": "Trị dân dùng pháp chế, hình phạt là chính, dân không dám làm điều phạm pháp, trị dân dùng đạo đức, dùng phép tắc, lòng tốt và nhân cách sẽ cảm hoá được dân",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "9322c5dd1140",
+   "language": "vi",
+   "text": "Ngẫm nghĩ việc xưa để hiểu việc nay, hành vi đáng làm thầy người khác.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "a309432bf0ab",
+   "language": "vi",
+   "text": "Biết thì nói là biết, không biết thì nói là không biết, vậy mới thật là biết.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "7025c231f912",
+   "language": "vi",
+   "text": "Người không có chữ tín, chẳng làm chi nên việc.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "557ce0bb3779",
+   "language": "vi",
+   "text": "Không nhìn điều sai, không nghe điều tầm bậy, không nói điều trái, không làm điều quấy.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "e055b0611172",
+   "language": "vi",
+   "text": "Bản thân làm điều phải, không ra lệnh người cũng nghe; không đúng thì có ra lệnh người cũng không nghe.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "230a814364d2",
+   "language": "vi",
+   "text": "Tụ họp nhau cả ngày, nói năng tào lao, làm những điều nhỏ mọn, nguy lắm thay!",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "c79f542ec2b8",
+   "language": "vi",
+   "text": "Sinh ra mà đã biết, là bậc tiên; học rồi mới biết, là bậc thứ; gặp cảnh khốn nạn rồi mới chịu học, lại còn thấp hơn nữa. Thấp nhất là gặp cảnh khốn nạn rồi mà vẫn không chịu học.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "caab3cbecabc",
+   "language": "vi",
+   "text": "No cơm rửng mỡ chẳng có gì để làm. So với giới cờ bạc, họ còn tệ hơn nữa, vì ít ra giới cờ bạc cũng có việc để làm.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "2be7d2628cb7",
+   "language": "vi",
+   "text": "Biết mà học không bằng thích mà học, thích mà học không bằng vui say mà học.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "76a425090baa",
+   "language": "vi",
+   "text": "Đến mùa giá lạnh mới biết cây tùng, cây bách rụng lá sau cùng",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "74c4786f014e",
+   "language": "vi",
+   "text": "Biết thì nói biết, không biết thì nói không biết, như thế cũng là người thông minh có hiểu biết rồi vậy.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "62c147bc3c24",
+   "language": "vi",
+   "text": "Ba người cùng đi với nhau, trong hai người thế nào cũng có một người đáng làm thầy ta. Ta chọn điều tốt để học theo, còn điều không tốt thì biết để sửa chữa.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "bd491074ff18",
+   "language": "vi",
+   "text": "Cung kính mà thiếu lễ thì làm thân mình lao nhọc. Cẩn thận mà thiếu lễ thì trở thành nhút nhát. Dũng cảm mà thiếu lễ sẽ trở thành loạn nghịch. Ngay thẳng mà thiếu lễ sẽ trở nên thô lỗ.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b205378dc19c",
+   "language": "vi",
+   "text": "Người quân tử quan tâm đến đạo đức, kẻ tiểu nhân khao khát ruộng vườn nhà cửa. Người quân tử quan tâm đến phép tắc, kẻ tiểu nhân mong cầu ân huệ.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "cae12d13cbb8",
+   "language": "vi",
+   "text": "Chỉ có người có đức nhân mới có thể hay yêu người và hay ghét người.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "bd8fa2123673",
+   "language": "vi",
+   "text": "Sai lầm người ta mắc phải có quan hệ đến loại người. Loại người như thế nào thì sẽ phạm sai lầm như thế ấy. Xem sai lầm của một người đã phạm, có thể biết người đó có đức nhân hay không.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "3be936878a9b",
+   "language": "vi",
+   "text": "Người quân tử là người tìm cách cứu người, chứ không thể nhảy xuống giếng mà hại thân. Người quân tử có thể bị lừa bởi những điều có lý nhưng không thể bị hại bởi những điều xằng bậy vô lý.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "66bec72329e8",
+   "language": "vi",
+   "text": "Nhìn thấy việc chính nghĩa không dám làm, là không có dũng khí.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "c1a5ff7c2529",
+   "language": "vi",
+   "text": "Người xưa không để khinh suất khi nói ra, bởi sợ xấu hổ vì không thực hiện được lời mình đã nói.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "cc0ec953ef3d",
+   "language": "vi",
+   "text": "Người quân tử ung dung mà không kiêu căng, kẻ tiểu nhân kiêu căng mà không ung dung. Người quân tử luôn thẳng thắn, vô tư. Kẻ tiểu nhân lúc nào cũng lo lắng, u sầu.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6d23f4f827bf",
+   "language": "vi",
+   "text": "Người thiện là người không theo dấu chân của người khác mà đi nhưng trình độ học vấn của họ cũng chưa đến mức thật hoàn thiện.",
+   "author": "Khổng Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "1f8018abe430",
+   "language": "vi",
+   "text": "Đạo sinh nhất, nhất sinh nhị, nhị sinh tam, tam sinh vạn vật.",
+   "author": "Lão Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b8a8c103b2d7",
+   "language": "vi",
+   "text": "Người thuận theo đất, đất thuận theo trời",
+   "author": "Lão Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "85f5a1efbb3a",
+   "language": "vi",
+   "text": "Tự biết mình là người sáng suốt",
+   "author": "Lão Tử",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "047a892432fe",
+   "language": "vi",
+   "text": "Tình bạn tức là một linh hồn cùng sống trong hai thân thể.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6e28aabfeed3",
+   "language": "vi",
+   "text": "Hy vọng là một giấc mơ có thực.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "420c9e09632d",
+   "language": "vi",
+   "text": "Cảnh thiên nhiên lúc nào cũng đẹp.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "546b70d6e41b",
+   "language": "vi",
+   "text": "Bạn của ta không thể là bạn của mọi người.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "bd33c3de1791",
+   "language": "vi",
+   "text": "Bước đầu tiên quan trọng hơn phân nửa của mục tiêu.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "ec7cc918aaaa",
+   "language": "vi",
+   "text": "Câu nói hay phải rõ ràng mà không nhàm.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6b4aa249305d",
+   "language": "vi",
+   "text": "Con người gom nhau lại trong thành phố để sống. Họ ở với nhau để hưởng thú vui cuộc đời.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "085506382cde",
+   "language": "vi",
+   "text": "Chính nhờ kinh nghiệm mà khoa học và nghệ thuật tiến bộ nơi con người.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "299b25b50ec6",
+   "language": "vi",
+   "text": "Dấu hiệu đặc trưng của nhà thông thái là khả năng dạy học.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "7bcd1f04ae6b",
+   "language": "vi",
+   "text": "Điều tốt không đủ để bảo đảm hạnh phúc nhưng điều xấu đủ để bảo đảm bất hạnh.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "da4d0f44ab4e",
+   "language": "vi",
+   "text": "Kẻ dốt khẳng định, người thông thái nghi ngờ, nhà hiền triết suy nghĩ.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "766b92adfe2b",
+   "language": "vi",
+   "text": "Kẻ khôn ngoan theo đuổi sự không đau đớn chứ không phải đi theo thú vui.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d8a5ad78fcc5",
+   "language": "vi",
+   "text": "Yêu là vui hưởng chớ không phải vui hưởng nghĩa là được yêu.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d7c0201f9add",
+   "language": "vi",
+   "text": "Yêu có nghĩa là mong sao cho người khác được hạnh phúc và hơn nữa không phải là mong cho mình mà là cho người mình yêu và cố gắng đến mức cao nhất để đem lại hạnh phúc cho người đó.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "913f67e2a076",
+   "language": "vi",
+   "text": "Thầy đã quý, chân lý còn quý hơn",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "cd779e7b971c",
+   "language": "vi",
+   "text": "Đức có thể chia làm 2 loại: một là đức của trí tuệ, hai là đức của hành vi. Cái trước có được trong học tập, cái sau có được trong thực tiễn.",
+   "author": "Aristotle",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "fc970b47edec",
+   "language": "vi",
+   "text": "Tất cả mọi thứ chúng ta nghe là một ý kiến, không phải là thực tế. Tất cả mọi thứ chúng ta thấy là một quan điểm, không phải là sự thật.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "9ac376c7abd6",
+   "language": "vi",
+   "text": "Nhìn vào bản chất của một thứ, cho dù nó là một quan điểm của một học thuyết, một kinh nghiệm, hay một sự giải thích.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "3e1e4b5de48e",
+   "language": "vi",
+   "text": "Khi bạn được tận hưởng mỗi buổi sáng, hãy nghĩ về đặc ân quí giá đó là bạn được sống, để thở, để suy nghĩ, để tận hưởng, để yêu thương.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b33511352db1",
+   "language": "vi",
+   "text": "May mắn thật sự là điều gì bạn làm cho chính bản thân. May mắn: tính cách tốt, ý định tốt, và hành động tốt.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "7747a2145ed6",
+   "language": "vi",
+   "text": "Cơn giận dữ của chúng ta gây ra hậu quả là làm cho chúng ta đau khổ hơn nhiều so với nguyên nhân của nó.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "a8060b777a37",
+   "language": "vi",
+   "text": "Khi bạn tìm lỗi lầm của ai đó, hãy tự hỏi bản thân câu hỏi:\"Đâu là lỗi lầm gần nhất của tôi xung quanh điều tôi chỉ trích.\"",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "12a469f53fe5",
+   "language": "vi",
+   "text": "Bạn có quyền lực đối với tâm trí mình, sự vật bên ngoài chỉ phản ánh thế giới nội tâm. Nhận ra điều này, bạn sẽ tìm thấy sức mạnh.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "913ce6683d3b",
+   "language": "vi",
+   "text": "Cần rất ít để có một cuộc sống hạnh phúc, nó là tất cả những suy nghĩ bên trong con người bạn.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "8a7a689b1fcd",
+   "language": "vi",
+   "text": "Hạnh phúc trong cuộc sống của bạn phụ thuộc vào chất lượng những suy nghĩ của bạn. Bởi thế, giữ gìn nó cẩn thận.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "c3d0ef6512ac",
+   "language": "vi",
+   "text": "Giá trị của một người được đo bằng giá trị những gì người đó coi trọng.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "831f5b0a0e27",
+   "language": "vi",
+   "text": "Khi ta đã thực hiện một hành động tốt và một người khác đã nhận được nó, tại sao ta lại tìm kiếm một điều thứ ba, như những kẻ ngốc đã làm, giả như để được danh tiếng hay có sự đền đáp trở lại?",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "24e133f1b0e8",
+   "language": "vi",
+   "text": "Những gì không có lợi cho cả đàn thì không hữu ích cho ong mật.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "1ff6b1594dd0",
+   "language": "vi",
+   "text": "Sống mỗi ngày như thể hôm nay là ngày cuối cùng của bạn, là bạn đã được sinh ra mãi mãi.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "770963632bdd",
+   "language": "vi",
+   "text": "Khen ngợi hay khinh chê không làm cho bất kỳ điều gì tốt hơn hay tệ đi.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "cadb0b54a928",
+   "language": "vi",
+   "text": "Liệu viên ngọc có mất đi vẻ đẹp của nó vì thiếu mất sự ngưỡng mộ.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "995edffc12e9",
+   "language": "vi",
+   "text": "Dù bất cứ điều gì xảy ra với ngươi, nó đã được chuẩn bị cho ngươi từ thuở đời đời.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "329b9f02f25e",
+   "language": "vi",
+   "text": "Duy trì sự tự do của bạn, và nhìn vào những thứ bạn cần, đấy là một trái tim mạnh mẽ. Yên tĩnh không là gì khác ngoài thứ mà nội tâm mang lại.",
+   "author": "Marcus Aurelius",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "fa64a982cdf7",
+   "language": "vi",
+   "text": "Thơ là một bức họa để cảm nhận thay vì để ngắm.",
+   "author": "Leonardo da Vinci",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "66fd3c41ea3c",
+   "language": "vi",
+   "text": "Đơn giản là sự tinh tế tối thượng.",
+   "author": "Leonardo da Vinci",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6db0b9fb13bc",
+   "language": "vi",
+   "text": "Nước mắt đến từ trái tim không phải từ não.",
+   "author": "Leonardo da Vinci",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "bf5cd1dffdb3",
+   "language": "vi",
+   "text": "Người thực hành mà không có lý thuyết giống như người thủy thủ lên tàu mà không có bánh lái và la bàn và không bao giờ biết mình rồi sẽ đạt tới đâu.",
+   "author": "Leonardo da Vinci",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "313a2797137f",
+   "language": "vi",
+   "text": "Không gì củng cố cái uy hơn là sự im lặng.",
+   "author": "Leonardo da Vinci",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d22d09781fd6",
+   "language": "vi",
+   "text": "Học tập mà không có mong muốn học tập làm hư trí nhớ, và nó không giữ lại được cái gì nó tiếp nhận.",
+   "author": "Leonardo da Vinci",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "e4b985d37c6f",
+   "language": "vi",
+   "text": "Sự thiên tài, sự dí dỏm, và cái tinh thần của một dân tộc được phát hiện trong các câu tục ngữ của họ.",
+   "author": "Francis Bacon",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "5dfdddc6daa4",
+   "language": "vi",
+   "text": "Sách vở là con tàu tư duy vượt qua sóng nước thời gian và trân trọng chở những hàng hóa quý giá từ thế hệ này sang thế hệ khác.",
+   "author": "Francis Bacon",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d8d3d36da8ff",
+   "language": "vi",
+   "text": "Hãy nghe nhiều người nói, nhưng nói với ít người thôi.",
+   "author": "William Shakespeare",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "5b2fedc4ca5e",
+   "language": "vi",
+   "text": "Điều gì đã làm thì không thể rút lại được.",
+   "author": "William Shakespeare",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "ab35a14d59ce",
+   "language": "vi",
+   "text": "Sự nghi ngờ luôn ám ảnh một kẻ tội lỗi.",
+   "author": "William Shakespeare",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "fa8d191039c7",
+   "language": "vi",
+   "text": "Quá tốt thì lại thành ra xấu.",
+   "author": "William Shakespeare",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d681043b2537",
+   "language": "vi",
+   "text": "Thời gian là quan tòa phán xét mọi kẻ có tội.",
+   "author": "William Shakespeare",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "8f19ae0aa4e5",
+   "language": "vi",
+   "text": "Những kẻ hay nói ít khi làm tốt.",
+   "author": "William Shakespeare",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "82aa20668f97",
+   "language": "vi",
+   "text": "Yêu mọi người, tin vài người, đừng xúc phạm tới ai hết.",
+   "author": "William Shakespeare",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "41cf7a6a496d",
+   "language": "vi",
+   "text": "Cho bạn mượn tiền thường mất cả tiền lẫn tình bạn.",
+   "author": "William Shakespeare",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "003a52330d40",
+   "language": "vi",
+   "text": "Bằng không gian, vũ trụ bao quanh và nuốt trọn tôi như một nguyên tử; bằng tư duy, tôi lĩnh hội thế giới.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b31a75fad1f8",
+   "language": "vi",
+   "text": "Bước cuối cùng của lý trí là nhận ra có vô hạn những điều vượt ra khỏi nó.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6660f655f92a",
+   "language": "vi",
+   "text": "Bạn muốn người ta nghĩ tốt về mình không? Vậy đừng nói tốt về bản thân mình.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "7938a1fbdc17",
+   "language": "vi",
+   "text": "Chúng ta thường dễ được thuyết phục bởi những lý do ta tự mình phát hiện hơn là bởi những lý do người khác cho ta.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "23fecdbb6296",
+   "language": "vi",
+   "text": "Con người tìm kiếm sự nghỉ ngơi giữa cuộc đấu tranh chống lại nghịch cảnh; và khi họ chiến thắng nghịch cảnh, nghỉ ngơi trở nên không thể chịu đựng nổi.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "72abeff075aa",
+   "language": "vi",
+   "text": "Con người hầu như luôn luôn tìm đến niềm tin của mình không phải trên cơ sở của minh chứng mà trên cơ sở của điều họ cảm thấy thu hút.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "ad169288d5f8",
+   "language": "vi",
+   "text": "Cái ác chẳng bao giờ được thực hiện một cách hoàn toàn như khi nó được thực hiện với một thiện chí tốt.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "fbcb2a4e7a57",
+   "language": "vi",
+   "text": "Chỉ có hai loại người: người có đạo đức nghĩ mình là tội đồ và kẻ tội đồ nghĩ mình có đạo đức.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "8ff668512f4d",
+   "language": "vi",
+   "text": "Công lý không có quyền lực là không có sức mạnh; quyền lực mà không có công lý là bạo ngược hung tàn.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "aa6ea608f1f0",
+   "language": "vi",
+   "text": "Chúng ta biết sự thật không chỉ qua lý trí, mà còn qua con tim.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b54013fe0c8a",
+   "language": "vi",
+   "text": "Chẳng mấy tình bạn sống sót nổi nếu mỗi người biết người kia nói gì về mình sau lưng mình.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "51bf5adb79bb",
+   "language": "vi",
+   "text": "Đúng là thật tồi tệ khi đầy khuyết điểm; nhưng còn tồi tệ hơn khi đầy khuyết điểm mà không sẵn lòng nhận thức chúng.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "0274b569b580",
+   "language": "vi",
+   "text": "Đức hạnh của con người không nên được đo bằng những nỗ lực đặc biệt, mà bằng hành động thường ngày.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "29438bb90d94",
+   "language": "vi",
+   "text": "Ít người nói về sự khiêm tốn một cách khiêm tốn, về nhân đức một cách đức hạnh, về sự hoài nghi một cách ngờ vực.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "ce3a33eaba0d",
+   "language": "vi",
+   "text": "Khi người ta không yêu nhiều, người ta không yêu đủ.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6d69d69d678e",
+   "language": "vi",
+   "text": "Lời tử tế không đáng bao nhiêu. Nhưng chúng làm được nhiều.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "ebc7f04a7eae",
+   "language": "vi",
+   "text": "Ngôn từ được sắp đặt khác nhau có những ý nghĩa khác nhau, và những ý nghĩa được sắp đặt khác nhau có những hiệu quả khác nhau.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "31fd531fa663",
+   "language": "vi",
+   "text": "Nếu chúng ta kiểm tra suy nghĩ của mình, chúng ta sẽ thấy chúng luôn luôn hướng về quá khứ và tương lai.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b8929422a9f6",
+   "language": "vi",
+   "text": "Sự nhạy cảm của con người đối với những điều nhỏ bé và thiếu nhạy cảm đối với những điều lớn lao là dấu hiệu của một loại rối loạn kỳ lạ.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "75f90a32b205",
+   "language": "vi",
+   "text": "Ta thường luôn thán phục những gì ta thực sự không hiểu.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "a43692b9dadf",
+   "language": "vi",
+   "text": "Trong thời gian khó khăn, hãy mang theo điều gì đó đẹp đẽ trong tim.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "c07b025ccdaf",
+   "language": "vi",
+   "text": "Trí tuệ thông suốt cũng có nghĩa là đam mê thông suốt; đó là vì sao một trí tuệ vĩ đại và thông suốt yêu say đắm và thấy rõ tình yêu là gì.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "789b6d5e14b9",
+   "language": "vi",
+   "text": "Trái tim có lý lẽ mà lý trí không biết đến.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "3be5d7c67873",
+   "language": "vi",
+   "text": "Thấu hiểu chính là tha thứ.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "9ca1d533eb32",
+   "language": "vi",
+   "text": "Trí tưởng tượng của chúng ta rất phóng đại hiện thực, bởi ta luôn nghĩ về nó, và vì vậy mà hạ thấp vĩnh hằng, bởi ta không nghĩ về nó, khiến ta biến vĩnh hằng thành hư vô và hư vô thành vĩnh hằng.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "5d5a69d1e35e",
+   "language": "vi",
+   "text": "Tất cả rắc rối của nhân loại bắt nguồn từ việc con người không có khả năng ngồi yên tĩnh trong phòng một mình.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d01600f4f5d1",
+   "language": "vi",
+   "text": "Thứ không thể hiểu nổi không ngừng tồn tại.",
+   "author": "Blaise Pascal",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "5630868a07d2",
+   "language": "vi",
+   "text": "Thà để sót một kẻ có tội còn hơn là bắt nhầm một người vô tội.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "3c861386df62",
+   "language": "vi",
+   "text": "Cầm bút cũng như là chiến đấu vậy.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "351fddedaddf",
+   "language": "vi",
+   "text": "Đánh giá một người qua những câu hỏi của anh ta chứ không phải là những câu trả lời.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "996270294b01",
+   "language": "vi",
+   "text": "Bất kì người nào cũng có lỗi vì những điều tốt anh ta đã không làm.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "656525cc3e45",
+   "language": "vi",
+   "text": "Mọi chuyện đều tốt đẹp vào ngày hôm nay. Đó là ảo tưởng của chúng ta.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "65c7395e1cf3",
+   "language": "vi",
+   "text": "Chẳng có bông tuyết nào cảm thấy có trách nhiệm khi tuyết lở xảy ra.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "90f316bda95a",
+   "language": "vi",
+   "text": "Một người bắt đầu nói dở khi người đó chẳng có gì để nói.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "367d9100a062",
+   "language": "vi",
+   "text": "Ý kiến là thứ gây ra nhiều thiệt hại cho trái đất nho nhỏ này hơn bất cứ dịch bệnh hay thảm họa nào.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "aeaeccbe1156",
+   "language": "vi",
+   "text": "Phần thưởng lớn nhất cho một việc được hoàn tất suôn sẻ là việc việc đấy được hoàn tất một cách suôn sẻ.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "ca98de09768c",
+   "language": "vi",
+   "text": "Sự thật là một thứ quả mà không nên hái cho đến khi nó chín muồi.",
+   "author": "Voltaire",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "98b1254f30fa",
+   "language": "vi",
+   "text": "Người nào đổi sự tự do lấy sự bảo vệ, thì người đó không xứng đáng có cả sự tự do lẫn sự bảo vệ.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "65b2bff124f1",
+   "language": "vi",
+   "text": "Sức mạnh và sự kiên trì sẽ giúp thâu tóm mọi thứ.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "1578c4626c5f",
+   "language": "vi",
+   "text": "Hài lòng khiến cho người nghèo trở nên giàu. Bất mãn khiến cho người giàu trở nên nghèo.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "f253ba5ca7cd",
+   "language": "vi",
+   "text": "Khi nào bạn ngừng thay đổi, bạn thất bại.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d1c211a83b98",
+   "language": "vi",
+   "text": "Không bao giờ có cơn giận nào mà không có lý do, nhưng lý do đó ít khi tốt.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "fdf2e19807ac",
+   "language": "vi",
+   "text": "Một lỗ thủng nhỏ có thể làm đắm cả con tàu lớn.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "f1ae2abfa3f5",
+   "language": "vi",
+   "text": "Thất bại khi chuẩn bị tức là bạn đã chuẩn bị thất bại.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "7e370dfc2e86",
+   "language": "vi",
+   "text": "Cái bánh xe tệ nhất tạo nên tiếng ồn to nhất.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "c35da0625995",
+   "language": "vi",
+   "text": "Một nửa sự thật thường là sự giả dối.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "8b1c67ccaabf",
+   "language": "vi",
+   "text": "Nói với tôi và tôi quên. Dạy cho tôi và tôi nhớ. Thu hút tôi và tôi học.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "21ad63088bce",
+   "language": "vi",
+   "text": "Nếu bạn có việc gì cho ngày mai, làm hôm nay đi.",
+   "author": "Benjamin Franklin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "292bd8e8fbe8",
+   "language": "vi",
+   "text": "Luật thơ có một ma lực, nó thậm chí sẽ khiến chúng ta tin rằng chúng ta luôn có tình cảm cao thượng.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "c20440fc0937",
+   "language": "vi",
+   "text": "Một người không thể vĩnh viễn làm một anh hùng, nhưng có thể vĩnh viễn làm một con người.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "11b96b1feb2d",
+   "language": "vi",
+   "text": "Người thông minh biết hình như mọi thứ đều đáng cười, mà người sáng suốt thì biết hình như không có gì là đáng cười cả.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "ebf4e9392f00",
+   "language": "vi",
+   "text": "Vẻ đẹp bên ngoài chỉ có thể tạm thời, vẻ đẹp trong lòng mới có thể không suy tàn theo thời gian.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "25c94bc78902",
+   "language": "vi",
+   "text": "Việc đầu tiên và cuối cùng yêu cầu người người thiên tài, chính là say đắm chân lý.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "e10c7cdeb980",
+   "language": "vi",
+   "text": "Một người không có nhiệt tình dâng hiến bản thân, mãi mãi sẽ không làm được việc gì vĩ đại.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "1f8b57df3571",
+   "language": "vi",
+   "text": "Nhiệt tình có giá trị cực đại, chỉ cần chúng ta không vì vậy mà quên đi nguyên nhân.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "caa7497431d0",
+   "language": "vi",
+   "text": "Nghệ thuật và khoa học, giống như mọi vật vĩ đại và tốt đẹp đều thuộc về toàn thế giới.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "e3b2f1dfe80d",
+   "language": "vi",
+   "text": "Sự suy tàn của văn học cho thấy rõ sự suy tàn của một dân tộc. Hai cái này khi xuống dốc thì cùng tiến bước.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "0518c21bc015",
+   "language": "vi",
+   "text": "Ảo tưởng là đôi cánh của nhà thơ, giả thiết là thang trời của khoa học.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "2b09f866b625",
+   "language": "vi",
+   "text": "Điểm tốt khi yêu say đắm là: nó không biết bắt đầu cũng không biết kết thúc, nó chỉ biết vui vẻ và sung sướng mà không biết tai nạn có thể xảy ra.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "2d05c86948a9",
+   "language": "vi",
+   "text": "Mỗi người phải kiên trì đường đi mình đã mở ra, không bị quyền uy dọa ngã, không bị quan điểm đương thời khống chế, cũng không bị thời thượng cám dỗ.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b4b43d1104c5",
+   "language": "vi",
+   "text": "Con người đều cho rằng số phận của mình phải do mình dẫn dắt, nhưng tận sâu trong lòng, lại mặc ý để số phận thao túng.",
+   "author": "Johann Wolfgang von Goethe",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d614efc2c340",
+   "language": "vi",
+   "text": "Người nào sợ bị khuất phục, người đó sẽ thất bại.",
+   "author": "Napoléon Bonaparte",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "8927ca3c801b",
+   "language": "vi",
+   "text": "Chúng ta phải cười vào một người để tránh phải khóc cho họ.",
+   "author": "Napoléon Bonaparte",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "5e762e9cb150",
+   "language": "vi",
+   "text": "Trí tưởng tượng thống trị thế giới.",
+   "author": "Napoléon Bonaparte",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "90e2611d83a8",
+   "language": "vi",
+   "text": "Dũng khí cũng giống như tình yêu, phải có hy vọng để nuôi dưỡng nó.",
+   "author": "Napoléon Bonaparte",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "412fd7e9e050",
+   "language": "vi",
+   "text": "Tướng quân giỏi nhất là người ít phạm sai lầm nhất.",
+   "author": "Napoléon Bonaparte",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "c2fdda90be09",
+   "language": "vi",
+   "text": "Năng lực sẽ chẳng là gì nếu không có cơ hội.",
+   "author": "Napoléon Bonaparte",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "06be38d4a6c8",
+   "language": "vi",
+   "text": "Thắng lợi thuộc về những ai bền chí nhất.",
+   "author": "Napoléon Bonaparte",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "bea79e4a06b0",
+   "language": "vi",
+   "text": "Một mệnh lệnh có thể bị hiểu nhầm sẽ bị hiểu nhầm.",
+   "author": "Napoléon Bonaparte",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d47f3f5c11d2",
+   "language": "vi",
+   "text": "Từ cao thượng đến đáng cười chỉ cách một bước chân.",
+   "author": "Napoléon Bonaparte",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6e4d5533c15e",
+   "language": "vi",
+   "text": "Con người không thiếu sức mạnh; họ chỉ thiếu ý chí.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "527e8d699d59",
+   "language": "vi",
+   "text": "Đời người như một cành hoa mà ái tình là một giọt mật.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "7bb7e098e4d2",
+   "language": "vi",
+   "text": "Một điều tuyệt vời: được yêu! Một điều tuyệt vời hơn: yêu!",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "20afbf50ade9",
+   "language": "vi",
+   "text": "Chỉ có người phụ nữ mới biết cách nói vừa dịu dàng vừa sâu sắc.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "14c540d2cfe5",
+   "language": "vi",
+   "text": "Những lỗi lầm lớn thường kết cấu từ những lỗi lầm nhỏ.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "60a2c08acd43",
+   "language": "vi",
+   "text": "Lịch sử là gì? Là tiếng vang của quá khứ đến tương lai, là sự phản xạ của tương lai về quá khứ.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "e9fd1dbc5b95",
+   "language": "vi",
+   "text": "Âm nhạc diễn tả những điều không thể diễn tả bằng lời nói mà cũng chẳng thể im lặng.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "77cb6741a0da",
+   "language": "vi",
+   "text": "Hãy bắt chước con chim đậu trên cành liễu, nó biết cành sắp gãy, nhưng vẫn vui vẻ hót, vì biết rằng mình vẫn còn đôi cánh.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "5c8dbbf8d8dd",
+   "language": "vi",
+   "text": "Những lời lẽ mạnh mẽ và cay đắng là dấu hiệu của một lý lẽ yếu ớt.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "42bf530265bf",
+   "language": "vi",
+   "text": "Bốn mươi tuổi là cái tuổi già của tuổi trẻ; năm mươi tuổi là cái tuổi trẻ của tuổi già.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "484a6f6968ad",
+   "language": "vi",
+   "text": "Nghịch cảnh tạo nên con người, còn sự thịnh đạt tạo nên những con quái vật.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6cccbece1df2",
+   "language": "vi",
+   "text": "Tôi thà bị người ta chê bai một bài thơ hay, còn hơn là để họ tán thưởng một bài dở tệ.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "f93251e3286e",
+   "language": "vi",
+   "text": "Mùa đông băng giá trong đầu tôi, nhưng mùa xuân bất diệt thì ở trong tim tôi.",
+   "author": "Victor Hugo",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6421c984bae3",
+   "language": "vi",
+   "text": "Bạn phải sống trong hiện tại, ném mình lên từng con sóng, đi tìm sự vĩnh hằng trong từng khoảnh khắc.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "0681c16850b6",
+   "language": "vi",
+   "text": "Chúng ta phung phí cuộc đời vào những điều tủn mủn... hãy đơn giản hóa, đơn giản hóa.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "a141a1a33827",
+   "language": "vi",
+   "text": "Con người sinh ra để thành công, không phải để thất bại.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d9a932cf02d7",
+   "language": "vi",
+   "text": "Điều nhiều nhất tôi có thể làm được cho bạn mình là đơn thuần làm một người bạn.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "9d25d867fd33",
+   "language": "vi",
+   "text": "Điều gì nằm lại sau chúng ta và điều gì đang chờ chúng ta phía trước chỉ là những chuyện nhỏ nhặt nếu so sánh với điều sống trong bản thân ta.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d4d256d19b6b",
+   "language": "vi",
+   "text": "Để được chấp nhận vào tổ ấm của Thiên nhiên không tốn gì cả. Không ai bị từ chối, chỉ có người tự từ chối mình. Bạn chỉ phải kéo rèm cửa sổ.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "92211831be07",
+   "language": "vi",
+   "text": "Đừng bao giờ quay đầu lại trừ phi bạn định đi theo đường đó.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "382232ea110b",
+   "language": "vi",
+   "text": "Giấc mơ là đá thử vàng với bản tính của chúng ta.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "6ce848f56b6d",
+   "language": "vi",
+   "text": "Giàu có chính là khả năng hết mình trải nghiệm cuộc đời.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "9692c968ae6f",
+   "language": "vi",
+   "text": "Hãy sống theo niềm tin cùa mình, và bạn có thể xoay chuyển cả thế giới.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "3ac6bc176578",
+   "language": "vi",
+   "text": "Hãy đọc cuốn sách hay nhất trước, nếu không bạn có thể chẳng có cơ hội đọc nó đâu.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "ce097ad12881",
+   "language": "vi",
+   "text": "Hãy theo đuổi con đường mà bạn có thể đi với tình yêu và lòng tôn kính, dù nó có hẹp và quanh co đến mức nào.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "854312b1d5eb",
+   "language": "vi",
+   "text": "Hạt giống niềm tin nhỏ bé nhất cũng tốt hơn nhiều trái hạnh phúc to lớn nhất.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "a8ab16869156",
+   "language": "vi",
+   "text": "Không gì làm trái đất bao la hơn là có bạn bè ở phương xa; chính họ tạo nên kinh độ và vĩ độ.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "06ae5b61f817",
+   "language": "vi",
+   "text": "Không có giá trị nào trong cuộc sống trừ những gì bạn chọn đặt lên nó, và không có hạnh phúc ở bất cứ đâu trừ điều bạn mang đến cho bản thân mình.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "a9574d370d50",
+   "language": "vi",
+   "text": "Không có thuốc chữa cho tình yêu, trừ yêu nhiều hơn nữa.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "e9feee1fa09a",
+   "language": "vi",
+   "text": "Luật lệ không bao giờ khiến con người tự do, chính con người phải làm cho luật lệ tự do.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "cb89181c5b87",
+   "language": "vi",
+   "text": "Ngôn ngữ của tình bạn không phải là ngôn từ mà là ý nghĩa.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "fb554296f3b4",
+   "language": "vi",
+   "text": "Những người thợ tốt nhất tạc lên đá không phải là công cụ sắt hay đồng, mà là bàn tay dịu dàng của gió và nước làm việc thư thả trong thời gian thoải mái.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "fec8b6e40bab",
+   "language": "vi",
+   "text": "Sách là nguồn của cải quý báu của thế giới và là di sản xứng đáng của các thế hệ và các quốc gia.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b02c4331cd79",
+   "language": "vi",
+   "text": "Tôi có ba chiếc ghế trong nhà mình; cái thứ nhất cho sự cô độc, cái thứ hai cho tình bạn, cái thứ ba cho xã hội.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "10834900860a",
+   "language": "vi",
+   "text": "Thế giới chỉ là vải vẽ cho trí tưởng tượng của chúng ta.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "f27470667272",
+   "language": "vi",
+   "text": "Trái tim mãi mãi thiếu trải nghiệm.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "5934cad4d99f",
+   "language": "vi",
+   "text": "Thà rằng cứ để đầu óc trên mây và biết mình đang ở đâu... còn hơn hít thở bầu không khí rõ ràng hơn phía dưới và cứ ngỡ mình đang ở thiên đường.",
+   "author": "Henry David Thoreau",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "cdf6ec60483d",
+   "language": "vi",
+   "text": "Loại bỏ một sai lầm cũng tốt như, và thậm chí đôi lúc còn hơn là thiết lập một chân lý hay sự thật mới.",
+   "author": "Charles Darwin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "1912144d50ae",
+   "language": "vi",
+   "text": "Người nào dám lãng phí một giờ đồng hồ hãy còn chưa phát hiện ra giá trị của cuộc sống.",
+   "author": "Charles Darwin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "2250bdc44e62",
+   "language": "vi",
+   "text": "Tình bạn của một người là thước đo tốt nhất giá trị của anh ta.",
+   "author": "Charles Darwin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "d6d1ea0ca758",
+   "language": "vi",
+   "text": "Tương lai quan trọng với hiện tại biết bao nhiêu khi xung quanh anh là con trẻ.",
+   "author": "Charles Darwin",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "0ce0cc0d16eb",
+   "language": "vi",
+   "text": "Bất kỳ sự tổng quát hóa nào, đều là sai, tính cả cái này.",
+   "author": "Mark Twain",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "00c507658a21",
+   "language": "vi",
+   "text": "Hãy tìm các lý lẽ trước, sau đó bạn có thể vặn vẹo chúng theo ý bạn.",
+   "author": "Mark Twain",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "75053f35e87c",
+   "language": "vi",
+   "text": "Sự khác nhau giữa một từ đúng và một từ gần đúng cũng giống như sự khác nhau giữa sấm chớp và một con đom đóm",
+   "author": "Mark Twain",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "b29f412a5f71",
+   "language": "vi",
+   "text": "Càng cấm một thứ, thứ đó càng trở nên phổ biến.",
+   "author": "Mark Twain",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "e1b9965fc5bd",
+   "language": "vi",
+   "text": "Bạn càng giải thích thì tôi càng không hiểu.",
+   "author": "Mark Twain",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "fd1382c1d084",
+   "language": "vi",
+   "text": "Có hai nhóm người: một nhóm thì hoàn thành các công việc còn nhóm kia tuyên bố rằng họ đã hoàn thành các công việc. Nhóm thứ nhất thì ít đông đúc hơn nhóm kia.",
+   "author": "Mark Twain",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "e9cf1d70ad0e",
+   "language": "vi",
+   "text": "Tri thức là kết tinh của trí tuệ, văn hóa là ánh sáng của ngọc thạch phát ra.",
+   "author": "Rabindranath Tagore",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "9af8aaa3dc5d",
+   "language": "vi",
+   "text": "Yêu chính là cuộc sống phong phú, như một ly rượu chứa đầy rượu.",
+   "author": "Rabindranath Tagore",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "59dc98f913fe",
+   "language": "vi",
+   "text": "Nếu bạn đóng cửa với mọi sai lầm, vậy chân lý cũng bị bạn cho đứng ngoài cửa.",
+   "author": "Rabindranath Tagore",
+   "kind": "quote",
+   "sourceId": "wikiquote-vi-authors"
+  },
+  {
+   "id": "3136b31f5268",
+   "language": "vi",
+   "text": "Anh em khinh trước, làng nước khinh sau",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "fdfbf6890dd6",
+   "language": "vi",
+   "text": "Ăn coi nồi, ngồi coi hướng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "df1bad141bf1",
+   "language": "vi",
+   "text": "Ăn có nơi, làm có chỗ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "2c5b5719d741",
+   "language": "vi",
+   "text": "Ăn cây nào rào cây ấy",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "975a793a2433",
+   "language": "vi",
+   "text": "Ăn cá bỏ xương, ăn quả bỏ hột",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "af2bf415539f",
+   "language": "vi",
+   "text": "Ăn chọn nơi, chơi chọn bạn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "87c21898ad1f",
+   "language": "vi",
+   "text": "Ăn chưa no, lo chưa tới",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "fcaf69419d1b",
+   "language": "vi",
+   "text": "Ăn cỗ đi trước, lội nước theo sau",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "0d673418245e",
+   "language": "vi",
+   "text": "Ăn cơm nhà làm chuyện thiên hạ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "827a03bcdb64",
+   "language": "vi",
+   "text": "Ăn cơm nhà nọ kháo cà nhà kia",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "699d47f16913",
+   "language": "vi",
+   "text": "Ăn cơm nhà, vác ngà voi",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "f9174bb92222",
+   "language": "vi",
+   "text": "Ăn cơm tấm, nằm ấm ổ rơm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "de6487e81130",
+   "language": "vi",
+   "text": "Ăn cơm với cáy thì ngáy o o, ăn cơm với thịt bò thì lo ngay ngáy",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "05b55b779ea8",
+   "language": "vi",
+   "text": "Ăn khoai nhớ kẻ cho dây mà trồng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e0c0db10c6eb",
+   "language": "vi",
+   "text": "Ăn một bát cháo, chạy ba quãng đường",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "3946b1fd7dec",
+   "language": "vi",
+   "text": "Ăn như tằm ăn rỗi",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "38f63ce39a32",
+   "language": "vi",
+   "text": "Ăn lắm thì hết miếng ngon, nói lắm thì hết lời khôn hóa rồ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "2e093ad6fa15",
+   "language": "vi",
+   "text": "Ăn lấy đời, chơi lấy thời",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "d229a17b69af",
+   "language": "vi",
+   "text": "Ăn lấy vị không ai lấy bị mà đong",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "5d8b0ae1d427",
+   "language": "vi",
+   "text": "Ăn lúc đói, nói lúc say",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "8cccd3e6ef5d",
+   "language": "vi",
+   "text": "Ăn mắm thì ngắm về sau",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "1aff0618ec41",
+   "language": "vi",
+   "text": "Ăn mặn nói ngay, còn hơn ăn chay nói dối",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "7958df9b797a",
+   "language": "vi",
+   "text": "Ăn miếng chả, giả miếng bùi",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "1a8c4b1f59e0",
+   "language": "vi",
+   "text": "Ăn một miếng, tiếng muôn đời",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "a9ef5124dc13",
+   "language": "vi",
+   "text": "Ăn nắm xôi dẻo, nhớ nẻo đường đi",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "4b6a70836a5e",
+   "language": "vi",
+   "text": "Ăn ngay ở thật, mọi tật mọi lành",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "43a383897ac8",
+   "language": "vi",
+   "text": "Ăn nhạt mới biết thương mèo",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "ac7221e0dfd6",
+   "language": "vi",
+   "text": "Ăn ốc nói mò, ăn măng nói mọc, ăn cò nói bay",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "3103a91dc84c",
+   "language": "vi",
+   "text": "Ăn quả nhớ kẻ trồng cây",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "dc826909738d",
+   "language": "vi",
+   "text": "Ăn quả vả trả quả sung",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e0a27b3e21db",
+   "language": "vi",
+   "text": "Ăn tìm đến, đánh nhau tìm đi",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "8b6636960855",
+   "language": "vi",
+   "text": "Ăn trông nồi, ngồi trông hướng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "17292a68ef95",
+   "language": "vi",
+   "text": "Ăn tùy nơi, chơi tùy chốn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "ac147ad090c6",
+   "language": "vi",
+   "text": "Bà con vì tổ tiên, không phải vì tiền vì gạo",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "bfd0763b9b25",
+   "language": "vi",
+   "text": "Ba keo thì mèo mở mắt",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "ba380419b5e1",
+   "language": "vi",
+   "text": "Ba mươi chưa phải là Tết",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "202bfbba9373",
+   "language": "vi",
+   "text": "Ba mươi được ăn, mồng một tìm đến",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "898d0445c5b9",
+   "language": "vi",
+   "text": "Bán anh em xa, mua láng giềng gần",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "edaee5d67022",
+   "language": "vi",
+   "text": "Bán chỗ nằm mua chỗ ngồi",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "fcf3e511082e",
+   "language": "vi",
+   "text": "Bán gia tài mua danh phận",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "84290f37291a",
+   "language": "vi",
+   "text": "Ba tháng trồng cây một ngày trông quả",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "c187749093da",
+   "language": "vi",
+   "text": "Bát mồ hôi đổi bát cơm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "c8fc0ed06bd3",
+   "language": "vi",
+   "text": "Bắc cầu mà noi, ai bắc cầu mà lội",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "038a87c50d26",
+   "language": "vi",
+   "text": "Bé không vin, cả gẫy cành",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "a0e77e0d685d",
+   "language": "vi",
+   "text": "Biết người biết ta, trăm trận trăm thắng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "c497be3b5117",
+   "language": "vi",
+   "text": "Biết thì thưa thốt, không biết thì dựa cột mà nghe",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "40e134c116c1",
+   "language": "vi",
+   "text": "Bó đũa chọn cột cờ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "7f77d71f1beb",
+   "language": "vi",
+   "text": "Bỏ con tép bắt con tôm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "aaa433da55d6",
+   "language": "vi",
+   "text": "Bóng đi qua, người ở lại",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "3ddb44ed633e",
+   "language": "vi",
+   "text": "Buôn tàu buôn bè không bằng dè miệng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "c9c56502d9fb",
+   "language": "vi",
+   "text": "Buôn tàu buôn vã chẳng đã hà tiện",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "f818e3d4d021",
+   "language": "vi",
+   "text": "Có lửa thì sẽ có khói",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "ca268ca5547b",
+   "language": "vi",
+   "text": "Cách sông mới phải lụy đò",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "2c050917c158",
+   "language": "vi",
+   "text": "Cái khó bó cái khôn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "5c7292618e78",
+   "language": "vi",
+   "text": "Cái khó ló cái khôn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "843674380744",
+   "language": "vi",
+   "text": "Cái sẩy nẩy cái ung",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "34409f971a79",
+   "language": "vi",
+   "text": "Cá không ăn muối cá ươn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "f87c6b979248",
+   "language": "vi",
+   "text": "Cá lớn nuốt cá bé",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "5af9adf749ad",
+   "language": "vi",
+   "text": "Cao không tới thấp không thông",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "a6c58b43c34a",
+   "language": "vi",
+   "text": "Cát bay vàng lại ra vàng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "313edf0fc1d7",
+   "language": "vi",
+   "text": "Cây muốn lặng mà gió chẳng ngừng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "f1832e676e1c",
+   "language": "vi",
+   "text": "Cây thẳng bóng ngay, cây nghiêng đóng vạy",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "60ce08e065e1",
+   "language": "vi",
+   "text": "Cha chung không ai khóc",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "6a5d12a339a8",
+   "language": "vi",
+   "text": "Cha mẹ sinh con, trời sinh tính",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "37b4fa21d319",
+   "language": "vi",
+   "text": "Cha hát con khen, ai chen vô lọt",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "c644dc95f31d",
+   "language": "vi",
+   "text": "Chim có tổ, người có tông",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "6115d4d027c1",
+   "language": "vi",
+   "text": "Chín người yêu hơn mười người ghét",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "8da9528d3cc9",
+   "language": "vi",
+   "text": "Chó dữ mất láng giềng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "b7dd1a6beee2",
+   "language": "vi",
+   "text": "Chó chê mèo lắm lông",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "0b51637a06c0",
+   "language": "vi",
+   "text": "Chuồn chuồn bay thấp thì mưa, bay cao thì nắng, bay vừa thì râm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "b75771984d00",
+   "language": "vi",
+   "text": "Chủ vắng nhà gà vọc niêu tôm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "ead798f3871c",
+   "language": "vi",
+   "text": "Chờ khát nước mới lo đào giếng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "a946931ba02b",
+   "language": "vi",
+   "text": "Cha mẹ nuôi con bằng trời bằng bể",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "64c1f8d35d46",
+   "language": "vi",
+   "text": "Chân nam đá chân chiêu",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "7eeab14d2995",
+   "language": "vi",
+   "text": "Chém tre chẳng nể đầu mặt",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "6fc24afc0948",
+   "language": "vi",
+   "text": "Chim khôn đỗ nóc nhà quan",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e668a5ef081d",
+   "language": "vi",
+   "text": "Chim tìm tổ, người tìm tông",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "8e70ce15cb28",
+   "language": "vi",
+   "text": "Chó dại có mùa, người dại quanh năm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e9624b5f8517",
+   "language": "vi",
+   "text": "Chợ có lề, quê có thói",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e93e79e8e2d8",
+   "language": "vi",
+   "text": "Chờ được nạ má đã sưng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "5839eed35ef5",
+   "language": "vi",
+   "text": "Chớ thấy sóng cả mà ngã tay chèo",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "921f1b46ac04",
+   "language": "vi",
+   "text": "Chuông không đánh không kêu, đèn không khêu không rạng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "3d3af7e53f1d",
+   "language": "vi",
+   "text": "Chuông kêu khẽ đánh bên thành cũng kêu",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "6c53c9390f33",
+   "language": "vi",
+   "text": "Chưa qua cầu đã cất nhịp",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "7759c6d06ee9",
+   "language": "vi",
+   "text": "Chưa đẻ đã đặt tên",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "028df1ec106a",
+   "language": "vi",
+   "text": "Chưa nặn bụt đã nặn bệ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "13fc28b02e80",
+   "language": "vi",
+   "text": "Chửa đến chợ đã lăm ăn quà",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "ad090bd9ceb7",
+   "language": "vi",
+   "text": "Có anh có chị mới hay",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "4d9ad744d188",
+   "language": "vi",
+   "text": "Có ăn có chọi mới gọi là trâu",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "6e75ba020333",
+   "language": "vi",
+   "text": "Có bát sứ tình phụ bát đàn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "b2551f7dbc26",
+   "language": "vi",
+   "text": "Có cấy có trông, có trồng có ăn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "034627ce5aff",
+   "language": "vi",
+   "text": "Có cha bẻ đùi gà cho con",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "eb6b319dde89",
+   "language": "vi",
+   "text": "Có cha có mẹ thì hơn, không cha không mẹ như đờn đứt dây",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "ec5947cd8bac",
+   "language": "vi",
+   "text": "Có chí làm quan, có gan làm giàu",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "a861a35c684c",
+   "language": "vi",
+   "text": "Có công mài sắt, có ngày nên kim",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "2b9526851ebb",
+   "language": "vi",
+   "text": "Có cô thì chợ cũng đông, cô đi lấy chồng thì chợ cũng vui",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "47416f24af25",
+   "language": "vi",
+   "text": "Có dại mới lên khôn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "9d81e2250ceb",
+   "language": "vi",
+   "text": "Có đi mới đến, có học mới hay",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "87c2845ec3ad",
+   "language": "vi",
+   "text": "Có hoa mừng hoa, có nụ mừng nụ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "702a6bba3381",
+   "language": "vi",
+   "text": "Có lớn mà chẳng có khôn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "459331d5e7d7",
+   "language": "vi",
+   "text": "Cò hến tranh công, ngư ông thủ lợi",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "77d652a63b78",
+   "language": "vi",
+   "text": "Có nhân nhân mọc, không nhân nhân trầm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "235fad122c66",
+   "language": "vi",
+   "text": "Có phúc thì có phần",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "9b3954ac7132",
+   "language": "vi",
+   "text": "Có tiền mua tiên cũng được",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "b9409e1f8eb9",
+   "language": "vi",
+   "text": "Có thực mới vực được đạo",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "af31398b1aee",
+   "language": "vi",
+   "text": "Có tiếng không có miếng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e4393fb8daad",
+   "language": "vi",
+   "text": "Con cá đánh ngã bát cơm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "3b4c4ae69ad8",
+   "language": "vi",
+   "text": "Con có cha như nhà có nóc",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "f6a4b75c3336",
+   "language": "vi",
+   "text": "Con có nạ như thiên hạ có vua",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "204a5dbc2565",
+   "language": "vi",
+   "text": "Con giun xéo lắm cũng quằn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "5e356cde7b04",
+   "language": "vi",
+   "text": "Con hơn cha là nhà có phúc",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "12708472e066",
+   "language": "vi",
+   "text": "Con không chê cha mẹ khó, chó không chê chủ nhà nghèo",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "959d483c1524",
+   "language": "vi",
+   "text": "Con nhà tông không giống lông cũng giống cánh",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "110f1765bf9c",
+   "language": "vi",
+   "text": "Con sâu làm rầu nồi canh",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "54b7e59fbec3",
+   "language": "vi",
+   "text": "Cõng rắn về cắn gà nhà",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "30cac6d5e963",
+   "language": "vi",
+   "text": "Công sinh thành không bằng công dưỡng dục",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "01025ee7201f",
+   "language": "vi",
+   "text": "Cờ đến tay ai người ấy phất",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "f39750b4b463",
+   "language": "vi",
+   "text": "Cơm chẳng lành, canh chẳng ngọt",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "17b448b5804c",
+   "language": "vi",
+   "text": "Của bụt mất một đền mười",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "936604f3412b",
+   "language": "vi",
+   "text": "Của kho không lo cũng hết",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "11b11e7cb42a",
+   "language": "vi",
+   "text": "Của làm ăn no, của cho ăn đói",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e4a035c32f51",
+   "language": "vi",
+   "text": "Của làm ra để trên gác, của cờ bạc để ngoài sân, của phù vân để ngoài ngõ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "01df182b0aa1",
+   "language": "vi",
+   "text": "Của một đồng, công một nén",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "b2df9359711a",
+   "language": "vi",
+   "text": "Của người Bồ tát, của mình lạt buộc",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "96f0a1b2fb60",
+   "language": "vi",
+   "text": "Của thế gian đãi người ngoan thiên hạ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "8c78c5b7f49c",
+   "language": "vi",
+   "text": "Dù xây chín đợt phù đồ, không bằng làm phúc cứu cho một người",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "021cf70e66ea",
+   "language": "vi",
+   "text": "Dao có mài có sắc, người có học mới khôn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "15392c2716f2",
+   "language": "vi",
+   "text": "Dao sắc không gọt được chuôi",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "3a98e94aab89",
+   "language": "vi",
+   "text": "Dâu dữ mất họ, chó dữ mất láng giềng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "43647950fc26",
+   "language": "vi",
+   "text": "Dốt đặc hơn hay chữ lỏng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "61c344f79c80",
+   "language": "vi",
+   "text": "Đi đêm có ngày gặp ma",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "4d2316d343f1",
+   "language": "vi",
+   "text": "Đi hỏi già, về nhà hỏi trẻ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "067927257050",
+   "language": "vi",
+   "text": "Đi một ngày đàng, học một sàng khôn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "b49b286700e0",
+   "language": "vi",
+   "text": "Đồng vợ đồng chồng tát biển Đông cũng cạn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "061ccb8d414a",
+   "language": "vi",
+   "text": "Đứng núi này trông núi nọ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "80998e128171",
+   "language": "vi",
+   "text": "Được đằng chân lân đằng đầu",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "2fc80c95940d",
+   "language": "vi",
+   "text": "Đã khôn mà không ngoan",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "c705149a17d4",
+   "language": "vi",
+   "text": "Đánh trống qua cửa nhà sấm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "8707b78fc63b",
+   "language": "vi",
+   "text": "Đau lại đã, ngã lại dậy",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "5dd543841f72",
+   "language": "vi",
+   "text": "Đâm lao phải theo lao",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "0d706dce6809",
+   "language": "vi",
+   "text": "Đất có Thổ Công, sông có Hà Bá",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "218942f0896c",
+   "language": "vi",
+   "text": "Đầy tớ xét công, vợ chồng xét nhân nghĩa",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "721beac5da2a",
+   "language": "vi",
+   "text": "Đèn nhà ai nấy rạng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "c34bd687cc22",
+   "language": "vi",
+   "text": "Để là hòn đất, cất lên ông Bụt",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "22311832fc6b",
+   "language": "vi",
+   "text": "Đi đến nơi, về đến chốn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "b6723cb99ccc",
+   "language": "vi",
+   "text": "Đi với bụt mặc cà sa, đi với ma mặc áo giấy",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "ad4aadefdacf",
+   "language": "vi",
+   "text": "Đói ăn vụng túng làm càn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e6b09833f99e",
+   "language": "vi",
+   "text": "Đói cho sạch, rách cho thơm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e7d47149341d",
+   "language": "vi",
+   "text": "Đói trong ruột không ai biết, rách ngoài cật lắm kẻ hay",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "acbaaf37df8a",
+   "language": "vi",
+   "text": "Đồng tiền là son phấn con người",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "b801e4484220",
+   "language": "vi",
+   "text": "Đồng tiền tài nhân nghĩa kiệt",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "8ee79d1a8f8c",
+   "language": "vi",
+   "text": "Đũa mốc chòi mâm son",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "1f30f37a5ce7",
+   "language": "vi",
+   "text": "Được ăn cả, ngã về không",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "c9449855adf0",
+   "language": "vi",
+   "text": "Được chim bẻ ná, được cá quên nơm",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "a1bd7bceb9a4",
+   "language": "vi",
+   "text": "Được mùa buôn vải buôn vóc, mất mùa buôn thóc buôn gạo",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "c265afd70ee2",
+   "language": "vi",
+   "text": "Được mùa chê cơm hẩm, mất mùa thì lẩm cơm hiu",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "147d8829d6bb",
+   "language": "vi",
+   "text": "Được năm trước ước năm sau",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "b52957f03008",
+   "language": "vi",
+   "text": "Đường đi hay tối, nói dối hay cùng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "4fc2c94269ca",
+   "language": "vi",
+   "text": "Én bay cao mưa rào lại tạnh",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "6031519590c6",
+   "language": "vi",
+   "text": "Én bay thấp mưa ngập bờ ao",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "323ee886c0c0",
+   "language": "vi",
+   "text": "Ép dầu ép mỡ ai nỡ ép duyên",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "770045b87485",
+   "language": "vi",
+   "text": "Gần mực thì đen, gần đèn thì sáng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "35c5947f6b43",
+   "language": "vi",
+   "text": "Gái có công, chồng chẳng phụ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "e0d56c4adbd9",
+   "language": "vi",
+   "text": "Gái ơn chồng được bồng con thơ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "aecc4abad923",
+   "language": "vi",
+   "text": "Gạo đổ, bốc chẳng đầy thưng",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "959cd5d1df89",
+   "language": "vi",
+   "text": "Gậy ông đập lưng ông",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "4c6b11d5a5bf",
+   "language": "vi",
+   "text": "Giã gạo thì ốm, giã cốm thì khoẻ",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "54dfba71ac22",
+   "language": "vi",
+   "text": "Giận con rận đốt cái áo",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "3724faaa209c",
+   "language": "vi",
+   "text": "Giấy rách giữ lấy lề",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "1bb6e3928e67",
+   "language": "vi",
+   "text": "Ghét của nào, trời trao của ấy",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "1588da43a635",
+   "language": "vi",
+   "text": "Học ăn học nói, học gói học mở",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "29d023fe4c39",
+   "language": "vi",
+   "text": "Hổ phụ sinh hổ tử",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "84cec208cb82",
+   "language": "vi",
+   "text": "Hổ dữ chẳng ăn thịt con",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "a1231277382e",
+   "language": "vi",
+   "text": "Khôn ba năm, dại một giờ. Biết vậy dại sớm khỏi chờ ba năm.",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "f077b2125442",
+   "language": "vi",
+   "text": "Khôn ngoan đối đáp người ngoài, gà cùng một mẹ chớ hoài đá nhau",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "f098194bc182",
+   "language": "vi",
+   "text": "Tốt gỗ hơn tốt nước sơn",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  },
+  {
+   "id": "84c94fba2fbc",
+   "language": "vi",
+   "text": "Học phải đi đôi với hành",
+   "author": null,
+   "kind": "proverb",
+   "sourceId": "wikiquote-vi-proverbs"
+  }
+ ]
+}

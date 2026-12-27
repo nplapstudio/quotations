@@ -1,0 +1,132 @@
+# DANH SÁCH NGUỒN TRÍCH DẪN
+#
+# Muốn thêm nguồn: chép một khối mẫu ở cuối file, bỏ dấu # và điền vào.
+# Muốn tắt nguồn:  đổi enabled: true thành enabled: false. Câu của nguồn đó sẽ rời khỏi app.
+# Lưu file xong thì vào Actions > Update quotes > Run workflow để áp dụng.
+#
+# Mọi nguồn đều có:
+#   id        tên ngắn, không dấu, không trùng, đặt rồi thì đừng đổi
+#   name      tên hiện ở phần ghi nguồn
+#   enabled   true là dùng, false là tắt
+#   type      wikiquote_daily | wikiquote_pages | json | html | text
+#   language  vi | en
+#   license   nguồn cho dùng theo giấy phép nào. BẮT BUỘC, để trống là nguồn bị bỏ qua
+#   url       trang của nguồn, để ghi nguồn
+#
+# Tuỳ chọn cho mọi nguồn:
+#   kind           quote (mặc định) | proverb (tục ngữ, không có tác giả)
+#   author_check   true (mặc định): chỉ lấy câu của tác giả mất đã hơn 70 năm.
+#                  false: lấy hết. Chỉ dùng khi nguồn đã cho phép, hoặc bạn tự chọn tác giả.
+#   min_words      bỏ câu ít chữ hơn số này
+#   max_length     bỏ câu dài hơn số ký tự này, chỉ áp dụng cho nguồn đó
+#   single_line    true: bỏ thơ nhiều dòng
+#   max_items      chỉ lấy tối đa bấy nhiêu câu
+
+rules:
+  min_length: 15        # ngắn hơn thì bỏ
+  max_length: 200       # dài hơn thì bỏ, để thẻ trong app không quá cao
+  wait_days: 30         # chỉ lấy nội dung Wikiquote đã đứng yên bấy nhiêu ngày, tránh trang vừa bị phá
+  allow_authors:        # chính khách sinh từ 1850 bị bỏ, trừ những người này
+    - Mahatma Gandhi
+    - William Butler Yeats
+  block_authors:        # không lấy câu của những người này
+    - Heinz Guderian
+    - Franklin D. Roosevelt
+
+sources:
+  - id: wikiquote-en-daily
+    name: "Wikiquote: Quote of the day"
+    enabled: true
+    type: wikiquote_daily
+    language: en
+    license: CC BY-SA 4.0
+    url: https://en.wikiquote.org/wiki/Wikiquote:Quote_of_the_day
+    from_year: 2018       # lùi năm lại để có thêm câu, sớm nhất là 2004
+    max_length: 160       # đổi dòng này hoặc dòng dưới thì xoá file cache/wikiquote-en-daily.json
+    single_line: true     # thơ tiếng Anh cổ khó đọc
+
+  - id: wikiquote-vi-authors
+    name: "Wikiquote tiếng Việt"
+    enabled: true
+    type: wikiquote_pages
+    language: vi
+    license: CC BY-SA 4.0
+    url: https://vi.wikiquote.org/
+    author_check: false   # các tác giả dưới đây được chọn tay, đều đã mất hơn 70 năm
+    min_words: 6
+    pages:                # tên trang trên vi.wikiquote.org: tên tác giả hiện trong app
+      Nguyễn Bỉnh Khiêm: Nguyễn Bỉnh Khiêm
+      Khổng Tử: Khổng Tử
+      Lão Tử: Lão Tử
+      Aristoteles: Aristotle
+      Marcus Aurelius: Marcus Aurelius
+      Leonardo da Vinci: Leonardo da Vinci
+      Francis Bacon: Francis Bacon
+      William Shakespeare: William Shakespeare
+      Blaise Pascal: Blaise Pascal
+      Voltaire: Voltaire
+      Benjamin Franklin: Benjamin Franklin
+      Johann Wolfgang von Goethe: Johann Wolfgang von Goethe
+      Napoléon Bonaparte: Napoléon Bonaparte
+      Victor Hugo: Victor Hugo
+      Ralph Waldo Emerson: Ralph Waldo Emerson
+      Henry David Thoreau: Henry David Thoreau
+      Charles Darwin: Charles Darwin
+      Mark Twain: Mark Twain
+      Rabindranath Tagore: Rabindranath Tagore
+
+  - id: wikiquote-vi-proverbs
+    name: "Wikiquote tiếng Việt: Tục ngữ Việt Nam"
+    enabled: true
+    type: wikiquote_pages
+    language: vi
+    kind: proverb
+    license: CC BY-SA 4.0
+    url: https://vi.wikiquote.org/wiki/Tục_ngữ_Việt_Nam
+    author_check: false
+    min_words: 5
+    pages:
+      Tục ngữ Việt Nam: null
+
+  # Câu bạn tự gõ, trong file lists/my-quotes.txt
+  - id: my-quotes
+    name: "Lịch Ghi Nhớ"
+    enabled: true
+    type: text
+    language: vi
+    license: Tự biên soạn
+    url: ""
+    author_check: false
+    file: lists/my-quotes.txt
+
+# ---------------------------------------------------------------------------
+# MẪU 1: địa chỉ trả về JSON
+#
+#  - id: ten-nguon
+#    name: "Tên nguồn"
+#    enabled: true
+#    type: json
+#    language: en
+#    license: CC0
+#    url: https://example.com
+#    fetch: https://example.com/quotes.json
+#    items: data.quotes        # đường tới danh sách. Bỏ dòng này nếu cả file là một danh sách
+#    text: quote               # tên trường chứa câu
+#    author: author.name       # tên trường chứa tác giả
+#
+# MẪU 2: trang web
+# Mở trang bằng Chrome, bấm chuột phải vào câu, chọn Inspect để xem class của câu và tác giả.
+#
+#  - id: ten-trang
+#    name: "Tên trang"
+#    enabled: true
+#    type: html
+#    language: vi
+#    license: Chủ trang cho phép qua email ngày 01/01/2027
+#    url: https://example.com
+#    fetch: https://example.com/danh-ngon?page={page}
+#    from_page: 1              # {page} chạy từ trang này
+#    to_page: 5                # đến trang này. Bỏ cả hai dòng nếu chỉ có một trang
+#    item: div.quote           # khung bao một câu
+#    text: p.content           # câu, nằm trong khung đó
+#    author: span.author       # tác giả, nằm trong khung đó

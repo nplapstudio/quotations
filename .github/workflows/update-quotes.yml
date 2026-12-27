@@ -1,0 +1,58 @@
+name: Update quotes
+
+on:
+  # Started by hand: Actions > Update quotes > Run workflow.
+  workflow_dispatch:
+  # To run it by itself at 09:17 (Vietnam) on the first day of every month, remove the # below.
+  # schedule:
+  #   - cron: '17 2 1 * *'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-quotes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install -r requirements.txt
+
+      - name: Test the script
+        run: python -m unittest -v
+
+      - name: Collect quotes
+        run: python build_quotes.py
+
+      # report.md changes on every run, so every run leaves a commit.
+      - name: Save the result
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public cache report.md
+          git diff --cached --quiet || git commit -m "Update quotes $(date -u +%F)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+
+      # Runs last: the good sources are already published, and a red run makes
+      # GitHub send the owner an email.
+      - name: Report broken sources
+        run: python build_quotes.py --check-report

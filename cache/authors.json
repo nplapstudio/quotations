@@ -1,0 +1,6614 @@
+{
+ "A. E. Housman": {
+  "born": 1859,
+  "died": 1936,
+  "politician": false
+ },
+ "A. J. Cronin": {
+  "born": 1896,
+  "died": 1981,
+  "politician": false
+ },
+ "A. J. Muste": {
+  "born": 1885,
+  "died": 1967,
+  "politician": false
+ },
+ "A. J. P. Taylor": {
+  "born": 1906,
+  "died": 1990,
+  "politician": false
+ },
+ "Abdul Kalam": null,
+ "Abigail Adams": {
+  "born": 1744,
+  "died": 1818,
+  "politician": true
+ },
+ "Abiy Ahmed": {
+  "born": 1976,
+  "died": null,
+  "politician": true
+ },
+ "Abraham Joshua Heschel": {
+  "born": 1907,
+  "died": 1972,
+  "politician": false
+ },
+ "Abraham Lincoln": {
+  "born": 1809,
+  "died": 1865,
+  "politician": true
+ },
+ "Adam Lindsay Gordon": {
+  "born": 1833,
+  "died": 1870,
+  "politician": true
+ },
+ "Adam Smith": {
+  "born": 1723,
+  "died": 1790,
+  "politician": false
+ },
+ "Adelaide Anne Procter": {
+  "born": 1825,
+  "died": 1864,
+  "politician": false
+ },
+ "Adlai Stevenson": null,
+ "Adlai Stevenson II": {
+  "born": 1900,
+  "died": 1965,
+  "politician": true
+ },
+ "Adolf Hitler": {
+  "born": 1889,
+  "died": 1945,
+  "politician": true
+ },
+ "Adrienne Rich": {
+  "born": 1929,
+  "died": 2012,
+  "politician": false
+ },
+ "Aga Khan IV": {
+  "born": 1936,
+  "died": 2025,
+  "politician": false
+ },
+ "Agatha Christie": {
+  "born": 1890,
+  "died": 1976,
+  "politician": false
+ },
+ "Aimee Mann": {
+  "born": 1960,
+  "died": null,
+  "politician": false
+ },
+ "Alan Bean": {
+  "born": 1932,
+  "died": 2018,
+  "politician": false
+ },
+ "Alan Bennett": {
+  "born": 1934,
+  "died": null,
+  "politician": false
+ },
+ "Alan Keyes": {
+  "born": 1950,
+  "died": null,
+  "politician": true
+ },
+ "Alan Moore": {
+  "born": 1953,
+  "died": null,
+  "politician": false
+ },
+ "Alanis Morissette": {
+  "born": 1974,
+  "died": null,
+  "politician": false
+ },
+ "Alasdair Gray": {
+  "born": 1934,
+  "died": 2019,
+  "politician": false
+ },
+ "Albert Camus": {
+  "born": 1913,
+  "died": 1960,
+  "politician": false
+ },
+ "Albert Einstein": {
+  "born": 1879,
+  "died": 1955,
+  "politician": false
+ },
+ "Albert Hofmann": {
+  "born": 1906,
+  "died": 2008,
+  "politician": false
+ },
+ "Albert Jay Nock": {
+  "born": 1870,
+  "died": 1945,
+  "politician": false
+ },
+ "Albert Schweitzer": {
+  "born": 1875,
+  "died": 1965,
+  "politician": false
+ },
+ "Aldous Huxley": {
+  "born": 1894,
+  "died": 1963,
+  "politician": false
+ },
+ "Aleister Crowley": {
+  "born": 1875,
+  "died": 1947,
+  "politician": false
+ },
+ "Aleksandr Pushkin": {
+  "born": 1799,
+  "died": 1837,
+  "politician": false
+ },
+ "Aleksandr Solzhenitsyn": {
+  "born": 1918,
+  "died": 2008,
+  "politician": false
+ },
+ "Alessandro Manzoni": {
+  "born": 1785,
+  "died": 1873,
+  "politician": true
+ },
+ "Alex Haley": {
+  "born": 1921,
+  "died": 1992,
+  "politician": false
+ },
+ "Alex Pretti": {
+  "born": 1988,
+  "died": 2026,
+  "politician": false
+ },
+ "Alexander Hamilton": {
+  "born": 1757,
+  "died": 1804,
+  "politician": true
+ },
+ "Alexander Pope": {
+  "born": 1688,
+  "died": 1744,
+  "politician": false
+ },
+ "Alexander the Great": {
+  "born": -355,
+  "died": -322,
+  "politician": true
+ },
+ "Alexander von Humboldt": {
+  "born": 1769,
+  "died": 1859,
+  "politician": false
+ },
+ "Alexei Navalny": {
+  "born": 1976,
+  "died": 2024,
+  "politician": true
+ },
+ "Alfonso X of Castile": {
+  "born": 1221,
+  "died": 1284,
+  "politician": false
+ },
+ "Alfred Jules Ayer": null,
+ "Alfred North Whitehead": {
+  "born": 1861,
+  "died": 1947,
+  "politician": false
+ },
+ "Alfred Noyes": {
+  "born": 1880,
+  "died": 1958,
+  "politician": false
+ },
+ "Alfred Tennyson": null,
+ "Alfred, Lord Tennyson": {
+  "born": 1809,
+  "died": 1892,
+  "politician": true
+ },
+ "Algernon Sydney": null,
+ "Alice Cooper": {
+  "born": 1948,
+  "died": null,
+  "politician": false
+ },
+ "Alicia Witt": {
+  "born": 1975,
+  "died": null,
+  "politician": false
+ },
+ "Alvin C. York": null,
+ "Alvin Toffler": {
+  "born": 1928,
+  "died": 2016,
+  "politician": false
+ },
+ "Alysa Liu": {
+  "born": 2005,
+  "died": null,
+  "politician": false
+ },
+ "Amanda Gorman": {
+  "born": 1998,
+  "died": null,
+  "politician": false
+ },
+ "Ambrose Bierce": {
+  "born": 1842,
+  "died": 1914,
+  "politician": false
+ },
+ "Amelia Earhart": {
+  "born": 1897,
+  "died": 1937,
+  "politician": false
+ },
+ "Anastas Mikoyan": {
+  "born": 1895,
+  "died": 1978,
+  "politician": true
+ },
+ "Anatole France": {
+  "born": 1844,
+  "died": 1924,
+  "politician": false
+ },
+ "Anaïs Nin": {
+  "born": 1903,
+  "died": 1977,
+  "politician": false
+ },
+ "Andie MacDowell": {
+  "born": 1958,
+  "died": null,
+  "politician": false
+ },
+ "Andrei Tarkovsky": {
+  "born": 1932,
+  "died": 1986,
+  "politician": false
+ },
+ "Andrew Sullivan": {
+  "born": 1963,
+  "died": null,
+  "politician": false
+ },
+ "André Breton": {
+  "born": 1896,
+  "died": 1966,
+  "politician": false
+ },
+ "André Gide": {
+  "born": 1869,
+  "died": 1951,
+  "politician": false
+ },
+ "André Malraux": {
+  "born": 1901,
+  "died": 1976,
+  "politician": true
+ },
+ "Aneurin Bevan": {
+  "born": 1897,
+  "died": 1960,
+  "politician": true
+ },
+ "Angela Lansbury": {
+  "born": 1925,
+  "died": 2022,
+  "politician": false
+ },
+ "Angus King": {
+  "born": 1944,
+  "died": null,
+  "politician": true
+ },
+ "Ann Eliza Bleecker": {
+  "born": 1752,
+  "died": 1783,
+  "politician": false
+ },
+ "Anna Akhmatova": {
+  "born": 1889,
+  "died": 1966,
+  "politician": false
+ },
+ "Anna Letitia Barbauld": null,
+ "Anne Brontë": {
+  "born": 1820,
+  "died": 1849,
+  "politician": false
+ },
+ "Anne Frank": {
+  "born": 1929,
+  "died": 1945,
+  "politician": false
+ },
+ "Anne McCaffrey": {
+  "born": 1926,
+  "died": 2011,
+  "politician": false
+ },
+ "Anne Morrow Lindbergh": {
+  "born": 1906,
+  "died": 2001,
+  "politician": false
+ },
+ "Annie Besant": {
+  "born": 1847,
+  "died": 1933,
+  "politician": true
+ },
+ "Annie Dillard": {
+  "born": 1945,
+  "died": 2026,
+  "politician": false
+ },
+ "Anonymous": null,
+ "Anonymous (group)": null,
+ "Ant-Man and the Wasp: Quantumania": null,
+ "Anthony Bourdain": {
+  "born": 1956,
+  "died": 2018,
+  "politician": false
+ },
+ "Anthony Fauci": {
+  "born": 1940,
+  "died": null,
+  "politician": false
+ },
+ "Anthony Robbins": {
+  "born": 1960,
+  "died": null,
+  "politician": false
+ },
+ "Anthony Trollope": {
+  "born": 1815,
+  "died": 1882,
+  "politician": true
+ },
+ "Anthony de Mello": {
+  "born": 1931,
+  "died": 1987,
+  "politician": false
+ },
+ "Antoine de Saint Exupéry": null,
+ "Antoine de Saint-Exupéry": {
+  "born": 1900,
+  "died": 1944,
+  "politician": false
+ },
+ "Anton Chekhov": {
+  "born": 1860,
+  "died": 1904,
+  "politician": false
+ },
+ "Anton LaVey": {
+  "born": 1930,
+  "died": 1997,
+  "politician": false
+ },
+ "Antonio Salieri": {
+  "born": 1750,
+  "died": 1825,
+  "politician": false
+ },
+ "Antony Blinken": {
+  "born": 1962,
+  "died": null,
+  "politician": true
+ },
+ "António Guterres": {
+  "born": 1949,
+  "died": null,
+  "politician": true
+ },
+ "Anu Garg": {
+  "born": 1967,
+  "died": null,
+  "politician": false
+ },
+ "Aretha Franklin": {
+  "born": 1942,
+  "died": 2018,
+  "politician": false
+ },
+ "Arno Allan Penzias": {
+  "born": 1933,
+  "died": 2024,
+  "politician": false
+ },
+ "Arnold J. Toynbee": {
+  "born": 1889,
+  "died": 1975,
+  "politician": false
+ },
+ "Arnold Schwarzenegger": {
+  "born": 1947,
+  "died": null,
+  "politician": true
+ },
+ "Arnold Toynbee": {
+  "born": 1852,
+  "died": 1883,
+  "politician": false
+ },
+ "Arthur C. Clarke": {
+  "born": 1917,
+  "died": 2008,
+  "politician": false
+ },
+ "Arthur Eddington": {
+  "born": 1882,
+  "died": 1944,
+  "politician": false
+ },
+ "Arthur Miller": {
+  "born": 1915,
+  "died": 2005,
+  "politician": false
+ },
+ "Arthur O'Shaughnessy": {
+  "born": 1844,
+  "died": 1881,
+  "politician": false
+ },
+ "Arthur Rimbaud": {
+  "born": 1854,
+  "died": 1891,
+  "politician": false
+ },
+ "Asger Jorn": {
+  "born": 1914,
+  "died": 1973,
+  "politician": false
+ },
+ "Ashley Biden": {
+  "born": 1981,
+  "died": null,
+  "politician": false
+ },
+ "Auberon Waugh": {
+  "born": 1939,
+  "died": 2001,
+  "politician": false
+ },
+ "Audre Lorde": {
+  "born": 1934,
+  "died": 1992,
+  "politician": false
+ },
+ "August Comte": null,
+ "Auguste Comte": {
+  "born": 1798,
+  "died": 1857,
+  "politician": false
+ },
+ "Augustin-Jean Fresnel": {
+  "born": 1788,
+  "died": 1827,
+  "politician": false
+ },
+ "Augustine of Hippo": {
+  "born": 354,
+  "died": 430,
+  "politician": false
+ },
+ "Augustus Toplady": {
+  "born": 1740,
+  "died": 1778,
+  "politician": false
+ },
+ "Avatar: The Way of Water": null,
+ "Avicenna": {
+  "born": 980,
+  "died": 1037,
+  "politician": false
+ },
+ "B. F. Skinner": {
+  "born": 1904,
+  "died": 1990,
+  "politician": false
+ },
+ "B. K. S. Iyengar": {
+  "born": 1918,
+  "died": 2014,
+  "politician": false
+ },
+ "BKS Iyengar": null,
+ "Ba Jin": {
+  "born": 1904,
+  "died": 2005,
+  "politician": true
+ },
+ "Babe Ruth": {
+  "born": 1895,
+  "died": 1948,
+  "politician": false
+ },
+ "Bahá'u'lláh": {
+  "born": 1817,
+  "died": 1892,
+  "politician": false
+ },
+ "Baltasar Gracián": {
+  "born": 1601,
+  "died": 1658,
+  "politician": false
+ },
+ "Barack Obama": {
+  "born": 1961,
+  "died": null,
+  "politician": true
+ },
+ "Barbara Bush": {
+  "born": 1925,
+  "died": 2018,
+  "politician": true
+ },
+ "Barbara Walters": {
+  "born": 1929,
+  "died": 2022,
+  "politician": false
+ },
+ "Barbie (film)": null,
+ "Barney Frank": {
+  "born": 1940,
+  "died": 2026,
+  "politician": true
+ },
+ "Barry Goldwater": {
+  "born": 1909,
+  "died": 1998,
+  "politician": true
+ },
+ "Baruch Spinoza": {
+  "born": 1632,
+  "died": 1677,
+  "politician": false
+ },
+ "Ben Jonson": {
+  "born": 1572,
+  "died": 1637,
+  "politician": false
+ },
+ "Benjamin Disraeli": {
+  "born": 1804,
+  "died": 1881,
+  "politician": true
+ },
+ "Benjamin Franklin": {
+  "born": 1706,
+  "died": 1790,
+  "politician": true
+ },
+ "Benjamin Jowett": {
+  "born": 1817,
+  "died": 1893,
+  "politician": false
+ },
+ "Benjamin N. Cardozo": {
+  "born": 1870,
+  "died": 1938,
+  "politician": true
+ },
+ "Benjamin Netanyahu": {
+  "born": 1949,
+  "died": null,
+  "politician": true
+ },
+ "Benjamin Peirce": {
+  "born": 1809,
+  "died": 1880,
+  "politician": false
+ },
+ "Benjamin Tucker": {
+  "born": 1854,
+  "died": 1939,
+  "politician": false
+ },
+ "Bernard Baruch": {
+  "born": 1870,
+  "died": 1965,
+  "politician": true
+ },
+ "Bernard Montgomery": {
+  "born": 1887,
+  "died": 1976,
+  "politician": true
+ },
+ "Bernie Sanders": {
+  "born": 1941,
+  "died": null,
+  "politician": true
+ },
+ "Bertrand Russell": {
+  "born": 1872,
+  "died": 1970,
+  "politician": true
+ },
+ "Betty White": {
+  "born": 1922,
+  "died": 2021,
+  "politician": false
+ },
+ "Beyoncé": {
+  "born": 1981,
+  "died": null,
+  "politician": false
+ },
+ "Bhagavata Purana": null,
+ "Bill Clinton": {
+  "born": 1946,
+  "died": null,
+  "politician": true
+ },
+ "Bill Gates": {
+  "born": 1955,
+  "died": null,
+  "politician": false
+ },
+ "Bill Moyers": {
+  "born": 1934,
+  "died": 2025,
+  "politician": false
+ },
+ "Bill Murray": {
+  "born": 1950,
+  "died": null,
+  "politician": false
+ },
+ "Bill Nelson": {
+  "born": 1942,
+  "died": null,
+  "politician": true
+ },
+ "Bill Russell": {
+  "born": 1934,
+  "died": 2022,
+  "politician": false
+ },
+ "Bill Trader": {
+  "born": 1922,
+  "died": 2003,
+  "politician": false
+ },
+ "Bill Withers": {
+  "born": 1938,
+  "died": 2020,
+  "politician": false
+ },
+ "Billie Eilish": {
+  "born": 2001,
+  "died": null,
+  "politician": false
+ },
+ "Billy Bragg": {
+  "born": 1957,
+  "died": null,
+  "politician": false
+ },
+ "Billy Graham": {
+  "born": 1918,
+  "died": 2018,
+  "politician": false
+ },
+ "Bjarne Stroustrup": {
+  "born": 1950,
+  "died": null,
+  "politician": false
+ },
+ "Blaise Pascal": {
+  "born": 1623,
+  "died": 1662,
+  "politician": false
+ },
+ "Bob Black": {
+  "born": 1951,
+  "died": null,
+  "politician": false
+ },
+ "Bob Dole": {
+  "born": 1923,
+  "died": 2021,
+  "politician": true
+ },
+ "Bob Dylan": {
+  "born": 1941,
+  "died": null,
+  "politician": false
+ },
+ "Bob Marley": {
+  "born": 1945,
+  "died": 1981,
+  "politician": false
+ },
+ "Bob Newhart": {
+  "born": 1929,
+  "died": 2024,
+  "politician": false
+ },
+ "Bob Saget": {
+  "born": 1956,
+  "died": 2022,
+  "politician": false
+ },
+ "Bono": {
+  "born": 1960,
+  "died": null,
+  "politician": false
+ },
+ "Book of Daniel": null,
+ "Booker T. Washington": {
+  "born": 1856,
+  "died": 1915,
+  "politician": true
+ },
+ "Boris Johnson": {
+  "born": 1964,
+  "died": null,
+  "politician": true
+ },
+ "Boris Pasternak": {
+  "born": 1890,
+  "died": 1960,
+  "politician": false
+ },
+ "Boris Yeltsin": {
+  "born": 1931,
+  "died": 2007,
+  "politician": true
+ },
+ "Brian Aldiss": {
+  "born": 1925,
+  "died": 2017,
+  "politician": false
+ },
+ "Brian Eno": {
+  "born": 1948,
+  "died": null,
+  "politician": false
+ },
+ "Brian May": {
+  "born": 1947,
+  "died": null,
+  "politician": false
+ },
+ "Brian McNaughton": {
+  "born": 1935,
+  "died": 2004,
+  "politician": false
+ },
+ "Brian Wilson": {
+  "born": 1942,
+  "died": 2025,
+  "politician": false
+ },
+ "Brigitte Bardot": {
+  "born": 1934,
+  "died": 2025,
+  "politician": false
+ },
+ "Brook Taylor": {
+  "born": 1685,
+  "died": 1732,
+  "politician": false
+ },
+ "Bruce Lee": {
+  "born": 1940,
+  "died": 1973,
+  "politician": false
+ },
+ "Bruce Springsteen": {
+  "born": 1949,
+  "died": null,
+  "politician": false
+ },
+ "Bruce Willis": {
+  "born": 1955,
+  "died": null,
+  "politician": false
+ },
+ "Buckminster Fuller": {
+  "born": 1895,
+  "died": 1983,
+  "politician": false
+ },
+ "Bulletin of the Atomic Scientists": null,
+ "Burt Bacharach": {
+  "born": 1928,
+  "died": 2023,
+  "politician": false
+ },
+ "Burt Reynolds": {
+  "born": 1936,
+  "died": 2018,
+  "politician": false
+ },
+ "Burton Rascoe": {
+  "born": 1892,
+  "died": 1957,
+  "politician": false
+ },
+ "Buster Keaton": {
+  "born": 1895,
+  "died": 1966,
+  "politician": false
+ },
+ "Báb": {
+  "born": 1819,
+  "died": 1850,
+  "politician": false
+ },
+ "C. J. Cherryh": {
+  "born": 1942,
+  "died": null,
+  "politician": false
+ },
+ "C. S. Lewis": {
+  "born": 1898,
+  "died": 1963,
+  "politician": false
+ },
+ "Caitlín R. Kiernan": {
+  "born": 1964,
+  "died": null,
+  "politician": false
+ },
+ "Calvin Coolidge": {
+  "born": 1872,
+  "died": 1933,
+  "politician": true
+ },
+ "Cao Xueqin": {
+  "born": 1715,
+  "died": null,
+  "politician": false
+ },
+ "Captain Marvel (film)": null,
+ "Carl Friedrich Gauss": {
+  "born": 1777,
+  "died": 1855,
+  "politician": false
+ },
+ "Carl Jung": {
+  "born": 1875,
+  "died": 1961,
+  "politician": false
+ },
+ "Carl Orff": {
+  "born": 1895,
+  "died": 1982,
+  "politician": false
+ },
+ "Carl Reiner": {
+  "born": 1922,
+  "died": 2020,
+  "politician": false
+ },
+ "Carl Sagan": {
+  "born": 1934,
+  "died": 1996,
+  "politician": false
+ },
+ "Carl Schurz": {
+  "born": 1829,
+  "died": 1906,
+  "politician": true
+ },
+ "Carl von Clausewitz": {
+  "born": 1780,
+  "died": 1831,
+  "politician": false
+ },
+ "Carson McCullers": {
+  "born": 1917,
+  "died": 1967,
+  "politician": false
+ },
+ "Caspar David Friedrich": {
+  "born": 1774,
+  "died": 1840,
+  "politician": false
+ },
+ "Cat Stevens": {
+  "born": 1948,
+  "died": null,
+  "politician": false
+ },
+ "Catherine II of Russia": {
+  "born": 1729,
+  "died": 1796,
+  "politician": true
+ },
+ "Catherine M. Russell": {
+  "born": 1961,
+  "died": null,
+  "politician": false
+ },
+ "Catherine O'Hara": {
+  "born": 1954,
+  "died": 2026,
+  "politician": false
+ },
+ "Cecil Day Lewis": null,
+ "Celia Thaxter": {
+  "born": 1835,
+  "died": 1894,
+  "politician": false
+ },
+ "Cesar Chavez": {
+  "born": 1927,
+  "died": 1993,
+  "politician": true
+ },
+ "Cesare Lombroso": {
+  "born": 1835,
+  "died": 1909,
+  "politician": false
+ },
+ "Cesare Pavese": {
+  "born": 1908,
+  "died": 1950,
+  "politician": false
+ },
+ "Chadwick Boseman": {
+  "born": 1976,
+  "died": 2020,
+  "politician": false
+ },
+ "Charles A. Reich": {
+  "born": 1928,
+  "died": 2019,
+  "politician": false
+ },
+ "Charles Baudelaire": {
+  "born": 1821,
+  "died": 1867,
+  "politician": false
+ },
+ "Charles Bukowski": {
+  "born": 1920,
+  "died": 1994,
+  "politician": false
+ },
+ "Charles Caleb Colton": {
+  "born": 1777,
+  "died": 1832,
+  "politician": false
+ },
+ "Charles Churchill": null,
+ "Charles Darwin": {
+  "born": 1809,
+  "died": 1882,
+  "politician": false
+ },
+ "Charles Dickens": {
+  "born": 1812,
+  "died": 1870,
+  "politician": false
+ },
+ "Charles Evans Hughes": {
+  "born": 1862,
+  "died": 1948,
+  "politician": true
+ },
+ "Charles Hartshorne": {
+  "born": 1897,
+  "died": 2000,
+  "politician": false
+ },
+ "Charles III": {
+  "born": 1948,
+  "died": null,
+  "politician": true
+ },
+ "Charles Kingsley": {
+  "born": 1819,
+  "died": 1875,
+  "politician": false
+ },
+ "Charles Krauthammer": {
+  "born": 1950,
+  "died": 2018,
+  "politician": false
+ },
+ "Charles Lamb": {
+  "born": 1775,
+  "died": 1834,
+  "politician": false
+ },
+ "Charles Lindbergh": {
+  "born": 1902,
+  "died": 1974,
+  "politician": false
+ },
+ "Charles Mackay": null,
+ "Charles Sanders Peirce": {
+  "born": 1839,
+  "died": 1914,
+  "politician": false
+ },
+ "Charles Thomson": {
+  "born": 1729,
+  "died": 1824,
+  "politician": true
+ },
+ "Charles Wesley": {
+  "born": 1707,
+  "died": 1788,
+  "politician": false
+ },
+ "Charles de Gaulle": {
+  "born": 1890,
+  "died": 1970,
+  "politician": true
+ },
+ "Charlie Chaplin": {
+  "born": 1889,
+  "died": 1977,
+  "politician": false
+ },
+ "Charlize Theron": {
+  "born": 1975,
+  "died": null,
+  "politician": false
+ },
+ "Charlotte Brontë": {
+  "born": 1816,
+  "died": 1855,
+  "politician": false
+ },
+ "Chester W. Nimitz": {
+  "born": 1885,
+  "died": 1966,
+  "politician": false
+ },
+ "Chesty Puller": {
+  "born": 1898,
+  "died": 1971,
+  "politician": false
+ },
+ "Chip Taylor": {
+  "born": 1940,
+  "died": 2026,
+  "politician": false
+ },
+ "Christina Koch": {
+  "born": 1979,
+  "died": null,
+  "politician": false
+ },
+ "Christine McVie": {
+  "born": 1943,
+  "died": 2022,
+  "politician": false
+ },
+ "Christopher Columbus": {
+  "born": 1451,
+  "died": 1506,
+  "politician": false
+ },
+ "Christopher Isherwood": {
+  "born": 1904,
+  "died": 1986,
+  "politician": false
+ },
+ "Christopher Nolan": {
+  "born": 1970,
+  "died": null,
+  "politician": false
+ },
+ "Christopher Reeve": {
+  "born": 1952,
+  "died": 2004,
+  "politician": false
+ },
+ "Chuck Norris": {
+  "born": 1940,
+  "died": 2026,
+  "politician": false
+ },
+ "Cicely Tyson": {
+  "born": 1924,
+  "died": 2021,
+  "politician": false
+ },
+ "Cicero": {
+  "born": -106,
+  "died": -42,
+  "politician": true
+ },
+ "Clarence Darrow": {
+  "born": 1857,
+  "died": 1938,
+  "politician": true
+ },
+ "Claude Joseph Rouget de Lisle": {
+  "born": 1760,
+  "died": 1836,
+  "politician": false
+ },
+ "Claude Lévi-Strauss": {
+  "born": 1908,
+  "died": 2009,
+  "politician": true
+ },
+ "Clifford D. Simak": {
+  "born": 1904,
+  "died": 1988,
+  "politician": false
+ },
+ "Cokie Roberts": {
+  "born": 1943,
+  "died": 2019,
+  "politician": false
+ },
+ "Cole Porter": {
+  "born": 1891,
+  "died": 1964,
+  "politician": false
+ },
+ "Colin Powell": {
+  "born": 1937,
+  "died": 2021,
+  "politician": true
+ },
+ "Colin Wilson": {
+  "born": 1931,
+  "died": 2013,
+  "politician": false
+ },
+ "Colorado": null,
+ "Confucius": {
+  "born": -550,
+  "died": -478,
+  "politician": false
+ },
+ "Conrad Aiken": {
+  "born": 1889,
+  "died": 1973,
+  "politician": false
+ },
+ "Constantine P. Cavafy": {
+  "born": 1863,
+  "died": 1933,
+  "politician": false
+ },
+ "Constitution of the United States": null,
+ "Coolio": {
+  "born": 1963,
+  "died": 2022,
+  "politician": false
+ },
+ "Cormac McCarthy": {
+  "born": 1933,
+  "died": 2023,
+  "politician": false
+ },
+ "Cornel West": {
+  "born": 1953,
+  "died": null,
+  "politician": true
+ },
+ "Cornelia (mother of the Gracchi)": {
+  "born": -189,
+  "died": -109,
+  "politician": false
+ },
+ "Cory Booker": {
+  "born": 1969,
+  "died": null,
+  "politician": true
+ },
+ "Cory Doctorow": {
+  "born": 1971,
+  "died": null,
+  "politician": false
+ },
+ "Country Joe McDonald": {
+  "born": 1942,
+  "died": 2026,
+  "politician": false
+ },
+ "Czesław Miłosz": {
+  "born": 1911,
+  "died": 2004,
+  "politician": false
+ },
+ "D. H. Lawrence": {
+  "born": 1885,
+  "died": 1930,
+  "politician": false
+ },
+ "D.H. Lawrence": null,
+ "Dag Hammarskjöld": {
+  "born": 1905,
+  "died": 1961,
+  "politician": true
+ },
+ "Dana Reeve": {
+  "born": 1961,
+  "died": 2006,
+  "politician": false
+ },
+ "Daniel Barenboim": {
+  "born": 1942,
+  "died": null,
+  "politician": false
+ },
+ "Daniel Burnham‎‎": {
+  "born": 1846,
+  "died": 1912,
+  "politician": false
+ },
+ "Daniel J. Boorstin": {
+  "born": 1914,
+  "died": 2004,
+  "politician": false
+ },
+ "Daniel Morgan": {
+  "born": 1736,
+  "died": 1802,
+  "politician": true
+ },
+ "Daniel O'Connell": {
+  "born": 1775,
+  "died": 1847,
+  "politician": true
+ },
+ "Daniel Webster": {
+  "born": 1782,
+  "died": 1852,
+  "politician": true
+ },
+ "Dave Mason": {
+  "born": 1946,
+  "died": 2026,
+  "politician": false
+ },
+ "David Attenborough": {
+  "born": 1926,
+  "died": null,
+  "politician": false
+ },
+ "David Bohm": {
+  "born": 1917,
+  "died": 1992,
+  "politician": false
+ },
+ "David Brin": {
+  "born": 1950,
+  "died": null,
+  "politician": false
+ },
+ "David Clayton-Thomas": {
+  "born": 1941,
+  "died": 2026,
+  "politician": false
+ },
+ "David Crosby": {
+  "born": 1941,
+  "died": 2023,
+  "politician": false
+ },
+ "David Gilmour": {
+  "born": 1946,
+  "died": null,
+  "politician": false
+ },
+ "David Hockney": {
+  "born": 1937,
+  "died": 2026,
+  "politician": false
+ },
+ "David Hume": {
+  "born": 1711,
+  "died": 1776,
+  "politician": false
+ },
+ "David Lynch": {
+  "born": 1946,
+  "died": 2025,
+  "politician": false
+ },
+ "David McCullough": {
+  "born": 1933,
+  "died": 2022,
+  "politician": false
+ },
+ "David Souter": {
+  "born": 1939,
+  "died": 2025,
+  "politician": false
+ },
+ "Delmore Schwartz": {
+  "born": 1913,
+  "died": 1966,
+  "politician": false
+ },
+ "Denis Diderot": {
+  "born": 1713,
+  "died": 1784,
+  "politician": false
+ },
+ "Denis Florence MacCarthy": {
+  "born": 1817,
+  "died": 1882,
+  "politician": false
+ },
+ "Dennis Weaver": {
+  "born": 1924,
+  "died": 2006,
+  "politician": true
+ },
+ "Desmond Tutu": {
+  "born": 1931,
+  "died": 2021,
+  "politician": false
+ },
+ "Diane Keaton": {
+  "born": 1946,
+  "died": 2025,
+  "politician": false
+ },
+ "Dianne Feinstein": {
+  "born": 1933,
+  "died": 2023,
+  "politician": true
+ },
+ "Dick Cavett": {
+  "born": 1936,
+  "died": null,
+  "politician": false
+ },
+ "Dick Cheney": {
+  "born": 1941,
+  "died": 2025,
+  "politician": true
+ },
+ "Dinah Craik": {
+  "born": 1826,
+  "died": 1887,
+  "politician": false
+ },
+ "Dion Boucicault": {
+  "born": 1822,
+  "died": 1890,
+  "politician": false
+ },
+ "Doctor Strange in the Multiverse of Madness": null,
+ "Dolly Parton": {
+  "born": 1946,
+  "died": 2026,
+  "politician": false
+ },
+ "Dolores Huerta": {
+  "born": 1930,
+  "died": 2026,
+  "politician": false
+ },
+ "Dolores O'Riordan}}": null,
+ "Don Marquis": {
+  "born": 1878,
+  "died": 1937,
+  "politician": false
+ },
+ "Don McLean": {
+  "born": 1945,
+  "died": 2026,
+  "politician": false
+ },
+ "Donald Sutherland": {
+  "born": 1935,
+  "died": 2024,
+  "politician": false
+ },
+ "Donald Trump": {
+  "born": 1946,
+  "died": null,
+  "politician": true
+ },
+ "Doris Day": {
+  "born": 1922,
+  "died": 2019,
+  "politician": true
+ },
+ "Doris Lessing": {
+  "born": 1919,
+  "died": 2013,
+  "politician": false
+ },
+ "Dorothy Day": {
+  "born": 1897,
+  "died": 1980,
+  "politician": false
+ },
+ "Dorothy L. Sayers": {
+  "born": 1893,
+  "died": 1957,
+  "politician": false
+ },
+ "Dorothy Thompson": {
+  "born": 1893,
+  "died": 1961,
+  "politician": false
+ },
+ "Douglas Adams": {
+  "born": 1952,
+  "died": 2001,
+  "politician": false
+ },
+ "Douglas MacArthur": {
+  "born": 1880,
+  "died": 1964,
+  "politician": false
+ },
+ "Dr. Seuss": {
+  "born": 1904,
+  "died": 1991,
+  "politician": false
+ },
+ "Dua Lipa": {
+  "born": 1995,
+  "died": null,
+  "politician": false
+ },
+ "Dwight D. Eisenhower": {
+  "born": 1890,
+  "died": 1969,
+  "politician": true
+ },
+ "Dylan Thomas": {
+  "born": 1914,
+  "died": 1953,
+  "politician": false
+ },
+ "E. B. White": {
+  "born": 1899,
+  "died": 1985,
+  "politician": false
+ },
+ "E. E. Cummings": {
+  "born": 1894,
+  "died": 1962,
+  "politician": false
+ },
+ "E. M. Forster‎‎": {
+  "born": 1879,
+  "died": 1970,
+  "politician": false
+ },
+ "Eagles (band)": null,
+ "Earl Warren": {
+  "born": 1891,
+  "died": 1974,
+  "politician": true
+ },
+ "Eddie Money": {
+  "born": 1949,
+  "died": 2019,
+  "politician": false
+ },
+ "Edith Stein": {
+  "born": 1891,
+  "died": 1942,
+  "politician": false
+ },
+ "Edith Wharton": {
+  "born": 1862,
+  "died": 1937,
+  "politician": false
+ },
+ "Edmond Rostand": {
+  "born": 1868,
+  "died": 1918,
+  "politician": false
+ },
+ "Edmund Burke": {
+  "born": 1729,
+  "died": 1797,
+  "politician": true
+ },
+ "Edmund Spenser": {
+  "born": 1552,
+  "died": 1599,
+  "politician": false
+ },
+ "Edmund Wilson": {
+  "born": 1895,
+  "died": 1972,
+  "politician": false
+ },
+ "Edward Abbey": {
+  "born": 1927,
+  "died": 1989,
+  "politician": false
+ },
+ "Edward Albee": {
+  "born": 1928,
+  "died": 2016,
+  "politician": false
+ },
+ "Edward Everett": {
+  "born": 1794,
+  "died": 1865,
+  "politician": true
+ },
+ "Edward R. Murrow": {
+  "born": 1908,
+  "died": 1965,
+  "politician": false
+ },
+ "Edward W. Said": null,
+ "Edward de Bono": {
+  "born": 1933,
+  "died": 2021,
+  "politician": false
+ },
+ "Edwin Abbott Abbott": {
+  "born": 1838,
+  "died": 1926,
+  "politician": false
+ },
+ "Edwin H. Land": {
+  "born": 1909,
+  "died": 1991,
+  "politician": false
+ },
+ "Eleanor Farjeon": {
+  "born": 1881,
+  "died": 1965,
+  "politician": false
+ },
+ "Eleanor Roosevelt": {
+  "born": 1884,
+  "died": 1962,
+  "politician": true
+ },
+ "Elie Wiesel": {
+  "born": 1928,
+  "died": 2016,
+  "politician": false
+ },
+ "Elijah Cummings": {
+  "born": 1951,
+  "died": 2019,
+  "politician": true
+ },
+ "Elinor Wylie": {
+  "born": 1885,
+  "died": 1928,
+  "politician": false
+ },
+ "Elizabeth Barrett Browning": {
+  "born": 1806,
+  "died": 1861,
+  "politician": false
+ },
+ "Elizabeth Bowen": {
+  "born": 1899,
+  "died": 1973,
+  "politician": false
+ },
+ "Elizabeth II": {
+  "born": 1926,
+  "died": 2022,
+  "politician": false
+ },
+ "Ella Wheeler Wilcox": {
+  "born": 1850,
+  "died": 1919,
+  "politician": false
+ },
+ "Ellen G. White": {
+  "born": 1827,
+  "died": 1915,
+  "politician": false
+ },
+ "Emanuel Swedenborg": {
+  "born": 1688,
+  "died": 1772,
+  "politician": false
+ },
+ "Emil Cioran": {
+  "born": 1911,
+  "died": 1995,
+  "politician": false
+ },
+ "Emily Dickinson": {
+  "born": 1830,
+  "died": 1886,
+  "politician": false
+ },
+ "Emma Goldman": {
+  "born": 1869,
+  "died": 1940,
+  "politician": true
+ },
+ "Emma González": null,
+ "Emma Lazarus": {
+  "born": 1849,
+  "died": 1887,
+  "politician": false
+ },
+ "Emmanuel Macron": {
+  "born": 1977,
+  "died": null,
+  "politician": true
+ },
+ "Epistle of Jude": null,
+ "Eric Carmen": {
+  "born": 1949,
+  "died": 2024,
+  "politician": false
+ },
+ "Eric Clapton": {
+  "born": 1945,
+  "died": null,
+  "politician": false
+ },
+ "Eric Hoffer": {
+  "born": 1902,
+  "died": 1983,
+  "politician": false
+ },
+ "Eric Shinseki": {
+  "born": 1942,
+  "died": null,
+  "politician": true
+ },
+ "Erich Fromm": {
+  "born": 1900,
+  "died": 1980,
+  "politician": false
+ },
+ "Erma Bombeck": {
+  "born": 1927,
+  "died": 1996,
+  "politician": false
+ },
+ "Ernest Dowson": {
+  "born": 1867,
+  "died": 1900,
+  "politician": false
+ },
+ "Ernest Gellner": {
+  "born": 1925,
+  "died": 1995,
+  "politician": false
+ },
+ "Ernest Gellner‎‎": null,
+ "Erwin Schrödinger": {
+  "born": 1887,
+  "died": 1961,
+  "politician": false
+ },
+ "Ethan Allen": {
+  "born": 1738,
+  "died": 1789,
+  "politician": true
+ },
+ "Eugene McCarthy": {
+  "born": 1916,
+  "died": 2005,
+  "politician": true
+ },
+ "Eugene O'Neill": {
+  "born": 1888,
+  "died": 1953,
+  "politician": false
+ },
+ "Eugène Ionesco": {
+  "born": 1909,
+  "died": 1994,
+  "politician": false
+ },
+ "Euripides": {
+  "born": -480,
+  "died": -406,
+  "politician": false
+ },
+ "European Union": null,
+ "Evelyn Beatrice Hall": {
+  "born": 1868,
+  "died": 1956,
+  "politician": false
+ },
+ "Everything Everywhere All at Once": null,
+ "F. Scott Fitzgerald": {
+  "born": 1896,
+  "died": 1940,
+  "politician": false
+ },
+ "Fakhruddin 'Iraqi": {
+  "born": 1213,
+  "died": 1289,
+  "politician": false
+ },
+ "Fang Lizhi": {
+  "born": 1936,
+  "died": 2012,
+  "politician": false
+ },
+ "Felix Adler": {
+  "born": 1851,
+  "died": 1933,
+  "politician": false
+ },
+ "Felix Frankfurter": {
+  "born": 1882,
+  "died": 1965,
+  "politician": true
+ },
+ "Fernando Pessoa": {
+  "born": 1888,
+  "died": 1935,
+  "politician": false
+ },
+ "Fiona Apple": {
+  "born": 1977,
+  "died": null,
+  "politician": false
+ },
+ "Fiona Hill (presidential advisor)": {
+  "born": 1965,
+  "died": null,
+  "politician": false
+ },
+ "Florence Nightingale": {
+  "born": 1820,
+  "died": 1910,
+  "politician": true
+ },
+ "Florence and the Machine": null,
+ "Frances McDormand": {
+  "born": 1957,
+  "died": null,
+  "politician": false
+ },
+ "Frances Wright": {
+  "born": 1795,
+  "died": 1852,
+  "politician": false
+ },
+ "Francis Bacon": {
+  "born": 1561,
+  "died": 1626,
+  "politician": true
+ },
+ "Francis Bacon (artist)": {
+  "born": 1909,
+  "died": 1992,
+  "politician": false
+ },
+ "Francis Hutcheson": null,
+ "Francis Hutcheson (philosopher)": {
+  "born": 1694,
+  "died": 1746,
+  "politician": false
+ },
+ "Francis Scott Key": {
+  "born": 1779,
+  "died": 1843,
+  "politician": false
+ },
+ "Francis Turner Palgrave": {
+  "born": 1824,
+  "died": 1897,
+  "politician": false
+ },
+ "Frank Borman": {
+  "born": 1928,
+  "died": 2023,
+  "politician": false
+ },
+ "Frank Gehry": {
+  "born": 1929,
+  "died": 2025,
+  "politician": false
+ },
+ "Frank Herbert": {
+  "born": 1920,
+  "died": 1986,
+  "politician": false
+ },
+ "Franklin D. Roosevelt": {
+  "born": 1882,
+  "died": 1945,
+  "politician": false
+ },
+ "Franklin Pierce": {
+  "born": 1804,
+  "died": 1869,
+  "politician": true
+ },
+ "Frans de Waal": {
+  "born": 1948,
+  "died": 2024,
+  "politician": false
+ },
+ "Franz Kafka": {
+  "born": 1883,
+  "died": 1924,
+  "politician": false
+ },
+ "Franz Werfel": {
+  "born": 1890,
+  "died": 1945,
+  "politician": false
+ },
+ "François Rabelais": {
+  "born": 1500,
+  "died": 1553,
+  "politician": false
+ },
+ "François de La Rochefoucauld": {
+  "born": 1613,
+  "died": 1680,
+  "politician": false
+ },
+ "François-René de Chateaubriand": {
+  "born": 1768,
+  "died": 1848,
+  "politician": true
+ },
+ "Frederick Douglass": {
+  "born": 1818,
+  "died": 1895,
+  "politician": true
+ },
+ "Frederick Soddy": {
+  "born": 1877,
+  "died": 1956,
+  "politician": false
+ },
+ "Freeman Dyson": {
+  "born": 1923,
+  "died": 2020,
+  "politician": false
+ },
+ "Friedrich Dürrenmatt": {
+  "born": 1921,
+  "died": 1990,
+  "politician": false
+ },
+ "Friedrich Hayek": {
+  "born": 1899,
+  "died": 1992,
+  "politician": false
+ },
+ "Friedrich Schlegel": {
+  "born": 1772,
+  "died": 1829,
+  "politician": false
+ },
+ "Fritz Leiber": {
+  "born": 1910,
+  "died": 1992,
+  "politician": false
+ },
+ "Fulke Greville, 1st Baron Brooke": {
+  "born": 1554,
+  "died": 1628,
+  "politician": true
+ },
+ "Fyodor Dostoevsky": {
+  "born": 1821,
+  "died": 1881,
+  "politician": false
+ },
+ "Fyodor Dostoyevsky": null,
+ "G. I. Gurdjieff": {
+  "born": 1866,
+  "died": 1949,
+  "politician": false
+ },
+ "Galileo Galilei": {
+  "born": 1564,
+  "died": 1642,
+  "politician": true
+ },
+ "Garrison Keillor": {
+  "born": 1942,
+  "died": null,
+  "politician": false
+ },
+ "Garry Kasparov": {
+  "born": 1963,
+  "died": null,
+  "politician": true
+ },
+ "Gary Gygax": {
+  "born": 1938,
+  "died": 2008,
+  "politician": false
+ },
+ "Gary Osborne": {
+  "born": 1949,
+  "died": null,
+  "politician": false
+ },
+ "Gary Wright": {
+  "born": 1943,
+  "died": 2023,
+  "politician": false
+ },
+ "Gary Zukav": {
+  "born": 1942,
+  "died": null,
+  "politician": false
+ },
+ "Gautama Buddha": {
+  "born": -500,
+  "died": -500,
+  "politician": false
+ },
+ "Georg Christoph Lichtenberg": {
+  "born": 1742,
+  "died": 1799,
+  "politician": false
+ },
+ "Georg Wilhelm Friedrich Hegel": {
+  "born": 1770,
+  "died": 1831,
+  "politician": false
+ },
+ "George Berkeley": {
+  "born": 1685,
+  "died": 1753,
+  "politician": false
+ },
+ "George C. Marshall": {
+  "born": 1880,
+  "died": 1959,
+  "politician": true
+ },
+ "George Carlin": {
+  "born": 1937,
+  "died": 2008,
+  "politician": false
+ },
+ "George Eliot": {
+  "born": 1819,
+  "died": 1880,
+  "politician": false
+ },
+ "George Foreman": {
+  "born": 1949,
+  "died": 2025,
+  "politician": false
+ },
+ "George H. W. Bush": {
+  "born": 1924,
+  "died": 2018,
+  "politician": true
+ },
+ "George Harrison": {
+  "born": 1943,
+  "died": 2001,
+  "politician": false
+ },
+ "George Henry Lewes": {
+  "born": 1817,
+  "died": 1878,
+  "politician": false
+ },
+ "George Herbert": {
+  "born": 1593,
+  "died": 1633,
+  "politician": true
+ },
+ "George Lucas": {
+  "born": 1944,
+  "died": null,
+  "politician": false
+ },
+ "George Marshall": null,
+ "George Mason": {
+  "born": 1725,
+  "died": 1792,
+  "politician": true
+ },
+ "George Meredith": {
+  "born": 1828,
+  "died": 1909,
+  "politician": false
+ },
+ "George Orwell": {
+  "born": 1903,
+  "died": 1950,
+  "politician": false
+ },
+ "George Peele": {
+  "born": 1556,
+  "died": 1596,
+  "politician": false
+ },
+ "George Pólya": {
+  "born": 1887,
+  "died": 1985,
+  "politician": false
+ },
+ "George R. R. Martin": {
+  "born": 1948,
+  "died": null,
+  "politician": false
+ },
+ "George Saintsbury": {
+  "born": 1845,
+  "died": 1933,
+  "politician": false
+ },
+ "George Santayana": {
+  "born": 1863,
+  "died": 1952,
+  "politician": false
+ },
+ "George Soros": {
+  "born": 1930,
+  "died": null,
+  "politician": false
+ },
+ "George Steiner": {
+  "born": 1929,
+  "died": 2020,
+  "politician": false
+ },
+ "George W. Bush": {
+  "born": 1946,
+  "died": null,
+  "politician": true
+ },
+ "George Washington": {
+  "born": 1732,
+  "died": 1799,
+  "politician": true
+ },
+ "George William Curtis": {
+  "born": 1824,
+  "died": 1892,
+  "politician": false
+ },
+ "Georges Braque": {
+  "born": 1882,
+  "died": 1963,
+  "politician": false
+ },
+ "Georges Clemenceau": {
+  "born": 1841,
+  "died": 1929,
+  "politician": true
+ },
+ "Georges Rouault": {
+  "born": 1871,
+  "died": 1958,
+  "politician": false
+ },
+ "Georges Seurat": {
+  "born": 1859,
+  "died": 1891,
+  "politician": false
+ },
+ "Georgia (U.S. state)": null,
+ "Georgy Zhukov": {
+  "born": 1896,
+  "died": 1974,
+  "politician": true
+ },
+ "Gerald Durrell": {
+  "born": 1925,
+  "died": 1995,
+  "politician": false
+ },
+ "Gerald Ford": {
+  "born": 1913,
+  "died": 2006,
+  "politician": true
+ },
+ "Gerd von Rundstedt": {
+  "born": 1875,
+  "died": 1953,
+  "politician": false
+ },
+ "Germaine Greer": {
+  "born": 1939,
+  "died": null,
+  "politician": false
+ },
+ "Gerry Spence": {
+  "born": 1929,
+  "died": 2025,
+  "politician": false
+ },
+ "Giacomo Casanova": {
+  "born": 1725,
+  "died": 1798,
+  "politician": false
+ },
+ "Gilbert Highet": {
+  "born": 1906,
+  "died": 1978,
+  "politician": false
+ },
+ "Gilbert du Motier, Marquis de Lafayette": {
+  "born": 1757,
+  "died": 1834,
+  "politician": true
+ },
+ "Giordano Bruno": {
+  "born": 1548,
+  "died": 1600,
+  "politician": false
+ },
+ "Giorgio Armani": {
+  "born": 1934,
+  "died": 2025,
+  "politician": false
+ },
+ "Giuseppe Mazzini": {
+  "born": 1805,
+  "died": 1872,
+  "politician": true
+ },
+ "Giuseppe Tomasi di Lampedusa": {
+  "born": 1896,
+  "died": 1957,
+  "politician": false
+ },
+ "Glenn Gould": {
+  "born": 1932,
+  "died": 1982,
+  "politician": false
+ },
+ "Gloria Steinem": {
+  "born": 1934,
+  "died": 2026,
+  "politician": false
+ },
+ "Glory Road": null,
+ "Gnaeus Naevius": {
+  "born": -274,
+  "died": -200,
+  "politician": false
+ },
+ "Gordon Granger": {
+  "born": 1821,
+  "died": 1876,
+  "politician": false
+ },
+ "Gordon Lightfoot": {
+  "born": 1938,
+  "died": 2023,
+  "politician": false
+ },
+ "Gore Vidal": {
+  "born": 1925,
+  "died": 2012,
+  "politician": true
+ },
+ "Gospel of Luke": null,
+ "Gracie Allen": {
+  "born": 1895,
+  "died": 1964,
+  "politician": false
+ },
+ "Graham Greene": {
+  "born": 1904,
+  "died": 1991,
+  "politician": false
+ },
+ "Grandma Moses": {
+  "born": 1860,
+  "died": 1961,
+  "politician": false
+ },
+ "Gregory Benford": {
+  "born": 1941,
+  "died": null,
+  "politician": false
+ },
+ "Groundhog Day (film)": null,
+ "Guru Granth Sahib": null,
+ "Gustav Mahler": {
+  "born": 1860,
+  "died": 1911,
+  "politician": false
+ },
+ "Gustave Flaubert": {
+  "born": 1821,
+  "died": 1880,
+  "politician": false
+ },
+ "Gwendolyn Brooks": {
+  "born": 1917,
+  "died": 2000,
+  "politician": false
+ },
+ "H. G. Wells": {
+  "born": 1866,
+  "died": 1946,
+  "politician": false
+ },
+ "H. L. Mencken": {
+  "born": 1880,
+  "died": 1956,
+  "politician": false
+ },
+ "H. P. Lovecraft": {
+  "born": 1890,
+  "died": 1937,
+  "politician": false
+ },
+ "H. Rider Haggard": {
+  "born": 1856,
+  "died": 1925,
+  "politician": false
+ },
+ "Haile Selassie": {
+  "born": 1892,
+  "died": 1975,
+  "politician": true
+ },
+ "Halford E. Luccock": {
+  "born": 1885,
+  "died": 1960,
+  "politician": false
+ },
+ "Hank Aaron": {
+  "born": 1934,
+  "died": 2021,
+  "politician": false
+ },
+ "Hannah Arendt": {
+  "born": 1906,
+  "died": 1975,
+  "politician": false
+ },
+ "Hans Hofmann": {
+  "born": 1880,
+  "died": 1966,
+  "politician": false
+ },
+ "Hans Küng": {
+  "born": 1928,
+  "died": 2021,
+  "politician": false
+ },
+ "Hans Morgenthau": {
+  "born": 1904,
+  "died": 1980,
+  "politician": false
+ },
+ "Happy Rhodes": {
+  "born": 1965,
+  "died": null,
+  "politician": false
+ },
+ "Harlan Ellison": {
+  "born": 1934,
+  "died": 2018,
+  "politician": false
+ },
+ "Harper Lee": {
+  "born": 1926,
+  "died": 2016,
+  "politician": false
+ },
+ "Harry Belafonte": {
+  "born": 1927,
+  "died": 2023,
+  "politician": false
+ },
+ "Harry Browne": {
+  "born": 1933,
+  "died": 2006,
+  "politician": true
+ },
+ "Harry Emerson Fosdick": {
+  "born": 1878,
+  "died": 1969,
+  "politician": false
+ },
+ "Harry Frankfurt": {
+  "born": 1929,
+  "died": 2023,
+  "politician": false
+ },
+ "Harry Reid": {
+  "born": 1939,
+  "died": 2021,
+  "politician": true
+ },
+ "Harry V. Jaffa": {
+  "born": 1918,
+  "died": 2015,
+  "politician": false
+ },
+ "Hartley Coleridge": {
+  "born": 1796,
+  "died": 1849,
+  "politician": false
+ },
+ "Hayao Miyazaki": {
+  "born": 1941,
+  "died": null,
+  "politician": false
+ },
+ "Heinz Guderian": {
+  "born": 1888,
+  "died": 1954,
+  "politician": false
+ },
+ "Helen Hayes": {
+  "born": 1900,
+  "died": 1993,
+  "politician": false
+ },
+ "Helen Keller": {
+  "born": 1880,
+  "died": 1968,
+  "politician": false
+ },
+ "Henri Barbusse": {
+  "born": 1873,
+  "died": 1935,
+  "politician": true
+ },
+ "Henri Grégoire": {
+  "born": 1750,
+  "died": 1831,
+  "politician": true
+ },
+ "Henri Poincaré": {
+  "born": 1854,
+  "died": 1912,
+  "politician": false
+ },
+ "Henry Adams": {
+  "born": 1838,
+  "died": 1918,
+  "politician": false
+ },
+ "Henry Clay": {
+  "born": 1777,
+  "died": 1852,
+  "politician": true
+ },
+ "Henry David Thoreau": {
+  "born": 1817,
+  "died": 1862,
+  "politician": false
+ },
+ "Henry Fairfield Osborn": {
+  "born": 1857,
+  "died": 1935,
+  "politician": false
+ },
+ "Henry George": {
+  "born": 1839,
+  "died": 1897,
+  "politician": true
+ },
+ "Henry James": {
+  "born": 1843,
+  "died": 1916,
+  "politician": false
+ },
+ "Henry Kissinger": {
+  "born": 1923,
+  "died": 2023,
+  "politician": true
+ },
+ "Henry Kuttner": {
+  "born": 1915,
+  "died": 1958,
+  "politician": false
+ },
+ "Henry Melvill": {
+  "born": 1798,
+  "died": 1871,
+  "politician": false
+ },
+ "Henry Miller": {
+  "born": 1891,
+  "died": 1980,
+  "politician": false
+ },
+ "Henry St John, 1st Viscount Bolingbroke": {
+  "born": 1678,
+  "died": 1751,
+  "politician": true
+ },
+ "Henry Steele Commager": {
+  "born": 1902,
+  "died": 1998,
+  "politician": false
+ },
+ "Henry Vaughan": {
+  "born": 1621,
+  "died": 1695,
+  "politician": false
+ },
+ "Henry Wadsworth Longfellow": {
+  "born": 1807,
+  "died": 1882,
+  "politician": false
+ },
+ "Henry Ward Beecher": {
+  "born": 1813,
+  "died": 1887,
+  "politician": true
+ },
+ "Henry Way Kendall": {
+  "born": 1926,
+  "died": 1999,
+  "politician": false
+ },
+ "Henryk Sienkiewicz": {
+  "born": 1846,
+  "died": 1916,
+  "politician": false
+ },
+ "Herbert Hoover": {
+  "born": 1874,
+  "died": 1964,
+  "politician": true
+ },
+ "Herbert Spencer": {
+  "born": 1820,
+  "died": 1903,
+  "politician": false
+ },
+ "Herman Melville": {
+  "born": 1819,
+  "died": 1891,
+  "politician": false
+ },
+ "Hermann Hesse": {
+  "born": 1877,
+  "died": 1962,
+  "politician": false
+ },
+ "Hermann von Helmholtz": {
+  "born": 1821,
+  "died": 1894,
+  "politician": false
+ },
+ "Hilaire Belloc": {
+  "born": 1870,
+  "died": 1953,
+  "politician": true
+ },
+ "Hillary Clinton": {
+  "born": 1947,
+  "died": null,
+  "politician": true
+ },
+ "Honoré de Balzac": {
+  "born": 1799,
+  "died": 1850,
+  "politician": false
+ },
+ "Horace": {
+  "born": -64,
+  "died": -7,
+  "politician": false
+ },
+ "Horace Mann": {
+  "born": 1796,
+  "died": 1859,
+  "politician": true
+ },
+ "Horace Walpole": {
+  "born": 1717,
+  "died": 1797,
+  "politician": true
+ },
+ "Horatio Nelson": {
+  "born": 1758,
+  "died": 1805,
+  "politician": true
+ },
+ "Howard Zinn": {
+  "born": 1922,
+  "died": 2010,
+  "politician": false
+ },
+ "Hugh Walpole": {
+  "born": 1884,
+  "died": 1941,
+  "politician": false
+ },
+ "Humphry Davy": {
+  "born": 1778,
+  "died": 1829,
+  "politician": false
+ },
+ "Hunter S. Thompson": {
+  "born": 1937,
+  "died": 2005,
+  "politician": true
+ },
+ "Hyman G. Rickover": {
+  "born": 1900,
+  "died": 1986,
+  "politician": false
+ },
+ "I Ching": null,
+ "I. M. Pei": {
+  "born": 1917,
+  "died": 2019,
+  "politician": false
+ },
+ "Ian Fleming": {
+  "born": 1908,
+  "died": 1964,
+  "politician": false
+ },
+ "International Court of Justice": null,
+ "International Criminal Court": null,
+ "International Red Cross and Red Crescent Movement": null,
+ "Ira Gershwin": {
+  "born": 1896,
+  "died": 1983,
+  "politician": false
+ },
+ "Irene Cara": {
+  "born": 1959,
+  "died": 2022,
+  "politician": false
+ },
+ "Irving Stone": {
+  "born": 1903,
+  "died": 1989,
+  "politician": false
+ },
+ "Isaac Asimov": {
+  "born": 1920,
+  "died": 1992,
+  "politician": false
+ },
+ "Isaac Newton": {
+  "born": 1643,
+  "died": 1727,
+  "politician": false
+ },
+ "Isaac Watts": {
+  "born": 1674,
+  "died": 1748,
+  "politician": false
+ },
+ "Isidor Isaac Rabi": {
+  "born": 1898,
+  "died": 1988,
+  "politician": false
+ },
+ "Ivan Illich": {
+  "born": 1926,
+  "died": 2002,
+  "politician": false
+ },
+ "Ivan Pavlov": {
+  "born": 1849,
+  "died": 1936,
+  "politician": false
+ },
+ "Ivo Andrić": {
+  "born": 1892,
+  "died": 1975,
+  "politician": true
+ },
+ "Izaak Walton": {
+  "born": 1593,
+  "died": 1683,
+  "politician": false
+ },
+ "J. D. Salinger": {
+  "born": 1919,
+  "died": 2010,
+  "politician": false
+ },
+ "J. K. Rowling": {
+  "born": 1965,
+  "died": null,
+  "politician": false
+ },
+ "J. L. Austin": {
+  "born": 1911,
+  "died": 1960,
+  "politician": false
+ },
+ "J. M. Barrie": {
+  "born": 1860,
+  "died": 1937,
+  "politician": false
+ },
+ "J. M. Coetzee": {
+  "born": 1940,
+  "died": null,
+  "politician": false
+ },
+ "J. Michael Luttig": {
+  "born": 1954,
+  "died": null,
+  "politician": false
+ },
+ "J. Michael Straczynski": {
+  "born": 1954,
+  "died": null,
+  "politician": false
+ },
+ "J. R. R. Tolkien": {
+  "born": 1892,
+  "died": 1973,
+  "politician": false
+ },
+ "J. William Fulbright": {
+  "born": 1905,
+  "died": 1995,
+  "politician": true
+ },
+ "Jack Kerouac": {
+  "born": 1922,
+  "died": 1969,
+  "politician": false
+ },
+ "Jack King (NASA)": {
+  "born": 1931,
+  "died": 2015,
+  "politician": false
+ },
+ "Jack Smith": null,
+ "Jack Smith (lawyer)": {
+  "born": 1969,
+  "died": null,
+  "politician": false
+ },
+ "Jackie DeShannon": {
+  "born": 1941,
+  "died": null,
+  "politician": false
+ },
+ "Jacqueline Kennedy Onassis": {
+  "born": 1929,
+  "died": 1994,
+  "politician": false
+ },
+ "Jacques Brel": {
+  "born": 1929,
+  "died": 1978,
+  "politician": false
+ },
+ "Jacques Ellul": {
+  "born": 1912,
+  "died": 1994,
+  "politician": false
+ },
+ "Jacques-Bénigne Bossuet": {
+  "born": 1627,
+  "died": 1704,
+  "politician": true
+ },
+ "Jadunath Sarkar": {
+  "born": 1870,
+  "died": 1958,
+  "politician": false
+ },
+ "Jamal Khashoggi": {
+  "born": 1958,
+  "died": 2018,
+  "politician": false
+ },
+ "James A. Garfield": {
+  "born": 1831,
+  "died": 1881,
+  "politician": true
+ },
+ "James Allen": {
+  "born": 1864,
+  "died": 1912,
+  "politician": false
+ },
+ "James Anthony Froude": {
+  "born": 1818,
+  "died": 1894,
+  "politician": false
+ },
+ "James Baldwin": {
+  "born": 1924,
+  "died": 1987,
+  "politician": false
+ },
+ "James Branch Cabell": {
+  "born": 1879,
+  "died": 1958,
+  "politician": false
+ },
+ "James Clavell": {
+  "born": 1921,
+  "died": 1994,
+  "politician": false
+ },
+ "James Clerk Maxwell": {
+  "born": 1831,
+  "died": 1879,
+  "politician": false
+ },
+ "James Earl Jones": {
+  "born": 1931,
+  "died": 2024,
+  "politician": false
+ },
+ "James Fallows": {
+  "born": 1949,
+  "died": null,
+  "politician": false
+ },
+ "James Fenimore Cooper": {
+  "born": 1789,
+  "died": 1851,
+  "politician": false
+ },
+ "James Fitzjames Stephen": {
+  "born": 1829,
+  "died": 1894,
+  "politician": false
+ },
+ "James Freeman Clarke": {
+  "born": 1810,
+  "died": 1888,
+  "politician": false
+ },
+ "James Garfield": null,
+ "James Jones": {
+  "born": 1921,
+  "died": 1977,
+  "politician": false
+ },
+ "James Joyce": {
+  "born": 1882,
+  "died": 1941,
+  "politician": false
+ },
+ "James Madison": {
+  "born": 1751,
+  "died": 1836,
+  "politician": true
+ },
+ "James Mattis": null,
+ "James Mill": {
+  "born": 1773,
+  "died": 1836,
+  "politician": true
+ },
+ "James Randi": {
+  "born": 1928,
+  "died": 2020,
+  "politician": false
+ },
+ "James Thurber": {
+  "born": 1894,
+  "died": 1961,
+  "politician": false
+ },
+ "Jane Addams": {
+  "born": 1860,
+  "died": 1935,
+  "politician": false
+ },
+ "Jane Austen": {
+  "born": 1775,
+  "died": 1817,
+  "politician": false
+ },
+ "Jane Goodall": {
+  "born": 1934,
+  "died": 2025,
+  "politician": false
+ },
+ "Jane Jacobs": {
+  "born": 1916,
+  "died": 2006,
+  "politician": false
+ },
+ "Jane Wagner": {
+  "born": 1935,
+  "died": null,
+  "politician": false
+ },
+ "Janis Joplin": {
+  "born": 1943,
+  "died": 1970,
+  "politician": false
+ },
+ "Jared Diamond": {
+  "born": 1937,
+  "died": null,
+  "politician": false
+ },
+ "Jared Isaacman": {
+  "born": 1983,
+  "died": null,
+  "politician": false
+ },
+ "Jawaharlal Nehru": {
+  "born": 1889,
+  "died": 1964,
+  "politician": true
+ },
+ "Jean Cocteau": {
+  "born": 1889,
+  "died": 1963,
+  "politician": false
+ },
+ "Jean Giraudoux": {
+  "born": 1882,
+  "died": 1944,
+  "politician": false
+ },
+ "Jean Ingelow": {
+  "born": 1820,
+  "died": 1897,
+  "politician": false
+ },
+ "Jean Paul": {
+  "born": 1763,
+  "died": 1825,
+  "politician": false
+ },
+ "Jean Piaget": {
+  "born": 1896,
+  "died": 1980,
+  "politician": false
+ },
+ "Jean de La Bruyère": {
+  "born": 1645,
+  "died": 1696,
+  "politician": false
+ },
+ "Jean de La Fontaine": {
+  "born": 1621,
+  "died": 1695,
+  "politician": false
+ },
+ "Jean-Jacques Rousseau": {
+  "born": 1712,
+  "died": 1778,
+  "politician": false
+ },
+ "Jean-Luc Godard": {
+  "born": 1930,
+  "died": 2022,
+  "politician": false
+ },
+ "Jean-Paul Sartre": {
+  "born": 1905,
+  "died": 1980,
+  "politician": false
+ },
+ "Jeff Beck": {
+  "born": 1944,
+  "died": 2023,
+  "politician": false
+ },
+ "Jeff Bezos": {
+  "born": 1964,
+  "died": null,
+  "politician": false
+ },
+ "Jeff Flake": {
+  "born": 1962,
+  "died": null,
+  "politician": true
+ },
+ "Jens Stoltenberg": {
+  "born": 1959,
+  "died": null,
+  "politician": true
+ },
+ "Jerome K. Jerome": {
+  "born": 1859,
+  "died": 1927,
+  "politician": false
+ },
+ "Jerry Lee Lewis": {
+  "born": 1935,
+  "died": 2022,
+  "politician": false
+ },
+ "Jerry Seinfeld": {
+  "born": 1954,
+  "died": null,
+  "politician": false
+ },
+ "Jerry Stiller": {
+  "born": 1927,
+  "died": 2020,
+  "politician": false
+ },
+ "Jesse Jackson": {
+  "born": 1941,
+  "died": 2026,
+  "politician": true
+ },
+ "Jesus": {
+  "born": -5,
+  "died": 33,
+  "politician": false
+ },
+ "Jewel (singer)": {
+  "born": 1974,
+  "died": null,
+  "politician": false
+ },
+ "Jiddu Krishnamurti": {
+  "born": 1895,
+  "died": 1986,
+  "politician": false
+ },
+ "Jim Lehrer": {
+  "born": 1934,
+  "died": 2020,
+  "politician": false
+ },
+ "Jim Lovell": {
+  "born": 1928,
+  "died": 2025,
+  "politician": false
+ },
+ "Jim Mattis": {
+  "born": 1950,
+  "died": null,
+  "politician": true
+ },
+ "Jim Starlin": {
+  "born": 1949,
+  "died": null,
+  "politician": false
+ },
+ "Jim Steinman": {
+  "born": 1947,
+  "died": 2021,
+  "politician": false
+ },
+ "Jimi Hendrix": {
+  "born": 1942,
+  "died": 1970,
+  "politician": false
+ },
+ "Jimmy Buffett": {
+  "born": 1946,
+  "died": 2023,
+  "politician": false
+ },
+ "Jimmy Carter": {
+  "born": 1924,
+  "died": 2024,
+  "politician": true
+ },
+ "Jimmy Cliff": {
+  "born": 1944,
+  "died": 2025,
+  "politician": false
+ },
+ "Jimmy Durante": {
+  "born": 1893,
+  "died": 1980,
+  "politician": false
+ },
+ "Jimmy Kimmel": {
+  "born": 1967,
+  "died": null,
+  "politician": false
+ },
+ "Jimmy Wales": {
+  "born": 1966,
+  "died": null,
+  "politician": false
+ },
+ "Joan of Arc": {
+  "born": 1412,
+  "died": 1431,
+  "politician": false
+ },
+ "Joe Biden": {
+  "born": 1942,
+  "died": null,
+  "politician": true
+ },
+ "Joe Lieberman": {
+  "born": 1942,
+  "died": 2024,
+  "politician": true
+ },
+ "Johann Gottfried Herder": {
+  "born": 1744,
+  "died": 1803,
+  "politician": false
+ },
+ "Johann Gottlieb Fichte": {
+  "born": 1762,
+  "died": 1814,
+  "politician": false
+ },
+ "Johann Kaspar Lavater": {
+  "born": 1741,
+  "died": 1801,
+  "politician": false
+ },
+ "Johann Wolfgang von Goethe": {
+  "born": 1749,
+  "died": 1832,
+  "politician": true
+ },
+ "John Adams": {
+  "born": 1735,
+  "died": 1826,
+  "politician": true
+ },
+ "John Anderson (singer)": {
+  "born": 1954,
+  "died": 2026,
+  "politician": false
+ },
+ "John Boyle O'Reilly": {
+  "born": 1844,
+  "died": 1890,
+  "politician": false
+ },
+ "John Brown (essayist)": {
+  "born": 1715,
+  "died": 1766,
+  "politician": false
+ },
+ "John Brunner": {
+  "born": 1934,
+  "died": 1995,
+  "politician": false
+ },
+ "John Buchan": {
+  "born": 1875,
+  "died": 1940,
+  "politician": true
+ },
+ "John Buchan, 1st Baron Tweedsmuir": null,
+ "John Byrom": {
+  "born": 1692,
+  "died": 1763,
+  "politician": false
+ },
+ "John Clare": {
+  "born": 1793,
+  "died": 1864,
+  "politician": false
+ },
+ "John Cowper Powys": {
+  "born": 1872,
+  "died": 1963,
+  "politician": false
+ },
+ "John Crowley": {
+  "born": 1942,
+  "died": 2026,
+  "politician": false
+ },
+ "John D. MacDonald": {
+  "born": 1916,
+  "died": 1986,
+  "politician": false
+ },
+ "John Dalberg-Acton, 1st Baron Acton": {
+  "born": 1834,
+  "died": 1902,
+  "politician": true
+ },
+ "John Danforth": {
+  "born": 1936,
+  "died": null,
+  "politician": true
+ },
+ "John Davidson": null,
+ "John Davies (poet)": {
+  "born": 1569,
+  "died": 1626,
+  "politician": true
+ },
+ "John Denham": {
+  "born": 1615,
+  "died": 1669,
+  "politician": true
+ },
+ "John Dryden": {
+  "born": 1631,
+  "died": 1700,
+  "politician": false
+ },
+ "John F. Kelly": {
+  "born": 1950,
+  "died": null,
+  "politician": true
+ },
+ "John F. Kennedy": {
+  "born": 1917,
+  "died": 1963,
+  "politician": true
+ },
+ "John Fletcher": {
+  "born": 1579,
+  "died": 1625,
+  "politician": false
+ },
+ "John Florio": {
+  "born": 1553,
+  "died": 1625,
+  "politician": false
+ },
+ "John Fogerty": {
+  "born": 1945,
+  "died": null,
+  "politician": false
+ },
+ "John Fowles": {
+  "born": 1926,
+  "died": 2005,
+  "politician": false
+ },
+ "John Galsworthy": {
+  "born": 1867,
+  "died": 1933,
+  "politician": false
+ },
+ "John Gay": {
+  "born": 1685,
+  "died": 1732,
+  "politician": false
+ },
+ "John Gillespie Magee Jr.": {
+  "born": 1922,
+  "died": 1941,
+  "politician": false
+ },
+ "John Gray (philosopher)": {
+  "born": 1948,
+  "died": null,
+  "politician": false
+ },
+ "John Hancock": {
+  "born": 1737,
+  "died": 1793,
+  "politician": true
+ },
+ "John Herschel": {
+  "born": 1792,
+  "died": 1871,
+  "politician": false
+ },
+ "John Irving": {
+  "born": 1942,
+  "died": null,
+  "politician": false
+ },
+ "John Keats": {
+  "born": 1795,
+  "died": 1821,
+  "politician": false
+ },
+ "John Kenneth Galbraith": {
+  "born": 1908,
+  "died": 2006,
+  "politician": true
+ },
+ "John Lennon": {
+  "born": 1940,
+  "died": 1980,
+  "politician": false
+ },
+ "John Leonard": null,
+ "John Lewis (civil rights leader)": null,
+ "John Locke": {
+  "born": 1632,
+  "died": 1704,
+  "politician": true
+ },
+ "John Marshall": {
+  "born": 1755,
+  "died": 1835,
+  "politician": true
+ },
+ "John Masefield": {
+  "born": 1878,
+  "died": 1967,
+  "politician": false
+ },
+ "John Maynard Keynes": {
+  "born": 1883,
+  "died": 1946,
+  "politician": true
+ },
+ "John McCain": {
+  "born": 1936,
+  "died": 2018,
+  "politician": true
+ },
+ "John McCrae": {
+  "born": 1872,
+  "died": 1918,
+  "politician": false
+ },
+ "John Milton": {
+  "born": 1608,
+  "died": 1674,
+  "politician": false
+ },
+ "John Mortimer": {
+  "born": 1923,
+  "died": 2009,
+  "politician": false
+ },
+ "John Nichol (biographer)": {
+  "born": 1833,
+  "died": 1894,
+  "politician": false
+ },
+ "John Perry Barlow": {
+  "born": 1947,
+  "died": 2018,
+  "politician": false
+ },
+ "John Prine": {
+  "born": 1946,
+  "died": 2020,
+  "politician": false
+ },
+ "John Rawls": {
+  "born": 1921,
+  "died": 2002,
+  "politician": true
+ },
+ "John Ruskin": {
+  "born": 1819,
+  "died": 1900,
+  "politician": false
+ },
+ "John Steinbeck": {
+  "born": 1902,
+  "died": 1968,
+  "politician": false
+ },
+ "John Stuart Blackie": {
+  "born": 1809,
+  "died": 1895,
+  "politician": true
+ },
+ "John Stuart Mill": {
+  "born": 1806,
+  "died": 1873,
+  "politician": true
+ },
+ "John Tyler": {
+  "born": 1790,
+  "died": 1862,
+  "politician": true
+ },
+ "John Tyndall": {
+  "born": 1820,
+  "died": 1893,
+  "politician": false
+ },
+ "John Updike": {
+  "born": 1932,
+  "died": 2009,
+  "politician": false
+ },
+ "John W. Gardner": {
+  "born": 1912,
+  "died": 2002,
+  "politician": true
+ },
+ "John Wesley": {
+  "born": 1703,
+  "died": 1791,
+  "politician": false
+ },
+ "John Wilmot, 2nd Earl of Rochester": {
+  "born": 1647,
+  "died": 1680,
+  "politician": false
+ },
+ "John le Carré": {
+  "born": 1931,
+  "died": 2020,
+  "politician": false
+ },
+ "John of the Cross": {
+  "born": 1542,
+  "died": 1591,
+  "politician": false
+ },
+ "Johnny Cash": {
+  "born": 1932,
+  "died": 2003,
+  "politician": false
+ },
+ "Jonas Salk": {
+  "born": 1914,
+  "died": 1995,
+  "politician": false
+ },
+ "Jonathan Swift": {
+  "born": 1667,
+  "died": 1745,
+  "politician": false
+ },
+ "Jorge Luis Borges": {
+  "born": 1899,
+  "died": 1986,
+  "politician": false
+ },
+ "Joseph Addison": {
+  "born": 1672,
+  "died": 1719,
+  "politician": true
+ },
+ "Joseph Conrad": {
+  "born": 1857,
+  "died": 1924,
+  "politician": false
+ },
+ "Joseph Heller": {
+  "born": 1923,
+  "died": 1999,
+  "politician": false
+ },
+ "Joseph Joubert": {
+  "born": 1754,
+  "died": 1824,
+  "politician": false
+ },
+ "Joseph Priestley": {
+  "born": 1733,
+  "died": 1804,
+  "politician": true
+ },
+ "Joseph Story": {
+  "born": 1779,
+  "died": 1845,
+  "politician": true
+ },
+ "Josephine Baker": {
+  "born": 1906,
+  "died": 1975,
+  "politician": false
+ },
+ "Josh Billings": {
+  "born": 1818,
+  "died": 1885,
+  "politician": false
+ },
+ "Josiah Gilbert Holland": {
+  "born": 1819,
+  "died": 1881,
+  "politician": false
+ },
+ "Joss Whedon": {
+  "born": 1964,
+  "died": null,
+  "politician": false
+ },
+ "José Martí": {
+  "born": 1853,
+  "died": 1895,
+  "politician": true
+ },
+ "José Ortega y Gasset": {
+  "born": 1883,
+  "died": 1955,
+  "politician": true
+ },
+ "José Saramago": {
+  "born": 1922,
+  "died": 2010,
+  "politician": false
+ },
+ "José de San Martín": {
+  "born": 1778,
+  "died": 1850,
+  "politician": true
+ },
+ "Joyce Brothers": {
+  "born": 1927,
+  "died": 2013,
+  "politician": false
+ },
+ "Joyce Carol Oates": {
+  "born": 1938,
+  "died": null,
+  "politician": false
+ },
+ "Joyce Kilmer": {
+  "born": 1886,
+  "died": 1918,
+  "politician": false
+ },
+ "Julia Cameron": {
+  "born": 1948,
+  "died": null,
+  "politician": false
+ },
+ "Julian Lennon": {
+  "born": 1963,
+  "died": null,
+  "politician": false
+ },
+ "Julian of Norwich": {
+  "born": 1342,
+  "died": 1500,
+  "politician": false
+ },
+ "Juliana Hatfield": {
+  "born": 1967,
+  "died": null,
+  "politician": false
+ },
+ "June Jordan": {
+  "born": 1936,
+  "died": 2002,
+  "politician": false
+ },
+ "June Lockhart": {
+  "born": 1925,
+  "died": 2025,
+  "politician": false
+ },
+ "KT Tunstall": {
+  "born": 1975,
+  "died": null,
+  "politician": false
+ },
+ "Kamala Harris": {
+  "born": 1964,
+  "died": null,
+  "politician": true
+ },
+ "Kanō Jigorō": {
+  "born": 1860,
+  "died": 1938,
+  "politician": true
+ },
+ "Karen Armstrong": {
+  "born": 1944,
+  "died": null,
+  "politician": false
+ },
+ "Karl Barth": {
+  "born": 1886,
+  "died": 1968,
+  "politician": false
+ },
+ "Karl Jaspers": {
+  "born": 1883,
+  "died": 1969,
+  "politician": false
+ },
+ "Karl Kraus": null,
+ "Karl Kraus (writer)": {
+  "born": 1874,
+  "died": 1936,
+  "politician": false
+ },
+ "Karl Mannheim": {
+  "born": 1893,
+  "died": 1947,
+  "politician": false
+ },
+ "Karl Popper": {
+  "born": 1902,
+  "died": 1994,
+  "politician": false
+ },
+ "Karl Wilhelm Friedrich Schlegel": null,
+ "Karle Wilson Baker": {
+  "born": 1878,
+  "died": 1960,
+  "politician": false
+ },
+ "Kate Bush": {
+  "born": 1958,
+  "died": null,
+  "politician": false
+ },
+ "Katherine Anne Porter": {
+  "born": 1890,
+  "died": 1980,
+  "politician": false
+ },
+ "Kazi Nazrul Islam": {
+  "born": 1899,
+  "died": 1976,
+  "politician": false
+ },
+ "Keir Starmer": {
+  "born": 1962,
+  "died": null,
+  "politician": true
+ },
+ "Ken Burns": {
+  "born": 1953,
+  "died": null,
+  "politician": false
+ },
+ "Ken Kesey": {
+  "born": 1935,
+  "died": 2001,
+  "politician": false
+ },
+ "Ken Livingstone": {
+  "born": 1945,
+  "died": null,
+  "politician": true
+ },
+ "Ken MacLeod": {
+  "born": 1954,
+  "died": null,
+  "politician": false
+ },
+ "Ken Wilber": {
+  "born": 1949,
+  "died": null,
+  "politician": false
+ },
+ "Kenneth Clark": {
+  "born": 1903,
+  "died": 1983,
+  "politician": true
+ },
+ "Kenneth F. McKenzie Jr.": {
+  "born": 1957,
+  "died": null,
+  "politician": false
+ },
+ "Kenneth Grahame": {
+  "born": 1859,
+  "died": 1932,
+  "politician": false
+ },
+ "Kenneth Rexroth": {
+  "born": 1905,
+  "died": 1982,
+  "politician": false
+ },
+ "Kenneth Tynan": {
+  "born": 1927,
+  "died": 1980,
+  "politician": false
+ },
+ "Kenny Rogers": {
+  "born": 1938,
+  "died": 2020,
+  "politician": false
+ },
+ "Ketanji Brown Jackson": {
+  "born": 1970,
+  "died": null,
+  "politician": false
+ },
+ "Kevin McCarthy (California politician)": null,
+ "Kirk Douglas": {
+  "born": 1916,
+  "died": 2020,
+  "politician": false
+ },
+ "Knute Rockne": {
+  "born": 1888,
+  "died": 1931,
+  "politician": false
+ },
+ "Kobe Bryant": {
+  "born": 1978,
+  "died": 2020,
+  "politician": false
+ },
+ "Kofi Annan": {
+  "born": 1938,
+  "died": 2018,
+  "politician": true
+ },
+ "Konstantin Tsiolkovsky": {
+  "born": 1857,
+  "died": 1935,
+  "politician": false
+ },
+ "Kris Kristofferson": {
+  "born": 1936,
+  "died": 2024,
+  "politician": false
+ },
+ "Kurt Cobain": {
+  "born": 1967,
+  "died": 1994,
+  "politician": false
+ },
+ "Kurt Vonnegut": {
+  "born": 1922,
+  "died": 2007,
+  "politician": false
+ },
+ "Kuvempu": {
+  "born": 1904,
+  "died": 1994,
+  "politician": false
+ },
+ "L. Frank Baum": {
+  "born": 1856,
+  "died": 1919,
+  "politician": false
+ },
+ "Lady Gaga": {
+  "born": 1986,
+  "died": null,
+  "politician": false
+ },
+ "Lady Mary Wortley Montagu": {
+  "born": 1689,
+  "died": 1762,
+  "politician": false
+ },
+ "Langston Hughes": {
+  "born": 1901,
+  "died": 1967,
+  "politician": false
+ },
+ "Larry Harvey": {
+  "born": 1948,
+  "died": 2018,
+  "politician": false
+ },
+ "Larry King": {
+  "born": 1933,
+  "died": 2021,
+  "politician": false
+ },
+ "Laura Welch Bush": null,
+ "Laurell K. Hamilton": {
+  "born": 1963,
+  "died": null,
+  "politician": false
+ },
+ "Lauren Bacall": {
+  "born": 1924,
+  "died": 2014,
+  "politician": false
+ },
+ "Laurence J. Peter": {
+  "born": 1919,
+  "died": 1990,
+  "politician": false
+ },
+ "Lawrence Lessig": {
+  "born": 1961,
+  "died": null,
+  "politician": true
+ },
+ "Le Corbusier": {
+  "born": 1887,
+  "died": 1965,
+  "politician": false
+ },
+ "Learned Hand": {
+  "born": 1872,
+  "died": 1961,
+  "politician": false
+ },
+ "Leigh Hunt": {
+  "born": 1784,
+  "died": 1859,
+  "politician": false
+ },
+ "Leo Buscaglia": {
+  "born": 1924,
+  "died": 1998,
+  "politician": false
+ },
+ "Leo Strauss": {
+  "born": 1899,
+  "died": 1973,
+  "politician": true
+ },
+ "Leo Tolstoy": {
+  "born": 1828,
+  "died": 1910,
+  "politician": false
+ },
+ "Leonard Cohen": {
+  "born": 1934,
+  "died": 2016,
+  "politician": false
+ },
+ "Leonardo da Vinci": {
+  "born": 1452,
+  "died": 1519,
+  "politician": false
+ },
+ "Leonid Brezhnev": {
+  "born": 1906,
+  "died": 1982,
+  "politician": true
+ },
+ "Leopold Stokowski": {
+  "born": 1882,
+  "died": 1977,
+  "politician": false
+ },
+ "Lewis Carroll": {
+  "born": 1832,
+  "died": 1898,
+  "politician": false
+ },
+ "Lewis Mumford": {
+  "born": 1895,
+  "died": 1990,
+  "politician": false
+ },
+ "Lewis Thomas": {
+  "born": 1913,
+  "died": 1993,
+  "politician": false
+ },
+ "Leó Szilárd": {
+  "born": 1892,
+  "died": 1964,
+  "politician": false
+ },
+ "Li Shangyin": {
+  "born": 813,
+  "died": 858,
+  "politician": false
+ },
+ "Libba Bray": {
+  "born": 1964,
+  "died": null,
+  "politician": false
+ },
+ "Lillian Hellman": {
+  "born": 1905,
+  "died": 1984,
+  "politician": false
+ },
+ "Lily Allen": {
+  "born": 1985,
+  "died": null,
+  "politician": false
+ },
+ "Lily Tomlin": {
+  "born": 1939,
+  "died": null,
+  "politician": false
+ },
+ "Lin Yutang": {
+  "born": 1895,
+  "died": 1976,
+  "politician": false
+ },
+ "Linda Thomas-Greenfield": {
+  "born": 1952,
+  "died": null,
+  "politician": false
+ },
+ "Lindsey Graham": {
+  "born": 1955,
+  "died": 2026,
+  "politician": true
+ },
+ "Lionel Messi": {
+  "born": 1987,
+  "died": null,
+  "politician": false
+ },
+ "Lionel Richie": {
+  "born": 1949,
+  "died": null,
+  "politician": false
+ },
+ "Lisa Marie Presley": {
+  "born": 1968,
+  "died": 2023,
+  "politician": false
+ },
+ "Little Richard": {
+  "born": 1932,
+  "died": 2020,
+  "politician": false
+ },
+ "Liz Cheney": {
+  "born": 1966,
+  "died": null,
+  "politician": true
+ },
+ "Liz Truss": {
+  "born": 1975,
+  "died": null,
+  "politician": true
+ },
+ "Lloyd Alexander": {
+  "born": 1924,
+  "died": 2007,
+  "politician": false
+ },
+ "Lloyd Austin": {
+  "born": 1953,
+  "died": null,
+  "politician": true
+ },
+ "Logan Pearsall Smith": {
+  "born": 1865,
+  "died": 1946,
+  "politician": false
+ },
+ "Lois McMaster Bujold": {
+  "born": 1949,
+  "died": null,
+  "politician": false
+ },
+ "Loretta Lynn": {
+  "born": 1932,
+  "died": 2022,
+  "politician": false
+ },
+ "Lorraine Hansberry": {
+  "born": 1930,
+  "died": 1965,
+  "politician": false
+ },
+ "Louis Brandeis": {
+  "born": 1856,
+  "died": 1941,
+  "politician": false
+ },
+ "Louis L'Amour": {
+  "born": 1908,
+  "died": 1988,
+  "politician": false
+ },
+ "Louis Lecoin": {
+  "born": 1888,
+  "died": 1971,
+  "politician": false
+ },
+ "Louis Pasteur": {
+  "born": 1822,
+  "died": 1895,
+  "politician": false
+ },
+ "Louis Sullivan": {
+  "born": 1856,
+  "died": 1924,
+  "politician": false
+ },
+ "Louisa May Alcott": {
+  "born": 1832,
+  "died": 1888,
+  "politician": false
+ },
+ "Louise Glück": {
+  "born": 1943,
+  "died": 2023,
+  "politician": false
+ },
+ "Lucian Freud": {
+  "born": 1922,
+  "died": 2011,
+  "politician": false
+ },
+ "Luciano Pavarotti": {
+  "born": 1935,
+  "died": 2007,
+  "politician": false
+ },
+ "Lucius Shepard": {
+  "born": 1943,
+  "died": 2014,
+  "politician": false
+ },
+ "Lucy Larcom": {
+  "born": 1824,
+  "died": 1893,
+  "politician": false
+ },
+ "Ludwig Wittgenstein": {
+  "born": 1889,
+  "died": 1951,
+  "politician": false
+ },
+ "Ludwig van Beethoven": {
+  "born": 1770,
+  "died": 1827,
+  "politician": false
+ },
+ "Luis Barragán": {
+  "born": 1902,
+  "died": 1988,
+  "politician": false
+ },
+ "Lyndon B. Johnson": {
+  "born": 1908,
+  "died": 1973,
+  "politician": true
+ },
+ "Lysander Spooner": {
+  "born": 1808,
+  "died": 1887,
+  "politician": false
+ },
+ "Madame Roland": {
+  "born": 1754,
+  "died": 1793,
+  "politician": true
+ },
+ "Madeleine Albright": {
+  "born": 1937,
+  "died": 2022,
+  "politician": true
+ },
+ "Mahatma Gandhi": {
+  "born": 1869,
+  "died": 1948,
+  "politician": true
+ },
+ "Malcolm Muggeridge": {
+  "born": 1903,
+  "died": 1990,
+  "politician": false
+ },
+ "Mao Zedong": {
+  "born": 1893,
+  "died": 1976,
+  "politician": true
+ },
+ "Marcel Proust": {
+  "born": 1871,
+  "died": 1922,
+  "politician": false
+ },
+ "March For Our Lives": null,
+ "Marcus Aurelius": {
+  "born": 121,
+  "died": 180,
+  "politician": true
+ },
+ "Margaret Atwood": {
+  "born": 1939,
+  "died": null,
+  "politician": false
+ },
+ "Margaret Caroline Anderson": {
+  "born": 1886,
+  "died": 1973,
+  "politician": false
+ },
+ "Margaret Fuller": {
+  "born": 1810,
+  "died": 1850,
+  "politician": false
+ },
+ "Margaret Thatcher": {
+  "born": 1925,
+  "died": 2013,
+  "politician": true
+ },
+ "Marguerite Yourcenar": {
+  "born": 1903,
+  "died": 1987,
+  "politician": false
+ },
+ "Maria Montessori": {
+  "born": 1870,
+  "died": 1953,
+  "politician": false
+ },
+ "Marianne Moore": {
+  "born": 1887,
+  "died": 1972,
+  "politician": false
+ },
+ "Marianne Williamson": {
+  "born": 1952,
+  "died": null,
+  "politician": true
+ },
+ "Marie Curie": {
+  "born": 1867,
+  "died": 1934,
+  "politician": false
+ },
+ "Marilyn Monroe": {
+  "born": 1926,
+  "died": 1962,
+  "politician": false
+ },
+ "Marina Ovsyannikova": {
+  "born": 1978,
+  "died": null,
+  "politician": false
+ },
+ "Mario Cuomo": {
+  "born": 1932,
+  "died": 2015,
+  "politician": true
+ },
+ "Mark Twain": {
+  "born": 1835,
+  "died": 1910,
+  "politician": false
+ },
+ "Marshall McLuhan": {
+  "born": 1911,
+  "died": 1980,
+  "politician": false
+ },
+ "Martha Washington": {
+  "born": 1731,
+  "died": 1802,
+  "politician": true
+ },
+ "Martika": {
+  "born": 1969,
+  "died": null,
+  "politician": false
+ },
+ "Martin Amis": {
+  "born": 1949,
+  "died": 2023,
+  "politician": false
+ },
+ "Martin Buber": {
+  "born": 1878,
+  "died": 1965,
+  "politician": false
+ },
+ "Martin Farquhar Tupper": {
+  "born": 1810,
+  "died": 1889,
+  "politician": false
+ },
+ "Martin Heidegger": {
+  "born": 1889,
+  "died": 1976,
+  "politician": false
+ },
+ "Martin Luther King, Jr": null,
+ "Martin Luther King, Jr.": null,
+ "Martin Rees": {
+  "born": 1942,
+  "died": null,
+  "politician": true
+ },
+ "Mary Oliver": {
+  "born": 1935,
+  "died": 2019,
+  "politician": false
+ },
+ "Mary Tyler Moore": {
+  "born": 1936,
+  "died": 2017,
+  "politician": false
+ },
+ "Mateusz Morawiecki": {
+  "born": 1968,
+  "died": null,
+  "politician": true
+ },
+ "Matthew Arnold": {
+  "born": 1822,
+  "died": 1888,
+  "politician": false
+ },
+ "Matthew McConaughey": {
+  "born": 1969,
+  "died": null,
+  "politician": false
+ },
+ "Matthew Perry": {
+  "born": 1969,
+  "died": 2023,
+  "politician": false
+ },
+ "Matvei Zakharov": {
+  "born": 1898,
+  "died": 1972,
+  "politician": true
+ },
+ "Maurene Comey": {
+  "born": 1988,
+  "died": null,
+  "politician": false
+ },
+ "Maurice Allais": {
+  "born": 1911,
+  "died": 2010,
+  "politician": false
+ },
+ "Maurice Davis": {
+  "born": 1921,
+  "died": 1993,
+  "politician": false
+ },
+ "Maurice Sendak": {
+  "born": 1928,
+  "died": 2012,
+  "politician": false
+ },
+ "Max Beerbohm": {
+  "born": 1872,
+  "died": 1956,
+  "politician": false
+ },
+ "Max Müller": {
+  "born": 1823,
+  "died": 1900,
+  "politician": false
+ },
+ "Max Planck": {
+  "born": 1858,
+  "died": 1947,
+  "politician": false
+ },
+ "Maximilien Robespierre": {
+  "born": 1758,
+  "died": 1794,
+  "politician": true
+ },
+ "Meat Loaf": {
+  "born": 1947,
+  "died": 2022,
+  "politician": false
+ },
+ "Mel Brooks": {
+  "born": 1926,
+  "died": null,
+  "politician": false
+ },
+ "Merle Haggard": {
+  "born": 1937,
+  "died": 2016,
+  "politician": false
+ },
+ "Merrick Garland": {
+  "born": 1952,
+  "died": null,
+  "politician": false
+ },
+ "Merton Miller": {
+  "born": 1923,
+  "died": 2000,
+  "politician": false
+ },
+ "Mia Love": {
+  "born": 1975,
+  "died": 2025,
+  "politician": true
+ },
+ "Michael Collins (astronaut)": {
+  "born": 1930,
+  "died": 2021,
+  "politician": false
+ },
+ "Michael Crichton": {
+  "born": 1942,
+  "died": 2008,
+  "politician": false
+ },
+ "Michael Ende": {
+  "born": 1929,
+  "died": 1995,
+  "politician": false
+ },
+ "Michael Jackson": {
+  "born": 1958,
+  "died": 2009,
+  "politician": false
+ },
+ "Michael Stevens (educator)": {
+  "born": 1986,
+  "died": null,
+  "politician": false
+ },
+ "Michel de Montaigne": {
+  "born": 1533,
+  "died": 1592,
+  "politician": true
+ },
+ "Michelle Bachelet": {
+  "born": 1951,
+  "died": null,
+  "politician": true
+ },
+ "Michelle Obama": {
+  "born": 1964,
+  "died": null,
+  "politician": true
+ },
+ "Mickey Spillane": {
+  "born": 1918,
+  "died": 2006,
+  "politician": false
+ },
+ "Miguel de Unamuno": {
+  "born": 1864,
+  "died": 1936,
+  "politician": true
+ },
+ "Mike Pence": {
+  "born": 1959,
+  "died": null,
+  "politician": true
+ },
+ "Mike Scott (Scottish musician)": {
+  "born": 1958,
+  "died": null,
+  "politician": false
+ },
+ "Mike Scott (musician)": null,
+ "Mikhail Bakunin": {
+  "born": 1814,
+  "died": 1876,
+  "politician": true
+ },
+ "Mikhail Gorbachev": {
+  "born": 1931,
+  "died": 2022,
+  "politician": true
+ },
+ "Mikhail Kalinin": {
+  "born": 1875,
+  "died": 1946,
+  "politician": true
+ },
+ "Milan Kundera": {
+  "born": 1929,
+  "died": 2023,
+  "politician": false
+ },
+ "Millard Fillmore": {
+  "born": 1800,
+  "died": 1874,
+  "politician": true
+ },
+ "Milo Greene": null,
+ "Milton Friedman": {
+  "born": 1912,
+  "died": 2006,
+  "politician": false
+ },
+ "Miranda July": {
+  "born": 1974,
+  "died": null,
+  "politician": false
+ },
+ "Mircea Eliade": {
+  "born": 1907,
+  "died": 1986,
+  "politician": false
+ },
+ "Mirra Alfassa": {
+  "born": 1878,
+  "died": 1973,
+  "politician": false
+ },
+ "Mitch McConnell": {
+  "born": 1942,
+  "died": null,
+  "politician": true
+ },
+ "Mitt Romney": {
+  "born": 1947,
+  "died": null,
+  "politician": true
+ },
+ "Molière": {
+  "born": 1622,
+  "died": 1673,
+  "politician": false
+ },
+ "Montesquieu": {
+  "born": 1689,
+  "died": 1755,
+  "politician": true
+ },
+ "Morihei Ueshiba": {
+  "born": 1883,
+  "died": 1969,
+  "politician": false
+ },
+ "Mortimer Adler": {
+  "born": 1902,
+  "died": 2001,
+  "politician": false
+ },
+ "Mother Teresa": {
+  "born": 1910,
+  "died": 1997,
+  "politician": false
+ },
+ "Muhammad Yunus": {
+  "born": 1940,
+  "died": null,
+  "politician": false
+ },
+ "Muriel Rukeyser": {
+  "born": 1913,
+  "died": 1980,
+  "politician": false
+ },
+ "Murray Leinster": {
+  "born": 1896,
+  "died": 1975,
+  "politician": false
+ },
+ "Murray Rothbard": {
+  "born": 1926,
+  "died": 1995,
+  "politician": false
+ },
+ "NASA": null,
+ "NATO": null,
+ "Nadezhda Tolokonnikova": {
+  "born": 1989,
+  "died": null,
+  "politician": false
+ },
+ "Nancy Pelosi": {
+  "born": 1940,
+  "died": null,
+  "politician": true
+ },
+ "Napoleon": {
+  "born": 1769,
+  "died": 1821,
+  "politician": true
+ },
+ "Napoleon Hill": {
+  "born": 1883,
+  "died": 1970,
+  "politician": false
+ },
+ "Napoleon I of France": null,
+ "Natalie Clifford Barney": {
+  "born": 1876,
+  "died": 1972,
+  "politician": false
+ },
+ "Natalie Merchant": {
+  "born": 1963,
+  "died": null,
+  "politician": false
+ },
+ "Nathalia Crane": {
+  "born": 1913,
+  "died": 1998,
+  "politician": false
+ },
+ "Nathaniel Hawthorne": {
+  "born": 1804,
+  "died": 1864,
+  "politician": false
+ },
+ "Nathaniel Parker Willis": {
+  "born": 1806,
+  "died": 1867,
+  "politician": false
+ },
+ "Neil Armstrong": {
+  "born": 1930,
+  "died": 2012,
+  "politician": false
+ },
+ "Neil Gaiman": {
+  "born": 1960,
+  "died": null,
+  "politician": false
+ },
+ "Neil Postman": {
+  "born": 1931,
+  "died": 2003,
+  "politician": false
+ },
+ "Neil Sedaka": {
+  "born": 1939,
+  "died": 2026,
+  "politician": false
+ },
+ "Neil Simon": {
+  "born": 1927,
+  "died": 2018,
+  "politician": false
+ },
+ "Neil deGrasse Tyson": {
+  "born": 1958,
+  "died": null,
+  "politician": false
+ },
+ "Nelson Mandela": {
+  "born": 1918,
+  "died": 2013,
+  "politician": true
+ },
+ "Nero": {
+  "born": 37,
+  "died": 68,
+  "politician": true
+ },
+ "Niccolò Machiavelli": {
+  "born": 1469,
+  "died": 1527,
+  "politician": true
+ },
+ "Nichelle Nichols": {
+  "born": 1932,
+  "died": 2022,
+  "politician": false
+ },
+ "Nicholas Roerich": {
+  "born": 1874,
+  "died": 1947,
+  "politician": false
+ },
+ "Nick Fury": null,
+ "Nicolas Boileau-Despréaux": {
+  "born": 1636,
+  "died": 1711,
+  "politician": false
+ },
+ "Nicolas Chamfort": {
+  "born": 1740,
+  "died": 1794,
+  "politician": true
+ },
+ "Nicolaus Copernicus": {
+  "born": 1473,
+  "died": 1543,
+  "politician": false
+ },
+ "Niels Bohr": {
+  "born": 1885,
+  "died": 1962,
+  "politician": false
+ },
+ "Nigel Calder": {
+  "born": 1931,
+  "died": 2014,
+  "politician": false
+ },
+ "Nikki Giovanni": {
+  "born": 1943,
+  "died": 2024,
+  "politician": false
+ },
+ "Nikki Haley": {
+  "born": 1972,
+  "died": null,
+  "politician": true
+ },
+ "Nikolai Berdyaev": {
+  "born": 1874,
+  "died": 1948,
+  "politician": false
+ },
+ "Nikolai Bukharin": {
+  "born": 1888,
+  "died": 1938,
+  "politician": true
+ },
+ "Nikos Kazantzakis": {
+  "born": 1883,
+  "died": 1957,
+  "politician": true
+ },
+ "Nina Paley": {
+  "born": 1968,
+  "died": null,
+  "politician": false
+ },
+ "Nirad C. Chaudhuri": {
+  "born": 1897,
+  "died": 1999,
+  "politician": false
+ },
+ "Noam Chomsky": {
+  "born": 1928,
+  "died": null,
+  "politician": false
+ },
+ "Norm Macdonald": {
+  "born": 1959,
+  "died": 2021,
+  "politician": false
+ },
+ "Norman Angell": {
+  "born": 1872,
+  "died": 1967,
+  "politician": true
+ },
+ "Norman Borlaug": {
+  "born": 1914,
+  "died": 2009,
+  "politician": false
+ },
+ "Norman Lear": {
+  "born": 1922,
+  "died": 2023,
+  "politician": false
+ },
+ "Norman Mailer": {
+  "born": 1923,
+  "died": 2007,
+  "politician": false
+ },
+ "Norman Schwarzkopf, Jr.": null,
+ "Norman Vincent Peale": {
+  "born": 1898,
+  "died": 1993,
+  "politician": false
+ },
+ "Norwegian Nobel Committee": null,
+ "Novalis": {
+  "born": 1772,
+  "died": 1801,
+  "politician": false
+ },
+ "O. Henry": {
+  "born": 1862,
+  "died": 1910,
+  "politician": false
+ },
+ "Octavio Paz": {
+  "born": 1914,
+  "died": 1998,
+  "politician": true
+ },
+ "Ogden Nash": {
+  "born": 1902,
+  "died": 1971,
+  "politician": false
+ },
+ "Olena Zelenska": {
+  "born": 1978,
+  "died": null,
+  "politician": false
+ },
+ "Oliver Goldsmith": {
+  "born": 1728,
+  "died": 1774,
+  "politician": false
+ },
+ "Oliver Wendell Holmes, Jr.": null,
+ "Olivia Newton-John": {
+  "born": 1948,
+  "died": 2022,
+  "politician": false
+ },
+ "Olympic Games": null,
+ "Omar Khayyám": {
+  "born": 1048,
+  "died": 1131,
+  "politician": false
+ },
+ "Oprah Winfrey": {
+  "born": 1954,
+  "died": null,
+  "politician": false
+ },
+ "Orville Wright": {
+  "born": 1871,
+  "died": 1948,
+  "politician": false
+ },
+ "Oscar Levant": {
+  "born": 1906,
+  "died": 1972,
+  "politician": false
+ },
+ "Oscar Niemeyer": {
+  "born": 1907,
+  "died": 2012,
+  "politician": true
+ },
+ "Oswald Spengler": {
+  "born": 1880,
+  "died": 1936,
+  "politician": false
+ },
+ "Otto von Bismarck": {
+  "born": 1815,
+  "died": 1898,
+  "politician": true
+ },
+ "Ovid": {
+  "born": -42,
+  "died": 17,
+  "politician": false
+ },
+ "Ozzy Osbourne": {
+  "born": 1948,
+  "died": 2025,
+  "politician": false
+ },
+ "P. D. Ouspensky": {
+  "born": 1878,
+  "died": 1947,
+  "politician": false
+ },
+ "P. J. O'Rourke": {
+  "born": 1947,
+  "died": 2022,
+  "politician": false
+ },
+ "P. T. Barnum": {
+  "born": 1810,
+  "died": 1891,
+  "politician": true
+ },
+ "Pablo Picasso": {
+  "born": 1881,
+  "died": 1973,
+  "politician": false
+ },
+ "Paolo Veronese": {
+  "born": 1528,
+  "died": 1588,
+  "politician": false
+ },
+ "Patricia Rozema": {
+  "born": 1958,
+  "died": null,
+  "politician": false
+ },
+ "Patrick Stewart": {
+  "born": 1940,
+  "died": 2026,
+  "politician": false
+ },
+ "Paul Allen": {
+  "born": 1953,
+  "died": 2018,
+  "politician": false
+ },
+ "Paul Bourget": {
+  "born": 1852,
+  "died": 1935,
+  "politician": false
+ },
+ "Paul Fussell": {
+  "born": 1924,
+  "died": 2012,
+  "politician": false
+ },
+ "Paul Gauguin": {
+  "born": 1848,
+  "died": 1903,
+  "politician": false
+ },
+ "Paul McCartney": {
+  "born": 1942,
+  "died": null,
+  "politician": false
+ },
+ "Paul Newman": {
+  "born": 1925,
+  "died": 2008,
+  "politician": false
+ },
+ "Paul Nitze": {
+  "born": 1907,
+  "died": 2004,
+  "politician": true
+ },
+ "Paul Reubens": {
+  "born": 1952,
+  "died": 2023,
+  "politician": false
+ },
+ "Paul Simon": {
+  "born": 1941,
+  "died": null,
+  "politician": false
+ },
+ "Paul Stookey": {
+  "born": 1937,
+  "died": null,
+  "politician": false
+ },
+ "Paul Tillich": {
+  "born": 1886,
+  "died": 1965,
+  "politician": false
+ },
+ "Paul of Tarsus": {
+  "born": 5,
+  "died": 66,
+  "politician": false
+ },
+ "Pauline Kael": {
+  "born": 1919,
+  "died": 2001,
+  "politician": false
+ },
+ "Peggy Noonan": {
+  "born": 1950,
+  "died": null,
+  "politician": false
+ },
+ "Pelé": {
+  "born": 1940,
+  "died": 2022,
+  "politician": true
+ },
+ "Penn Jillette": {
+  "born": 1955,
+  "died": null,
+  "politician": false
+ },
+ "Percival Lowell": {
+  "born": 1855,
+  "died": 1916,
+  "politician": false
+ },
+ "Percy Bysshe Shelley": {
+  "born": 1792,
+  "died": 1822,
+  "politician": false
+ },
+ "Pete Davidson": {
+  "born": 1993,
+  "died": null,
+  "politician": false
+ },
+ "Peter Chung": {
+  "born": 1961,
+  "died": null,
+  "politician": false
+ },
+ "Peter Fonda": {
+  "born": 1940,
+  "died": 2019,
+  "politician": false
+ },
+ "Peter Gabriel": {
+  "born": 1950,
+  "died": null,
+  "politician": false
+ },
+ "Peter Higgs": {
+  "born": 1929,
+  "died": 2024,
+  "politician": false
+ },
+ "Peter J. Carroll": {
+  "born": 1953,
+  "died": 2026,
+  "politician": false
+ },
+ "Peter Matthiessen": {
+  "born": 1927,
+  "died": 2014,
+  "politician": false
+ },
+ "Peter S. Beagle": {
+  "born": 1939,
+  "died": null,
+  "politician": false
+ },
+ "Petrarch": {
+  "born": 1304,
+  "died": 1374,
+  "politician": false
+ },
+ "Phil Ochs": {
+  "born": 1940,
+  "died": 1976,
+  "politician": false
+ },
+ "Philip James Bailey": {
+  "born": 1816,
+  "died": 1902,
+  "politician": false
+ },
+ "Philip K. Dick": {
+  "born": 1928,
+  "died": 1982,
+  "politician": false
+ },
+ "Philip Massinger": {
+  "born": 1583,
+  "died": 1640,
+  "politician": false
+ },
+ "Philip Roth": {
+  "born": 1933,
+  "died": 2018,
+  "politician": false
+ },
+ "Philip Stanhope, 4th Earl of Chesterfield": {
+  "born": 1694,
+  "died": 1773,
+  "politician": true
+ },
+ "Pierre Corneille": {
+  "born": 1606,
+  "died": 1684,
+  "politician": false
+ },
+ "Pierre Teilhard de Chardin": {
+  "born": 1881,
+  "died": 1955,
+  "politician": false
+ },
+ "Pierre Trudeau": {
+  "born": 1919,
+  "died": 2000,
+  "politician": true
+ },
+ "Pierre-Joseph Proudhon": {
+  "born": 1809,
+  "died": 1865,
+  "politician": true
+ },
+ "Plato": {
+  "born": -428,
+  "died": -348,
+  "politician": false
+ },
+ "Pope Benedict XVI": {
+  "born": 1927,
+  "died": 2022,
+  "politician": false
+ },
+ "Pope Francis": {
+  "born": 1936,
+  "died": 2025,
+  "politician": true
+ },
+ "Pope Leo XIII": {
+  "born": 1810,
+  "died": 1903,
+  "politician": false
+ },
+ "Pope Leo XIV": {
+  "born": 1955,
+  "died": null,
+  "politician": false
+ },
+ "Primo Levi": {
+  "born": 1919,
+  "died": 1987,
+  "politician": true
+ },
+ "Prince (musician)": {
+  "born": 1958,
+  "died": 2016,
+  "politician": false
+ },
+ "Prince Philip, Duke of Edinburgh": {
+  "born": 1921,
+  "died": 2021,
+  "politician": false
+ },
+ "Qi Jiguang": {
+  "born": 1528,
+  "died": 1588,
+  "politician": false
+ },
+ "Quentin Crisp": {
+  "born": 1908,
+  "died": 1999,
+  "politician": false
+ },
+ "R. A. Lafferty": {
+  "born": 1914,
+  "died": 2002,
+  "politician": false
+ },
+ "R. S. Thomas": {
+  "born": 1913,
+  "died": 2000,
+  "politician": false
+ },
+ "R.E.M": null,
+ "R.E.M.": null,
+ "Rabanus Maurus": {
+  "born": 776,
+  "died": 856,
+  "politician": false
+ },
+ "Rabindranath Tagore": {
+  "born": 1861,
+  "died": 1941,
+  "politician": false
+ },
+ "Rainer Maria Rilke": {
+  "born": 1875,
+  "died": 1926,
+  "politician": false
+ },
+ "Ralph Waldo Emerson": {
+  "born": 1803,
+  "died": 1882,
+  "politician": false
+ },
+ "Ram Dass": {
+  "born": 1931,
+  "died": 2019,
+  "politician": false
+ },
+ "Ram Swarup": {
+  "born": 1920,
+  "died": 1998,
+  "politician": false
+ },
+ "Randall Jarrell": {
+  "born": 1914,
+  "died": 1965,
+  "politician": false
+ },
+ "Raphael Warnock": {
+  "born": 1969,
+  "died": null,
+  "politician": true
+ },
+ "Raquel Welch": {
+  "born": 1940,
+  "died": 2023,
+  "politician": false
+ },
+ "Ray Bradbury": {
+  "born": 1920,
+  "died": 2012,
+  "politician": false
+ },
+ "Ray Charles": {
+  "born": 1930,
+  "died": 2004,
+  "politician": false
+ },
+ "Ray Evans": {
+  "born": 1915,
+  "died": 2007,
+  "politician": false
+ },
+ "Raymond Chandler": {
+  "born": 1888,
+  "died": 1959,
+  "politician": false
+ },
+ "Rebecca West": {
+  "born": 1892,
+  "died": 1983,
+  "politician": false
+ },
+ "Reginald Heber": {
+  "born": 1783,
+  "died": 1826,
+  "politician": false
+ },
+ "Reid Wiseman": {
+  "born": 1975,
+  "died": null,
+  "politician": false
+ },
+ "Reinhold Niebuhr": {
+  "born": 1892,
+  "died": 1971,
+  "politician": false
+ },
+ "Rembrandt": {
+  "born": 1606,
+  "died": 1669,
+  "politician": false
+ },
+ "René Descartes": {
+  "born": 1596,
+  "died": 1650,
+  "politician": false
+ },
+ "Rex Stout": {
+  "born": 1886,
+  "died": 1975,
+  "politician": false
+ },
+ "Ric Ocasek": {
+  "born": 1944,
+  "died": 2019,
+  "politician": false
+ },
+ "Richard Branson": {
+  "born": 1950,
+  "died": null,
+  "politician": false
+ },
+ "Richard Brinsley Sheridan": {
+  "born": 1751,
+  "died": 1816,
+  "politician": true
+ },
+ "Richard Corliss": {
+  "born": 1944,
+  "died": 2015,
+  "politician": false
+ },
+ "Richard Dawkins": {
+  "born": 1941,
+  "died": null,
+  "politician": false
+ },
+ "Richard E. Byrd": {
+  "born": 1888,
+  "died": 1957,
+  "politician": false
+ },
+ "Richard Hofstadter": {
+  "born": 1916,
+  "died": 1970,
+  "politician": false
+ },
+ "Richard Matheson": {
+  "born": 1926,
+  "died": 2013,
+  "politician": false
+ },
+ "Richard Nixon": {
+  "born": 1913,
+  "died": 1994,
+  "politician": true
+ },
+ "Richard Stallman": {
+  "born": 1953,
+  "died": null,
+  "politician": false
+ },
+ "Richard Steele": {
+  "born": 1671,
+  "died": 1729,
+  "politician": true
+ },
+ "Richard Wilbur": {
+  "born": 1921,
+  "died": 2017,
+  "politician": false
+ },
+ "Richard Wright": {
+  "born": 1908,
+  "died": 1960,
+  "politician": false
+ },
+ "Rishi Sunak": {
+  "born": 1980,
+  "died": null,
+  "politician": true
+ },
+ "Rita Rudner": {
+  "born": 1953,
+  "died": null,
+  "politician": false
+ },
+ "Roald Dahl": {
+  "born": 1916,
+  "died": 1990,
+  "politician": false
+ },
+ "Rob Reiner": {
+  "born": 1947,
+  "died": 2025,
+  "politician": false
+ },
+ "Robert A. Heinlein": {
+  "born": 1907,
+  "died": 1988,
+  "politician": false
+ },
+ "Robert Anton Wilson": {
+  "born": 1932,
+  "died": 2007,
+  "politician": false
+ },
+ "Robert Browning": {
+  "born": 1812,
+  "died": 1889,
+  "politician": false
+ },
+ "Robert Burns": {
+  "born": 1759,
+  "died": 1796,
+  "politician": false
+ },
+ "Robert Cecil, 1st Viscount Cecil of Chelwood": {
+  "born": 1864,
+  "died": 1958,
+  "politician": true
+ },
+ "Robert Duvall": {
+  "born": 1931,
+  "died": 2026,
+  "politician": false
+ },
+ "Robert F. Kennedy": {
+  "born": 1925,
+  "died": 1968,
+  "politician": true
+ },
+ "Robert Fisk": {
+  "born": 1946,
+  "died": 2020,
+  "politician": false
+ },
+ "Robert Frost": {
+  "born": 1874,
+  "died": 1963,
+  "politician": false
+ },
+ "Robert Fulghum": {
+  "born": 1937,
+  "died": null,
+  "politician": false
+ },
+ "Robert Graves": {
+  "born": 1895,
+  "died": 1985,
+  "politician": false
+ },
+ "Robert H. Jackson": {
+  "born": 1892,
+  "died": 1954,
+  "politician": true
+ },
+ "Robert Herrick": null,
+ "Robert M. Pirsig": {
+  "born": 1928,
+  "died": 2017,
+  "politician": false
+ },
+ "Robert Mueller": {
+  "born": 1944,
+  "died": 2026,
+  "politician": true
+ },
+ "Robert Nozick": {
+  "born": 1938,
+  "died": 2002,
+  "politician": false
+ },
+ "Robert Oppenheimer": {
+  "born": 1904,
+  "died": 1967,
+  "politician": false
+ },
+ "Robert Owen": {
+  "born": 1771,
+  "died": 1858,
+  "politician": true
+ },
+ "Robert P. George": {
+  "born": 1955,
+  "died": null,
+  "politician": false
+ },
+ "Robert Penn Warren": {
+  "born": 1905,
+  "died": 1989,
+  "politician": false
+ },
+ "Robert Quillen": {
+  "born": 1887,
+  "died": 1948,
+  "politician": false
+ },
+ "Robert Redford": {
+  "born": 1936,
+  "died": 2025,
+  "politician": false
+ },
+ "Robert Stanley Weir": {
+  "born": 1856,
+  "died": 1926,
+  "politician": false
+ },
+ "Robert Williams Buchanan": {
+  "born": 1841,
+  "died": 1901,
+  "politician": false
+ },
+ "Roberta Metsola": {
+  "born": 1979,
+  "died": null,
+  "politician": true
+ },
+ "Robin Wall Kimmerer": {
+  "born": 1967,
+  "died": null,
+  "politician": false
+ },
+ "Robinson Jeffers": {
+  "born": 1887,
+  "died": 1962,
+  "politician": false
+ },
+ "Rod Serling": {
+  "born": 1924,
+  "died": 1975,
+  "politician": false
+ },
+ "Roger Ebert": {
+  "born": 1942,
+  "died": 2013,
+  "politician": false
+ },
+ "Roger Whittaker": {
+  "born": 1936,
+  "died": 2023,
+  "politician": false
+ },
+ "Roger Wolcott Sperry": {
+  "born": 1913,
+  "died": 1994,
+  "politician": false
+ },
+ "Roger Zelazny": {
+  "born": 1937,
+  "died": 1995,
+  "politician": false
+ },
+ "Rollo May": {
+  "born": 1909,
+  "died": 1994,
+  "politician": false
+ },
+ "Romain Rolland": {
+  "born": 1866,
+  "died": 1944,
+  "politician": false
+ },
+ "Roman Polański": {
+  "born": 1933,
+  "died": null,
+  "politician": false
+ },
+ "Ronald David Laing": {
+  "born": 1927,
+  "died": 1989,
+  "politician": false
+ },
+ "Ronald Reagan": {
+  "born": 1911,
+  "died": 2004,
+  "politician": true
+ },
+ "Rosa Luxemburg": {
+  "born": 1871,
+  "died": 1919,
+  "politician": true
+ },
+ "Rosalynn Carter": {
+  "born": 1927,
+  "died": 2023,
+  "politician": true
+ },
+ "Ross Perot": {
+  "born": 1930,
+  "died": 2019,
+  "politician": true
+ },
+ "Rudolf Rocker": {
+  "born": 1873,
+  "died": 1958,
+  "politician": true
+ },
+ "Rudyard Kipling": {
+  "born": 1865,
+  "died": 1936,
+  "politician": false
+ },
+ "Rumi": {
+  "born": 1207,
+  "died": 1273,
+  "politician": false
+ },
+ "Rupert Brooke": {
+  "born": 1887,
+  "died": 1915,
+  "politician": false
+ },
+ "Rush Limbaugh‎‎": {
+  "born": 1951,
+  "died": 2021,
+  "politician": false
+ },
+ "Ruth Bader Ginsburg": {
+  "born": 1933,
+  "died": 2020,
+  "politician": false
+ },
+ "Rutherford B. Hayes": {
+  "born": 1822,
+  "died": 1893,
+  "politician": true
+ },
+ "Saint Patrick": {
+  "born": 385,
+  "died": 461,
+  "politician": false
+ },
+ "Salma Hayek": {
+  "born": 1966,
+  "died": null,
+  "politician": false
+ },
+ "Salman Rushdie": {
+  "born": 1947,
+  "died": null,
+  "politician": false
+ },
+ "Sam Neill": {
+  "born": 1947,
+  "died": 2026,
+  "politician": false
+ },
+ "Samuel Adams": {
+  "born": 1722,
+  "died": 1803,
+  "politician": true
+ },
+ "Samuel Beckett": {
+  "born": 1906,
+  "died": 1989,
+  "politician": false
+ },
+ "Samuel Butler": null,
+ "Samuel Butler (novelist)": {
+  "born": 1835,
+  "died": 1902,
+  "politician": false
+ },
+ "Samuel Johnson": {
+  "born": 1709,
+  "died": 1784,
+  "politician": true
+ },
+ "Samuel Johnson‎": null,
+ "Samuel P. Huntington": {
+  "born": 1927,
+  "died": 2008,
+  "politician": false
+ },
+ "Samuel Richardson": {
+  "born": 1687,
+  "died": 1761,
+  "politician": false
+ },
+ "Samuel Smiles": {
+  "born": 1812,
+  "died": 1904,
+  "politician": false
+ },
+ "Samuel Taylor Coleridge": {
+  "born": 1772,
+  "died": 1834,
+  "politician": false
+ },
+ "Samuel Ullman": {
+  "born": 1840,
+  "died": 1924,
+  "politician": false
+ },
+ "Sandra Day O'Connor": {
+  "born": 1930,
+  "died": 2023,
+  "politician": true
+ },
+ "Sara Teasdale": {
+  "born": 1884,
+  "died": 1933,
+  "politician": false
+ },
+ "Sarah Orne Jewett": {
+  "born": 1849,
+  "died": 1909,
+  "politician": false
+ },
+ "Saul Bellow": {
+  "born": 1915,
+  "died": 2005,
+  "politician": false
+ },
+ "Scott Adams": {
+  "born": 1957,
+  "died": 2026,
+  "politician": false
+ },
+ "Seal (musician)": {
+  "born": 1963,
+  "died": null,
+  "politician": false
+ },
+ "Seals & Crofts": null,
+ "Sean Connery": {
+  "born": 1930,
+  "died": 2020,
+  "politician": false
+ },
+ "Sengcan": {
+  "born": 529,
+  "died": 606,
+  "politician": false
+ },
+ "Seán O'Casey": {
+  "born": 1880,
+  "died": 1964,
+  "politician": false
+ },
+ "Shelby Foote": {
+  "born": 1916,
+  "died": 2005,
+  "politician": false
+ },
+ "Shenna Bellows": {
+  "born": 1975,
+  "died": null,
+  "politician": true
+ },
+ "Sheri S. Tepper": {
+  "born": 1929,
+  "died": 2016,
+  "politician": false
+ },
+ "Sherwood Anderson": {
+  "born": 1876,
+  "died": 1941,
+  "politician": false
+ },
+ "Shinzō Abe": {
+  "born": 1954,
+  "died": 2022,
+  "politician": true
+ },
+ "Sidney Poitier": {
+  "born": 1927,
+  "died": 2022,
+  "politician": false
+ },
+ "Simone Weil": {
+  "born": 1909,
+  "died": 1943,
+  "politician": false
+ },
+ "Simone de Beauvoir": {
+  "born": 1908,
+  "died": 1986,
+  "politician": false
+ },
+ "Sinéad O'Connor": {
+  "born": 1966,
+  "died": 2023,
+  "politician": false
+ },
+ "Sly Stone": {
+  "born": 1943,
+  "died": 2025,
+  "politician": false
+ },
+ "Smokey Robinson": {
+  "born": 1940,
+  "died": null,
+  "politician": false
+ },
+ "Soichiro Honda": {
+  "born": 1906,
+  "died": 1991,
+  "politician": false
+ },
+ "Sri Aurobindo": {
+  "born": 1872,
+  "died": 1950,
+  "politician": true
+ },
+ "Stacy Keach": {
+  "born": 1941,
+  "died": 2026,
+  "politician": false
+ },
+ "Stan Lee": {
+  "born": 1922,
+  "died": 2018,
+  "politician": false
+ },
+ "Stanisław Jerzy Lec": {
+  "born": 1909,
+  "died": 1966,
+  "politician": false
+ },
+ "Stanisław Lem": {
+  "born": 1921,
+  "died": 2006,
+  "politician": false
+ },
+ "Stanley Fish": {
+  "born": 1938,
+  "died": null,
+  "politician": false
+ },
+ "Stanley Kubrick": {
+  "born": 1928,
+  "died": 1999,
+  "politician": false
+ },
+ "Starhawk": {
+  "born": 1951,
+  "died": null,
+  "politician": false
+ },
+ "Stendhal": {
+  "born": 1783,
+  "died": 1842,
+  "politician": false
+ },
+ "Stephen Colbert": {
+  "born": 1964,
+  "died": null,
+  "politician": false
+ },
+ "Stephen Covey": {
+  "born": 1932,
+  "died": 2012,
+  "politician": false
+ },
+ "Stephen Crane": {
+  "born": 1871,
+  "died": 1900,
+  "politician": false
+ },
+ "Stephen Grellet": {
+  "born": 1772,
+  "died": 1855,
+  "politician": false
+ },
+ "Stephen Hawking": {
+  "born": 1942,
+  "died": 2018,
+  "politician": false
+ },
+ "Stephen Jay Gould": {
+  "born": 1941,
+  "died": 2002,
+  "politician": false
+ },
+ "Stephen King": {
+  "born": 1947,
+  "died": null,
+  "politician": false
+ },
+ "Stephen Miller": {
+  "born": 1985,
+  "died": null,
+  "politician": true
+ },
+ "Stephen Sondheim": {
+  "born": 1930,
+  "died": 2021,
+  "politician": false
+ },
+ "Stephen Spender": {
+  "born": 1909,
+  "died": 1995,
+  "politician": false
+ },
+ "Stephen Vincent Benét": {
+  "born": 1898,
+  "died": 1943,
+  "politician": false
+ },
+ "Steve Allen": {
+  "born": 1921,
+  "died": 2000,
+  "politician": false
+ },
+ "Steve Biko": {
+  "born": 1946,
+  "died": 1977,
+  "politician": true
+ },
+ "Steve Jobs": {
+  "born": 1955,
+  "died": 2011,
+  "politician": false
+ },
+ "Steve Martin": {
+  "born": 1945,
+  "died": null,
+  "politician": false
+ },
+ "Steven Brust": {
+  "born": 1955,
+  "died": null,
+  "politician": false
+ },
+ "Steven Curtis Chapman": {
+  "born": 1962,
+  "died": null,
+  "politician": false
+ },
+ "Steven Erikson": {
+  "born": 1959,
+  "died": null,
+  "politician": false
+ },
+ "Steven Moffat": {
+  "born": 1961,
+  "died": null,
+  "politician": false
+ },
+ "Stevie Nicks": {
+  "born": 1948,
+  "died": null,
+  "politician": false
+ },
+ "Subramanya Bharathi": {
+  "born": 1882,
+  "died": 1921,
+  "politician": false
+ },
+ "Sun Tzu": {
+  "born": -543,
+  "died": -469,
+  "politician": false
+ },
+ "Sun Yat-sen": {
+  "born": 1866,
+  "died": 1925,
+  "politician": true
+ },
+ "Susan B. Anthony": {
+  "born": 1820,
+  "died": 1906,
+  "politician": false
+ },
+ "Susan Sontag": {
+  "born": 1933,
+  "died": 2004,
+  "politician": false
+ },
+ "Susanne Langer": {
+  "born": 1895,
+  "died": 1985,
+  "politician": false
+ },
+ "Suzanne Somers": {
+  "born": 1946,
+  "died": 2023,
+  "politician": false
+ },
+ "Swami Narayanananda": {
+  "born": 1902,
+  "died": 1988,
+  "politician": false
+ },
+ "Swami Vivekananda": {
+  "born": 1863,
+  "died": 1902,
+  "politician": false
+ },
+ "Sydney Carter": {
+  "born": 1915,
+  "died": 2004,
+  "politician": false
+ },
+ "Sydney J. Harris": {
+  "born": 1917,
+  "died": 1986,
+  "politician": false
+ },
+ "Sydney Smith": {
+  "born": 1771,
+  "died": 1845,
+  "politician": true
+ },
+ "Søren Kierkegaard": {
+  "born": 1813,
+  "died": 1855,
+  "politician": false
+ },
+ "T. E. Lawrence": {
+  "born": 1888,
+  "died": 1935,
+  "politician": false
+ },
+ "T. H. Huxley": null,
+ "T. S. Eliot": {
+  "born": 1888,
+  "died": 1965,
+  "politician": false
+ },
+ "Taisen Deshimaru": {
+  "born": 1914,
+  "died": 1982,
+  "politician": false
+ },
+ "Taslima Nasrin": {
+  "born": 1962,
+  "died": null,
+  "politician": false
+ },
+ "Tatiana Schlossberg": {
+  "born": 1990,
+  "died": 2025,
+  "politician": false
+ },
+ "Taylor Caldwell": {
+  "born": 1900,
+  "died": 1985,
+  "politician": false
+ },
+ "Ted Hughes": {
+  "born": 1930,
+  "died": 1998,
+  "politician": false
+ },
+ "Ted Turner": {
+  "born": 1938,
+  "died": 2026,
+  "politician": false
+ },
+ "Tenzin Gyatso, 14th Dalai Lama": {
+  "born": 1935,
+  "died": null,
+  "politician": true
+ },
+ "Terence McKenna": {
+  "born": 1946,
+  "died": 2000,
+  "politician": false
+ },
+ "Teresa of Ávila": {
+  "born": 1515,
+  "died": 1582,
+  "politician": false
+ },
+ "Terry Pratchett": {
+  "born": 1948,
+  "died": 2015,
+  "politician": false
+ },
+ "Tertullian": {
+  "born": 160,
+  "died": 240,
+  "politician": false
+ },
+ "The Doctor": null,
+ "The Faerie Queene": null,
+ "The Fly (1958 film)": null,
+ "The Heart of the Matter": null,
+ "The Hunchback of Notre Dame (1996 film)": null,
+ "Theodore Herzl": null,
+ "Theodore Roethke": {
+  "born": 1908,
+  "died": 1963,
+  "politician": false
+ },
+ "Theodore Roosevelt": {
+  "born": 1858,
+  "died": 1919,
+  "politician": true
+ },
+ "Thomas Babington Macaulay": {
+  "born": 1800,
+  "died": 1859,
+  "politician": true
+ },
+ "Thomas Bach": {
+  "born": 1953,
+  "died": null,
+  "politician": true
+ },
+ "Thomas Browne": {
+  "born": 1605,
+  "died": 1682,
+  "politician": false
+ },
+ "Thomas Campbell": null,
+ "Thomas Carlyle": {
+  "born": 1795,
+  "died": 1881,
+  "politician": false
+ },
+ "Thomas Eakins": {
+  "born": 1844,
+  "died": 1916,
+  "politician": false
+ },
+ "Thomas Edison": {
+  "born": 1847,
+  "died": 1931,
+  "politician": false
+ },
+ "Thomas Fuller": {
+  "born": 1608,
+  "died": 1661,
+  "politician": false
+ },
+ "Thomas Garrett": {
+  "born": 1789,
+  "died": 1871,
+  "politician": false
+ },
+ "Thomas Gray": {
+  "born": 1716,
+  "died": 1771,
+  "politician": false
+ },
+ "Thomas Hardy": {
+  "born": 1840,
+  "died": 1928,
+  "politician": false
+ },
+ "Thomas Hobbes": {
+  "born": 1588,
+  "died": 1679,
+  "politician": true
+ },
+ "Thomas Hood": {
+  "born": 1799,
+  "died": 1845,
+  "politician": false
+ },
+ "Thomas Huxley": null,
+ "Thomas Jefferson": {
+  "born": 1743,
+  "died": 1826,
+  "politician": true
+ },
+ "Thomas Lovell Beddoes": {
+  "born": 1803,
+  "died": 1849,
+  "politician": false
+ },
+ "Thomas Mann": {
+  "born": 1875,
+  "died": 1955,
+  "politician": false
+ },
+ "Thomas More": {
+  "born": 1478,
+  "died": 1535,
+  "politician": true
+ },
+ "Thomas Paine": {
+  "born": 1737,
+  "died": 1809,
+  "politician": true
+ },
+ "Thomas Pynchon": {
+  "born": 1937,
+  "died": null,
+  "politician": false
+ },
+ "Thomas Randolph (poet)": {
+  "born": 1605,
+  "died": 1635,
+  "politician": false
+ },
+ "Thomas Shadwell": {
+  "born": 1642,
+  "died": 1692,
+  "politician": false
+ },
+ "Thomas Wolfe": {
+  "born": 1900,
+  "died": 1938,
+  "politician": false
+ },
+ "Thornton Wilder": {
+  "born": 1897,
+  "died": 1975,
+  "politician": false
+ },
+ "Thích Nhất Hạnh": {
+  "born": 1926,
+  "died": 2022,
+  "politician": false
+ },
+ "Tim Berners-Lee": {
+  "born": 1955,
+  "died": null,
+  "politician": false
+ },
+ "Tim Conway": {
+  "born": 1933,
+  "died": 2019,
+  "politician": false
+ },
+ "Tim Curry": {
+  "born": 1946,
+  "died": 2026,
+  "politician": false
+ },
+ "Tim Walz": {
+  "born": 1964,
+  "died": null,
+  "politician": true
+ },
+ "Timothy Leary": {
+  "born": 1920,
+  "died": 1996,
+  "politician": false
+ },
+ "Tina Turner": {
+  "born": 1939,
+  "died": 2023,
+  "politician": false
+ },
+ "Tom Brady": {
+  "born": 1977,
+  "died": null,
+  "politician": false
+ },
+ "Tom Clancy": {
+  "born": 1947,
+  "died": 2013,
+  "politician": false
+ },
+ "Tom Holland": {
+  "born": 1996,
+  "died": null,
+  "politician": false
+ },
+ "Tom Lehrer": {
+  "born": 1928,
+  "died": 2025,
+  "politician": false
+ },
+ "Tom Petty": {
+  "born": 1950,
+  "died": 2017,
+  "politician": false
+ },
+ "Tom Robbins": {
+  "born": 1932,
+  "died": 2025,
+  "politician": false
+ },
+ "Tom Stoppard": {
+  "born": 1937,
+  "died": 2025,
+  "politician": false
+ },
+ "Tom Wolfe": {
+  "born": 1930,
+  "died": 2018,
+  "politician": false
+ },
+ "Toni Morrison": {
+  "born": 1931,
+  "died": 2019,
+  "politician": false
+ },
+ "Tony Bennett": {
+  "born": 1926,
+  "died": 2023,
+  "politician": false
+ },
+ "Torquato Tasso": {
+  "born": 1544,
+  "died": 1595,
+  "politician": false
+ },
+ "Trevor Noah": {
+  "born": 1984,
+  "died": null,
+  "politician": false
+ },
+ "Tzvetan Todorov": {
+  "born": 1939,
+  "died": 2017,
+  "politician": false
+ },
+ "U2": null,
+ "Ukraine": null,
+ "Ulysses S. Grant": {
+  "born": 1822,
+  "died": 1885,
+  "politician": true
+ },
+ "Umberto Eco": {
+  "born": 1932,
+  "died": 2016,
+  "politician": false
+ },
+ "Uniform Code of Military Justice": null,
+ "United States Congress": null,
+ "United States Constitution": null,
+ "United States Declaration of Independence": null,
+ "Universal Declaration of Human Rights": null,
+ "Upton Sinclair": {
+  "born": 1878,
+  "died": 1968,
+  "politician": true
+ },
+ "Ursula Goodenough": {
+  "born": 1943,
+  "died": null,
+  "politician": false
+ },
+ "Ursula K. Le Guin": {
+  "born": 1929,
+  "died": 2018,
+  "politician": false
+ },
+ "Ursula von der Leyen": {
+  "born": 1958,
+  "died": null,
+  "politician": true
+ },
+ "V. S. Naipaul": {
+  "born": 1932,
+  "died": 2018,
+  "politician": false
+ },
+ "Val Kilmer": {
+  "born": 1959,
+  "died": 2025,
+  "politician": false
+ },
+ "Vannevar Bush": {
+  "born": 1890,
+  "died": 1974,
+  "politician": true
+ },
+ "Venus and Adonis": null,
+ "Vera Lynn": {
+  "born": 1917,
+  "died": 2020,
+  "politician": false
+ },
+ "Victor Hugo": {
+  "born": 1802,
+  "died": 1885,
+  "politician": true
+ },
+ "Vincent Van Gogh": null,
+ "Vincent de Paul": {
+  "born": 1581,
+  "died": 1660,
+  "politician": false
+ },
+ "Vincent van Gogh": {
+  "born": 1853,
+  "died": 1890,
+  "politician": false
+ },
+ "Virgil": {
+  "born": -69,
+  "died": -18,
+  "politician": false
+ },
+ "Virginia Woolf": {
+  "born": 1882,
+  "died": 1941,
+  "politician": false
+ },
+ "Vladimir Putin": {
+  "born": 1952,
+  "died": null,
+  "politician": true
+ },
+ "Volodymyr Zelenskyy": {
+  "born": 1978,
+  "died": null,
+  "politician": true
+ },
+ "Voltaire": {
+  "born": 1694,
+  "died": 1778,
+  "politician": false
+ },
+ "Voltairine de Cleyre": {
+  "born": 1866,
+  "died": 1912,
+  "politician": false
+ },
+ "Václav Havel": {
+  "born": 1936,
+  "died": 2011,
+  "politician": true
+ },
+ "W. E. B. Du Bois": {
+  "born": 1868,
+  "died": 1963,
+  "politician": true
+ },
+ "W. H. Auden": {
+  "born": 1907,
+  "died": 1973,
+  "politician": false
+ },
+ "W. Somerset Maugham": {
+  "born": 1874,
+  "died": 1965,
+  "politician": false
+ },
+ "Walker Percy": {
+  "born": 1916,
+  "died": 1990,
+  "politician": false
+ },
+ "Wallace Stevens": {
+  "born": 1879,
+  "died": 1955,
+  "politician": false
+ },
+ "Walt Disney": {
+  "born": 1901,
+  "died": 1966,
+  "politician": false
+ },
+ "Walt Kelly": {
+  "born": 1913,
+  "died": 1973,
+  "politician": false
+ },
+ "Walt Whitman": {
+  "born": 1819,
+  "died": 1892,
+  "politician": false
+ },
+ "Walter Benjamin": {
+  "born": 1892,
+  "died": 1940,
+  "politician": false
+ },
+ "Walter Cronkite": {
+  "born": 1916,
+  "died": 2009,
+  "politician": false
+ },
+ "Walter Headlam": {
+  "born": 1866,
+  "died": 1908,
+  "politician": false
+ },
+ "Walter Hilton": {
+  "born": 1340,
+  "died": 1396,
+  "politician": false
+ },
+ "Walter M. Miller Jr.": {
+  "born": 1923,
+  "died": 1996,
+  "politician": false
+ },
+ "Walter Mondale": {
+  "born": 1928,
+  "died": 2021,
+  "politician": true
+ },
+ "Walter Raleigh": {
+  "born": 1552,
+  "died": 1618,
+  "politician": true
+ },
+ "Ward Cunningham": {
+  "born": 1949,
+  "died": null,
+  "politician": false
+ },
+ "Warren Buffet": null,
+ "Warren Buffett": {
+  "born": 1930,
+  "died": 2026,
+  "politician": false
+ },
+ "Warren Zevon": {
+  "born": 1947,
+  "died": 2003,
+  "politician": false
+ },
+ "Washington Irving": {
+  "born": 1783,
+  "died": 1859,
+  "politician": true
+ },
+ "Wendell Berry": {
+  "born": 1934,
+  "died": 2026,
+  "politician": false
+ },
+ "Werner Heisenberg": {
+  "born": 1901,
+  "died": 1976,
+  "politician": false
+ },
+ "Wernher von Braun": {
+  "born": 1912,
+  "died": 1977,
+  "politician": false
+ },
+ "Wesley Clark": {
+  "born": 1944,
+  "died": null,
+  "politician": true
+ },
+ "Whitley Strieber": {
+  "born": 1945,
+  "died": null,
+  "politician": false
+ },
+ "Wilfrid Scawen Blunt": {
+  "born": 1840,
+  "died": 1922,
+  "politician": true
+ },
+ "Wilfrid Sheed": {
+  "born": 1930,
+  "died": 2011,
+  "politician": false
+ },
+ "Wilhelm Reich": {
+  "born": 1897,
+  "died": 1957,
+  "politician": false
+ },
+ "Will Durant": {
+  "born": 1885,
+  "died": 1981,
+  "politician": false
+ },
+ "Will Rogers": {
+  "born": 1879,
+  "died": 1935,
+  "politician": true
+ },
+ "Willa Cather": {
+  "born": 1873,
+  "died": 1947,
+  "politician": false
+ },
+ "William Blake": {
+  "born": 1757,
+  "died": 1827,
+  "politician": false
+ },
+ "William Butler Yeats": {
+  "born": 1865,
+  "died": 1939,
+  "politician": true
+ },
+ "William Carlos Williams": {
+  "born": 1883,
+  "died": 1963,
+  "politician": false
+ },
+ "William Cartwright (dramatist)": {
+  "born": 1611,
+  "died": 1643,
+  "politician": false
+ },
+ "William Cobbett": {
+  "born": 1763,
+  "died": 1835,
+  "politician": true
+ },
+ "William Congreve": {
+  "born": 1670,
+  "died": 1729,
+  "politician": false
+ },
+ "William Cooper (judge)": {
+  "born": 1754,
+  "died": 1809,
+  "politician": true
+ },
+ "William Cowper": {
+  "born": 1731,
+  "died": 1800,
+  "politician": false
+ },
+ "William Dean Howells": {
+  "born": 1837,
+  "died": 1920,
+  "politician": false
+ },
+ "William Ellery Channing": {
+  "born": 1780,
+  "died": 1842,
+  "politician": false
+ },
+ "William Ernest Henley": {
+  "born": 1849,
+  "died": 1903,
+  "politician": false
+ },
+ "William Ewart Gladstone": {
+  "born": 1809,
+  "died": 1898,
+  "politician": true
+ },
+ "William Faulkner": {
+  "born": 1897,
+  "died": 1962,
+  "politician": false
+ },
+ "William Godwin": {
+  "born": 1756,
+  "died": 1836,
+  "politician": false
+ },
+ "William Golding": {
+  "born": 1911,
+  "died": 1993,
+  "politician": false
+ },
+ "William H. Seward": {
+  "born": 1801,
+  "died": 1872,
+  "politician": true
+ },
+ "William Harvey": {
+  "born": 1578,
+  "died": 1657,
+  "politician": false
+ },
+ "William Hazlitt": {
+  "born": 1778,
+  "died": 1830,
+  "politician": false
+ },
+ "William Henry Channing": {
+  "born": 1810,
+  "died": 1884,
+  "politician": false
+ },
+ "William Howard Taft": {
+  "born": 1857,
+  "died": 1930,
+  "politician": true
+ },
+ "William James": {
+  "born": 1842,
+  "died": 1910,
+  "politician": false
+ },
+ "William Jennings Bryan": {
+  "born": 1860,
+  "died": 1925,
+  "politician": true
+ },
+ "William Least Heat-Moon": {
+  "born": 1939,
+  "died": null,
+  "politician": false
+ },
+ "William Lloyd Garrison": {
+  "born": 1805,
+  "died": 1879,
+  "politician": false
+ },
+ "William Makepeace Thackeray": {
+  "born": 1811,
+  "died": 1863,
+  "politician": false
+ },
+ "William March": {
+  "born": 1893,
+  "died": 1954,
+  "politician": false
+ },
+ "William McFee": {
+  "born": 1881,
+  "died": 1966,
+  "politician": false
+ },
+ "William Morris": {
+  "born": 1834,
+  "died": 1896,
+  "politician": true
+ },
+ "William O. Douglas": {
+  "born": 1898,
+  "died": 1980,
+  "politician": false
+ },
+ "William Osler": {
+  "born": 1849,
+  "died": 1919,
+  "politician": false
+ },
+ "William Peter Blatty": {
+  "born": 1928,
+  "died": 2017,
+  "politician": false
+ },
+ "William Pitt the Younger": {
+  "born": 1759,
+  "died": 1806,
+  "politician": true
+ },
+ "William Ralph Inge": {
+  "born": 1860,
+  "died": 1954,
+  "politician": false
+ },
+ "William Randolph Hearst": {
+  "born": 1863,
+  "died": 1951,
+  "politician": true
+ },
+ "William Saroyan": {
+  "born": 1908,
+  "died": 1981,
+  "politician": false
+ },
+ "William Shakespeare": {
+  "born": 1564,
+  "died": 1616,
+  "politician": false
+ },
+ "William Shatner": {
+  "born": 1931,
+  "died": null,
+  "politician": false
+ },
+ "William Shenstone": {
+  "born": 1714,
+  "died": 1763,
+  "politician": false
+ },
+ "William Sloane Coffin": {
+  "born": 1924,
+  "died": 2006,
+  "politician": false
+ },
+ "William Styron": {
+  "born": 1925,
+  "died": 2006,
+  "politician": false
+ },
+ "William Vaughn Moody": {
+  "born": 1869,
+  "died": 1910,
+  "politician": false
+ },
+ "William Wallace": {
+  "born": 1270,
+  "died": 1305,
+  "politician": false
+ },
+ "William Whewell": {
+  "born": 1794,
+  "died": 1866,
+  "politician": false
+ },
+ "William Wordsworth": {
+  "born": 1770,
+  "died": 1850,
+  "politician": false
+ },
+ "Willie Mays": {
+  "born": 1931,
+  "died": 2024,
+  "politician": false
+ },
+ "Winston Churchill": {
+  "born": 1874,
+  "died": 1965,
+  "politician": true
+ },
+ "Wisława Szymborska": {
+  "born": 1923,
+  "died": 2012,
+  "politician": false
+ },
+ "Wolfgang Pauli": {
+  "born": 1900,
+  "died": 1958,
+  "politician": false
+ },
+ "Woody Guthrie": {
+  "born": 1912,
+  "died": 1967,
+  "politician": false
+ },
+ "Xi Jinping": {
+  "born": 1953,
+  "died": null,
+  "politician": true
+ },
+ "Yagyū Munenori": {
+  "born": 1571,
+  "died": 1646,
+  "politician": true
+ },
+ "Yamamoto Tsunetomo": {
+  "born": 1659,
+  "died": 1719,
+  "politician": false
+ },
+ "Yasunari Kawabata": {
+  "born": 1899,
+  "died": 1972,
+  "politician": false
+ },
+ "Yevgeny Prigozhin": {
+  "born": 1961,
+  "died": 2023,
+  "politician": false
+ },
+ "Yevgeny Zamyatin": {
+  "born": 1884,
+  "died": 1937,
+  "politician": false
+ },
+ "Yip Harburg": {
+  "born": 1896,
+  "died": 1981,
+  "politician": false
+ },
+ "Yitzhak Rabin": {
+  "born": 1922,
+  "died": 1995,
+  "politician": true
+ },
+ "Yulia Navalnaya": {
+  "born": 1976,
+  "died": null,
+  "politician": true
+ },
+ "Zhou Enlai": {
+  "born": 1898,
+  "died": 1976,
+  "politician": true
+ },
+ "Zig Ziglar": {
+  "born": 1926,
+  "died": 2012,
+  "politician": false
+ },
+ "Zohran Mamdani": {
+  "born": 1991,
+  "died": null,
+  "politician": true
+ },
+ "Zora Neale Hurston": {
+  "born": 1891,
+  "died": 1960,
+  "politician": false
+ },
+ "Zorba the Greek (film)": null,
+ "`Abdu'l-Bahá": {
+  "born": 1844,
+  "died": 1921,
+  "politician": false
+ },
+ "Émile Chartier": {
+  "born": 1868,
+  "died": 1951,
+  "politician": false
+ },
+ "Étienne de La Boétie": {
+  "born": 1530,
+  "died": 1563,
+  "politician": true
+ }
+}

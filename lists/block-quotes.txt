@@ -1,0 +1,151 @@
+# Từng câu muốn bỏ hẳn khỏi app, mỗi dòng chép nguyên một câu. Dấu câu không quan trọng.
+# Thấy câu nào không hay trong app thì dán vào đây rồi bấm Run workflow.
+
+# Tục ngữ khó nghe, coi thường người khác, hoặc nghĩa đã quá xa ngày nay
+Ăn cơm Tàu, ở nhà Tây, lấy vợ Nhật
+Ăn mày đánh đổ cầu ao
+Ăn mày là ai, ăn mày là ta, đói cơm rách áo hóa ra ăn mày
+Ăn nồi bẩy thì ra, ăn nồi ba thì mất
+Ăn ở trần, mần mặc áo
+Ăn đằng sóng, nói đằng gió
+Ăn gan giời, trứng trâu, râu bể
+Ăn cơm nhà bay thẳng tay mà ngủ
+Ăn sung ngồi gốc cây sung ăn rồi lại ném tứ tung ngũ hoành
+Bà khen con bà tốt, tháng mười tháng một bà biết con bà
+Bầu dục chấm mắm cáy
+Bảy mươi chưa đui què, chớ khoe rằng lành
+Bọ nẹt có giẻ nùi
+Buôn chung với Đức Ông
+Buôn thất nghiệp, lãi quan viên
+Cái tóc cái tội
+Cái trước đau cái sau rái
+Cạn ao bèo đến đất
+Chẳng ưa thì dưa hóa dòi
+Chồng ăn chả vợ ăn nem
+Chồng học trò, vợ con hát
+Chồng như đó vợ như hom
+Chồng trước đánh mau, chồng sau mau đánh
+Chờ lót ổ sẵn vô đẻ
+Chú khi ni, mi khi khác
+Có cá đổ vạ cho cơm
+Có con tội sống, không con tội chết
+Có má ở nhà có cá mà ăn
+Có phúc đẻ con biết lội, có tội đẻ con biết trèo
+Có đắt hàng tôi, mới trôi hàng bà
+Cơm nhà chúa múa tối ngày
+Con đã mọc răng còn nói năng gì nữa
+Con hư tại mẹ cháu hư tại bà
+Con nhà lính, tính nhà quan
+Con hát, mẹ khen hay
+Cú kêu cho ma ăn
+Đan lỗi hóa miếng trám
+Đang yên đang lành đọc canh phải tội
+Đẻ con lành, nuôi con què
+Đi nước Lào ăn mắm ngóe
+Đời cua cua máy, đời cáy cáy đào
+Được bạn bỏ bè, được con trâu chậm chê me không cày
+Được làm vua, thua làm giặc
+Được tiếng khen, ho hen không còn
+Được kiện mười bốn quan năm, thua kiện mười lăm quan chẵn
+Gái có con như bồ hòn có rễ
+Già nhân ngãi, non vợ chồng
+Giả lễ Chúa mường
+Để một thì giầu, chia nhau thì khó
+
+# Câu của lãnh đạo chính trị bị xếp nhầm vào tục ngữ
+Học, học nữa, học mãi
+Dân ta phải biết sử ta
+
+# Nguyễn Bỉnh Khiêm: thơ chữ Hán phiên âm và sấm truyền, đọc không hiểu ngay được
+Cao Bằng tuy thiểu, khả diên sổ thế
+Vạn lý Đông minh quy bả ác Ức niên Nam cực điện long bình
+Tứ bách niên tiền, chung phục thuỷ Thập tam thế hậu, dị nhi đồng
+Tuệ tinh cộng ngưỡng quang mang tại Tiền hậu quang huy chiếu Việt Nam
+Tiền trình vĩ đại quân tu ký Thùy thị phương danh trọng Việt Nam
+Hồng Lam ngũ bách niên thiên hạ Hưng tộ diên trường ức vạn xuân
+Cổ lai quốc dĩ dân vi bản Đắc quốc ưng tri tại đắc dân
+Cổ lai nhân giả tư vô địch Hà tất khu khu sự chiến tranh
+Lão lai vị ngải tiên ưu chí Đắc táng cùng thông khởi ngã ưu
+Nho quan tự tín đa thâm ngộ Đình thực thùy năng vị quốc mưu
+Tất cánh dục cầu ngô lạc xứ Tri ngô hậu lạc tại tiên ưu
+Ưu thời thốn niệm bằng thùy tả Duy hữu hàn san bán dạ chung
+Duy thiên sinh chưng dân Bão noãn các hữu dục
+Cao khiết thùy vi thiên hạ sĩ? An nhàn ngã thị địa trung tiên
+
+# Sai tác giả, sai kiến thức, hoặc tách khỏi ngữ cảnh thì khó hiểu
+Thông thái là kết cấu của 99% mồ hôi và 1% cảm hứng.
+Vật nặng rơi nhanh hơn vật nhẹ, càng nặng rơi càng nhanh.
+Hỗn độn thiên địa sơ khai chữ Đạo đứng đầu tất cả
+Đạo khả Đạo phi thường Đạo. Danh khả danh phi thường danh.
+Thiên võng khôi khôi, sơ nhi bất thất
+Bàn tay là dụng cụ của các dụng cụ.
+Anh ta xấu xa thì cũng do bản chất mà thôi.
+Trái tim tôi cầu nguyện cho anh ta, mặc dù miệng tôi thì nguyền rủa.
+Không có gì khuyến khích tội ác bằng lòng nhân từ.
+Anh ta nghĩ anh ta thông thái, ôi trời ạ! một tên ngốc!
+Tôi đã sống tám mươi năm trong đời và tôi chẳng biết điều gì, ngoài việc cam chịu và tự bảo mình rằng côn trùng sinh ra là để cho nhện nuốt lấy, và con người sinh ra để bị tàn phá bởi sự đau khổ.
+Chúng ta sống trong sự bất hạnh của chính mình càng lâu thì sức mạnh hãm hại của nó càng lớn.
+Con người tất yếu điên rồ, đến nỗi không điên rồ sẽ tương đương một hình thái điên rồ khác.
+Con người là con vật sống thành xã hội; Thiên nhiên làm ra họ để sống chung với đồng loại.
+Hội họa không bao giờ kết thúc, chỉ có thể bị cấm.
+Nho xanh, nho chín, nho khô, rất nhiều sự thay đổi, nhưng nó không biến mất.
+Dù bất cứ ai làm gì hay nói gì, tôi phải là ngọc lục bảo và giữ gìn màu sắc của tôi.
+Đào sâu bên trong. Trong đó là suối nguồn của lòng nhân từ và nó luôn sẵn bong bóng nổi lên nếu bạn đào sâu tìm kiếm.
+May mắn thật sự là những điều bạn làm cho chính bản thân. May mắn: tính cách tốt, ý định tốt, và hành động tốt.
+Hài lòng, giản dị, và khiêm tốn.
+Nhiều kiến thức mà không phô trương.
+Giá trị của người đàn ông không hơn giá trị khát vọng của họ.
+Tôi không thể nào tuân lệnh nữa, tôi đã nếm thử mùi vị chỉ huy, và không thể nào dứt ra được.
+Lý do tôi thắng được những người Áo, đó là họ không biết giá trị của năm phút.
+Một người lính sẽ chiến đấu mạnh mẽ và bền bỉ để có được một mảnh ruy băng nho nhỏ.
+Thời khắc nguy hiểm nhất sẽ mang thắng lợi đến.
+Từ không thể không có trong từ điển của tôi.
+Một lời khen là một nụ hôn ẩn dưới lớp mặt nạ giả dối.
+Sự cường điệu là thứ luôn đi đôi với sự vĩ đại.
+Nhận thức về cái đẹp mà một bài kiểm tra đạo đức.
+Người bất mãn với bản thân mình thì có thể làm gì?
+Những người trẻ tuổi học sống thế nào bằng ngay lập tức thử trải nghiệm cuộc sống?
+Làm bất cứ điều gì chỉ vì tiền cũng là thực sự ăn không ngồi rồi.
+Tôi mong ước tình bạn có chân, cũng như có mắt và có tài hùng biện. Nó phải tự đứng được trên mặt đất trước khi bước tới cung trăng.
+Một người thuộc về khoa học phải không có mơ ước, không có tình thương – chỉ là trái tim bằng đá.
+Khi con người là dã thú, anh ta còn tồi tệ hơn cả dã thú.
+Phần lớn lạc thú và nhiều những thứ được gọi là tiện nghi của cuộc sống không chỉ không thể thiếu mà còn là trở ngại tích cực cho bước tiến của nhân loại.
+Nước nhà thái bình mà mình lại nghèo hèn, như vậy là đáng sỉ nhục. Nước nhà loạn lạc mà mình giàu có như vậy cũng là đáng sỉ nhục.
+Mức cao nhất có thể đạt được của văn hóa đạo đức là khi chúng ta nhận ra mình phải kiểm soát suy nghĩ của mình.
+Thưa ông l'abbé, tôi phản đối những gì ông viết, nhưng tôi sẽ đánh đổi cuộc đời tôi để ông có thể viết tiếp.
+
+# Tục ngữ: thêm
+Có răng, răng nhai, không răng lợi mài cũng xong
+Có rế đỡ nóng tay
+Cõng voi về dày mả tổ
+Gà què ăn quẩn cối xay
+Gậy vông phá nhà gạch
+Đời trước đắp nấm, đời sau ấm mồ
+Đói, đầu gối phải bò
+Được con riếc, tiếc con rô
+Đẹp con người tươi con của
+Có sừng có mỏ thì gõ với nhau
+Ăn không lo, của kho cũng hết
+Lê tồn Trịnh tại, Lê bại Trịnh vong
+Duy nhất chỉ có phụ nữ và tiểu nhân là khó giáo dục, gần thì họ khinh thường, xa thì họ oán hận.
+Ngô thập dựu ngũ nhi chí ư học, tam thập nhi lập, tứ thập nhi bất hoặc, ngũ thập nhi tri thiên mệnh, lục thập nhi nhĩ thuận, thất thập nhi tòng tâm sở dục, bất du củ.
+
+# Câu tiếng Anh tách khỏi ngữ cảnh thì khó hiểu, hoặc về chính trị
+Our national epic has yet to be written.
+Whatever was required to be done, the Circumlocution Office was beforehand with all the public departments in the art of perceiving — HOW NOT TO DO IT.
+It was Toto that made Dorothy laugh, and saved her from growing as gray as her other surroundings.
+You have summoned me in my weakness. You must sustain me by your strength.
+Corporation, n. An ingenious device for obtaining individual profit without individual responsibility.
+I paint my pictures with all the considerations which are natural to my intelligence, and according as my intelligence understands them.
+If ever I do escape, no one shall reproach me with having broken or violated my faith, not having given my word to any one, whosoever it may be.
+The Wild Wood is pretty well populated by now; with all the usual lot, good, bad, and indifferent — I name no names. It takes all sorts to make a world.
+Every nation is selfish and every nation considers its selfishness sacred.
+Let us not commit ourselves to the absurd and senseless dogma that the color of the skin shall be the basis of suffrage, the talisman of liberty.
+It may seem a strange principle to enunciate as the very first requirement in a Hospital that it should do the sick no harm.
+Friend, I haven't a dollar in the world, but if thee knows a fugitive who needs a breakfast, send him to me.
+My country, right or wrong; if right, to be kept right; and if wrong, to be set right.
+I am a showman by profession … and all the gilding shall make nothing else of me.
+The mortality of all inanimate things is terrible to me, but that of books most of all.
+
+# Tôn giáo
+Cách nhìn mọi sự việc bằng đức tin là nhắm con mắt của lý trí.
